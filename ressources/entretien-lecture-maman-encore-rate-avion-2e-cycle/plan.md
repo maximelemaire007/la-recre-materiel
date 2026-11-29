@@ -37,7 +37,7 @@
 
 ## Pistes de réponses (corrigé), selon l'album
 1. À New York (1 point).
-2. Il s'est séparé de sa famille pendant le voyage et il est seul à New York (2 points). *Les pages du début ne figurent pas dans les photos reçues : à ajuster selon l'album (dans le film, Kevin prend le mauvais avion).*
+2. À l'aéroport, Kevin s'arrête pour se moucher et perd sa famille dans la foule. Il suit un homme qui a le même manteau que son papa et prend l'avion pour New York au lieu de la Floride (1 point par partie).
 3. La dame aux oiseaux (la dame aux pigeons) (1 point).
 4. Harry et Marv, les deux cambrioleurs de l'an dernier, veulent cambrioler le magasin de jouets ce soir (1 point); la recette du jour devait être donnée à un hôpital pour enfants (1 point).
 5. Deux pièges parmi : la pâte visqueuse sur le sol, les pots de peinture attachés à des cordes, les sacs de farine, le filin autour de la bâtisse, les outils dans le couloir, la graisse sur les marches (1 point par piège).
