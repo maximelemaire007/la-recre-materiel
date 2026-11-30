@@ -1,4 +1,4 @@
-# Résoudre : Le défi des Olympiades d'hiver (3e cycle) — plan à valider
+# Résoudre : Le défi des Olympiades d'hiver (3e cycle) — plan
 
 Source : les idées de ChatGPT de la créatrice (une seule grande mission, des choix à faire, une solution à défendre, sans sous-questions qui donnent la démarche).
 
@@ -35,16 +35,16 @@ Ton école organise des Olympiades d'hiver pour les 96 élèves de 5e et de 6e a
 | Matériel | Prix | Besoin |
 |---|---:|---|
 | Dossards (ensemble de 8 de la même couleur) | 12,50 $ | Un dossard par élève, de la couleur de son équipe. Chaque équipe a sa couleur. |
-| Raquettes (la paire) | 6,25 $ | Relais en raquettes : 3 paires par équipe. |
-| Cônes (ensemble de 10) | 8,75 $ | Course à obstacles : 3 ensembles en tout. |
-| Cibles | 14,50 $ | Lancer de balles de neige : 4 cibles en tout. |
-| Médailles (ensemble de 12) | 9,50 $ | Une médaille par élève. |
+| Raquettes (la paire) | 6 $ | Relais en raquettes : 3 paires par équipe. |
+| Cônes (ensemble de 10) | 9 $ | Course à obstacles : 3 ensembles en tout. |
+| Cibles | 15 $ | Lancer de balles de neige : 4 cibles en tout. |
+| Médailles (ensemble de 12) | 10 $ | Une médaille par élève. |
 
 Le tir à la corde et la sculpture sur neige utilisent du matériel que l'école possède déjà.
 
 ### Document 3 : les collations
-- Collation pour chaque élève (obligatoire) : 1,25 $ la portion.
-- Chocolat chaud : 0,75 $ la portion. La direction aimerait l'offrir à tous les élèves si le budget le permet.
+- Collation pour chaque élève (obligatoire) : 1,50 $ la portion.
+- Chocolat chaud : 0,50 $ la portion. La direction aimerait l'offrir à tous les élèves si le budget le permet.
 
 ### Document 4 : le budget et l'horaire
 - Budget maximal : **710 $**.
@@ -65,20 +65,20 @@ Le tir à la corde et la sculpture sur neige utilisent du matériel que l'école
 | | A : 12 équipes de 8 | B : 8 équipes de 12 |
 |---|---|---|
 | Dossards | 1 ensemble par équipe : 12 × 12,50 = 150,00 $ | 2 ensembles par équipe (8 ne suffit pas pour 12) : 16 × 12,50 = 200,00 $ |
-| Raquettes | 12 × 3 = 36 paires : 36 × 6,25 = 225,00 $ | 8 × 3 = 24 paires : 24 × 6,25 = 150,00 $ |
-| Cônes | 3 × 8,75 = 26,25 $ | 26,25 $ |
-| Cibles | 4 × 14,50 = 58,00 $ | 58,00 $ |
-| Médailles | 96 ÷ 12 = 8 ensembles : 8 × 9,50 = 76,00 $ | 76,00 $ |
-| **Total matériel** | **535,25 $** | **510,25 $** |
+| Raquettes | 12 × 3 = 36 paires : 36 × 6 = 216 $ | 8 × 3 = 24 paires : 24 × 6 = 144 $ |
+| Cônes | 3 × 9 = 27 $ | 27 $ |
+| Cibles | 4 × 15 = 60 $ | 60 $ |
+| Médailles | 96 ÷ 12 = 8 ensembles : 8 × 10 = 80 $ | 80 $ |
+| **Total matériel** | **533 $** | **511 $** |
 
 ### 3. Les collations et le budget
-- Collations : 96 × 1,25 = 120,00 $.
-- Chocolat chaud : 96 × 0,75 = 72,00 $.
+- Collations : 96 × 1,50 = 144 $.
+- Chocolat chaud : 96 × 0,50 = 48 $.
 
 | | A | B |
 |---|---|---|
-| Matériel + collations | 535,25 + 120 = **655,25 $** (respecte 710 $) | 510,25 + 120 = **630,25 $** (respecte 710 $) |
-| + chocolat chaud | 655,25 + 72 = 727,25 $ : **dépasse** 710 $ | 630,25 + 72 = **702,25 $** : respecte 710 $, il reste 7,75 $ |
+| Matériel + collations | 533 + 144 = **677 $** (respecte 710 $) | 511 + 144 = **655 $** (respecte 710 $) |
+| + chocolat chaud | 677 + 48 = 725 $ : **dépasse** 710 $ | 655 + 48 = **703 $** : respecte 710 $, il reste 7 $ |
 
 **Meilleure organisation :** 8 équipes de 12 élèves. C'est la seule qui permet d'offrir le chocolat chaud. L'organisation A est acceptée si l'élève conclut correctement qu'il ou elle ne peut pas offrir le chocolat.
 
@@ -114,11 +114,11 @@ Le tir à la corde et la sculpture sur neige utilisent du matériel que l'école
 
 ## Concepts et processus mobilisés
 - Diviseurs et multiples, division de nombres naturels.
-- Multiplication d'un nombre décimal par un nombre naturel, addition et soustraction de nombres décimaux (argent).
+- Multiplication de nombres naturels et de montants simples en dollars (12,50 $, 1,50 $, 0,50 $), addition et soustraction (argent).
 - Mesure du temps : durées, conversion des heures en minutes, horaire.
 - Comparaison de deux solutions et validation selon des contraintes.
 
-## Questions pour la créatrice
-1. **Niveau :** une seule version 3e cycle (comme le propose ChatGPT), ou une version 5e année et une version 6e année avec des nombres différents, comme pour la guignolée?
-2. **Les décimaux :** les multiplications d'un décimal par un naturel (36 × 6,25 $) vous conviennent-elles à ce moment de l'année?
-3. **Le budget de 710 $ :** il remplace les 450 $ de ChatGPT, qui rendaient le problème impossible. Ça vous va?
+## Décisions de la créatrice
+- Une seule version pour le 3e cycle.
+- Calculs avec les décimaux allégés : prix entiers, sauf 12,50 $, 1,50 $ et 0,50 $ (des demis faciles à multiplier). Tous les totaux sont des nombres entiers.
+- Budget de 710 $ conservé.
