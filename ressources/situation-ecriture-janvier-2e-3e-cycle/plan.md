@@ -1,4 +1,4 @@
-# Situation d'écriture : La tempête de janvier (2e et 3e cycle) — plan à valider
+# Situation d'écriture : Le jour de la grande tempête (2e et 3e cycle) — plan
 
 Texte narratif selon le schéma narratif, pour janvier. Le même cahier sert au 2e et au 3e cycle. Les attentes changent selon le cycle (longueur, nombre de paragraphes, liste de vérification et grille d'évaluation).
 
@@ -13,11 +13,10 @@ Modèle : le cahier « La catastrophe au village des lutins » (`../projet-ecrit
 1. **Le bonhomme de neige vivant.** Le bonhomme de neige construit la veille a disparu. Des traces mènent jusqu'au boisé…
 2. **Perdu dans la poudrerie.** Le personnage part glisser ou patiner avec un ami. La poudrerie se lève et on ne voit plus rien.
 3. **La panne de courant.** Le courant manque dans tout le quartier. Il fait de plus en plus froid, et un bruit étrange vient du sous-sol.
-4. **Mon idée.** L'élève invente son propre élément déclencheur, tant que l'histoire se passe pendant la tempête.
 
 ## Le cahier de l'élève (environ 10 pages)
 1. **Couverture :** une illustration de tempête de neige, à générer dans Canva.
-2. **La situation :** la mise en situation, les 4 choix et les consignes selon le cycle (encadré ci-dessous).
+2. **La situation :** la mise en situation, les 3 choix et les consignes selon le cycle (encadré ci-dessous).
 3. **Schéma narratif, plan d'écriture (2 pages) :** le même tableau que celui des lutins.
    - Situation initiale : Quand? Qui? Où? Fait quoi?
    - Élément déclencheur : Mais…
@@ -63,9 +62,14 @@ Modèle : le cahier « La catastrophe au village des lutins » (`../projet-ecrit
   - j'ai décrit la tempête avec des mots des sens ;
   - j'ai varié mes débuts de phrases.
 
-## Questions pour la créatrice
-1. **Le titre :** « La tempête de janvier », ou une autre idée (par exemple « La journée de tempête »)?
-2. **Les éléments déclencheurs :** les 3 choix et le choix libre vous conviennent-ils?
-3. **La grille du 3e cycle :** j'ai la grille du 2e cycle du ministère, refaite pour les lutins (`grille-evaluation-ecriture-2e-cycle.pdf`). Pour le 3e cycle, je ne veux pas inventer les critères. Pouvez-vous m'envoyer la grille du 3e cycle que vous utilisez? Sinon, on garde une seule grille commune et vous ajustez les attentes.
-4. **Les longueurs :** 150 à 200 mots au 2e cycle et 250 à 350 mots au 3e cycle, ça vous va?
-5. **La présentation :** voulez-vous aussi une présentation pour l'enseignant, comme pour les lutins?
+## Décisions de la créatrice
+- 3 éléments déclencheurs (le choix libre est retiré).
+- Nouveau titre proposé : « Le jour de la grande tempête » (autres idées : « Prisonniers de la tempête », « Une journée toute blanche »).
+- Grille du 3e cycle : la créatrice a fourni un exemple (5 critères, niveaux A à E à 20, 16, 12, 8 et 4 points, total sur 100). Elle est refaite dans le même style que la grille du 2e cycle des lutins.
+- Comme pour les lutins : une présentation pour l'enseignant (titre, message, choix de l'élément déclencheur, étapes) et le cahier de l'élève.
+
+## Présentation pour l'enseignant (16:9)
+1. Titre : Le jour de la grande tempête, situation d'écriture, 2e et 3e cycle.
+2. Le message de la direction : « Chers élèves, ce matin, une énorme tempête de neige a tout recouvert et l'école est fermée. Pendant cette journée toute blanche, je vous lance un défi : inventez l'histoire de ce jour de tempête! Votre histoire devra suivre le schéma narratif. »
+3. Choisis ton élément déclencheur (3 cartes illustrées).
+4. Les étapes de la situation d'écriture (avant : je choisis; plan; banque de mots; brouillon; correction et révision; propre; fin : je compte mes mots).
