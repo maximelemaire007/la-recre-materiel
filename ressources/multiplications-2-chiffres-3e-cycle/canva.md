@@ -6,6 +6,7 @@ Dossier Canva du projet : https://www.canva.com/folder/FAHcfsl1ct8 (« Multiplic
 |---|---|---|
 | Fiches « Multiplications par deux chiffres » (Lettre), version finale de la créatrice | 4 | https://www.canva.com/design/DAHcfjAgEfI/edit |
 | Corrigé (copie des fiches : tout en noir, réponses en rouge) | 4 | https://www.canva.com/design/DAHcgJ6Q9Do/edit |
+| Aperçu boutique (1080 × 1350) | 1 | https://www.canva.com/design/DAHcg5G0Qvs/edit |
 | Version intermédiaire (16 cases sans bandeau), remplacée : peut être supprimée | 4 | https://www.canva.com/design/DAHcf9NUIOM/edit |
 
 Les fiches sont une copie de la page 1 du design de la créatrice « Exercices multiplication/division à un chiffre » (DAGbwR_RxUY), qui n'a pas été modifié.
@@ -23,7 +24,11 @@ Copie de la version finale avec, par-dessus chaque page, une image transparente 
 Choix de la créatrice : tout est en noir (retenues, produits partiels, retenues de l'addition), sauf la réponse (produit final), en rouge. La case de l'exemple a été mise aux mêmes couleurs dans le corrigé seulement; les fiches gardent l'exemple en couleurs.
 `dessins/corrige.py` lit les multiplications et la position des chiffres dans le PDF des fiches, puis calcule tout. Il faut le relancer si les nombres ou la mise en page changent.
 
+## Aperçu boutique
+Copie de l'aperçu du 2e cycle (DAHcfXEYmpA, non modifié) : « CONSOLIDATION - MATH », « multiplication par deux chiffres », « 3e cycle », « 4 feuilles graduées / 5e ou 6e année », le savoir essentiel, « Exemple en couleurs et corrigé inclus ». Les deux pages montrées sont la page 3 (derrière) et la page 2 (devant), exportées de DAHcfjAgEfI.
+
 ## Fichiers
+- `apercus/apercu-boutique.png` : l'aperçu boutique (1080 × 1350).
 - `plan.md` : le plan et les décisions.
 - `fiches-multiplications-2-chiffres.pdf` : les 4 pages (Lettre), version finale.
 - `corrige-multiplications-2-chiffres.pdf` : le corrigé (4 pages).

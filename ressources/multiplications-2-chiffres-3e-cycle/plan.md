@@ -22,7 +22,6 @@ Les nombres sont tirés et classés par programme (`dessins/donnees.py`). Aucun 
 | 4 | Un zéro dans le multiplicande | 410 × 16, 308 × 46, 960 × 78, 605 × 16, 650 × 63, 307 × 72, 901 × 81, 570 × 98, 504 × 16, 620 × 52, 502 × 87, 901 × 45, 590 × 21, 206 × 39, 960 × 56 |
 
 ## À faire
-- L'aperçu boutique.
 
 ## Décisions de la créatrice
 - Mise en page, police, grosseur des cases et exemple en couleurs : selon son modèle.
