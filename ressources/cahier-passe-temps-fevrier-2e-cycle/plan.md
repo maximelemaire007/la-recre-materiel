@@ -1,4 +1,4 @@
-# Cahier passe-temps de février (2e cycle) : plan à valider
+# Cahier passe-temps de février (2e cycle) : plan validé (sans corrigé)
 
 ## Le besoin
 - **Public :** élèves du 2e cycle (3e et 4e année).
