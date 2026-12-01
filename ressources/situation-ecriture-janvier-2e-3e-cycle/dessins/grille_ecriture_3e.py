@@ -57,15 +57,15 @@ NIV = [('TRÈS SATISFAISANT', 'A', 20), ('SATISFAISANT', 'B', 16), ('ACCEPTABLE'
        ('PEU SATISFAISANT', 'D', 8), ('INSATISFAISANT', 'E', 4)]
 CRIT = [
     ('1. Adaptation à la situation d’écriture', [
-        'Les idées sont très bien développées. Le texte respecte particulièrement bien le projet d’écriture.',
-        'Les idées sont bien développées. Le texte respecte la situation d’écriture.',
-        'Dans l’ensemble, les idées respectent le projet d’écriture. Certaines sont peu développées.',
-        'Il manque une idée importante pour que le projet d’écriture soit respecté.\nOU\nPlusieurs idées sont imprécises ou superflues.',
+        'Les idées, très bien développées, respectent particulièrement bien le projet d’écriture.',
+        'Les idées, bien développées, respectent le projet d’écriture.',
+        'Dans l’ensemble, les idées respectent le projet d’écriture.\nCertaines sont peu développées.',
+        'Il manque une idée importante pour respecter le projet d’écriture.\nOU\nPlusieurs idées sont imprécises ou superflues.',
         'Les idées ne respectent pas le projet d’écriture.'], 66),
     ('2. Cohérence du texte', [
-        'Les idées progressent de façon logique ou chronologique. Elles sont bien groupées en paragraphes. Des liens appropriés sont souvent établis entre les phrases et les paragraphes.',
-        'Les idées progressent de façon logique ou chronologique. Elles sont groupées en paragraphes. Des liens appropriés sont établis entre les phrases.',
-        'Les idées progressent la plupart du temps de façon logique ou chronologique. Elles sont groupées en paragraphes de façon malhabile. Quelques liens appropriés sont établis entre les phrases.',
+        'Les idées progressent aisément, de façon logique ou chronologique.\nElles sont judicieusement groupées en paragraphes.\nDes liens appropriés sont souvent établis entre les phrases et entre les paragraphes.',
+        'Les idées progressent de façon logique ou chronologique.\nElles sont groupées en paragraphes.\nDes liens appropriés sont établis entre les phrases.',
+        'Les idées progressent, la plupart du temps de façon logique ou chronologique.\nElles sont groupées en paragraphes, parfois de façon malhabile.\nQuelques liens appropriés sont établis entre les phrases.',
         'Plusieurs idées ne sont pas assemblées de façon logique ou chronologique.\nOU\nLes idées ne sont pas groupées en paragraphes ou le sont de façon inappropriée.',
         'Les idées sont très difficiles à suivre.'], 150),
     ('3. Utilisation d’un vocabulaire approprié', [
@@ -73,19 +73,19 @@ CRIT = [
         'Les expressions et les mots sont souvent précis et variés.',
         'Les expressions et les mots sont simples et parfois précis.',
         'Les expressions et les mots sont souvent imprécis ou répétitifs.',
-        'Les expressions et les mots sont souvent imprécis ou répétitifs.'], 66),
+        'Les expressions et les mots sont très souvent imprécis ou répétitifs.'], 66),
     ('4. Construction des phrases et ponctuation appropriées', [
-        'Les phrases sont très bien structurées et ponctuées. Plusieurs phrases sont élaborées.',
-        'Les phrases sont bien structurées et ponctuées. Certaines phrases élaborées peuvent comporter des maladresses.',
-        'En général, les phrases sont bien structurées et bien ponctuées. Certaines phrases élaborées sont mal structurées.',
-        'Plusieurs phrases sont mal structurées ou ponctuées.',
+        'Les phrases sont bien structurées et bien ponctuées.\nPlusieurs sont élaborées.',
+        'Les phrases sont bien structurées et bien ponctuées.\nCertaines phrases élaborées peuvent comporter des maladresses.',
+        'En général, les phrases sont bien structurées et bien ponctuées.\nCertaines phrases élaborées sont mal structurées.',
+        'Plusieurs phrases sont mal structurées ou mal ponctuées.',
         'La plupart des phrases sont mal structurées ou mal ponctuées.'], 120),
-    ('5. Orthographe d’usage et grammaticale', [
-        'Moins de 4 % d’erreurs',
-        '4 % à 7 % d’erreurs',
-        '8 % à 10 % d’erreurs',
-        '11 % à 14 % d’erreurs',
-        'Plus de 14 % d’erreurs'], 62),
+    ('5. Respect des normes relatives à l’orthographe d’usage et à l’orthographe grammaticale', [
+        'Le texte présente moins de 4 % d’erreurs.',
+        'Le texte présente de 4 % à moins de 8 % d’erreurs.',
+        'Le texte présente de 8 % à moins de 11 % d’erreurs.',
+        'Le texte présente de 11 % à moins de 14 % d’erreurs.',
+        'Le texte présente au moins 14 % d’erreurs.'], 62),
 ]
 FS, LH = 8.6, 10.6
 
@@ -127,7 +127,9 @@ for x in xs[1:-1]:
     s += f"<line x1='{x}' y1='{Y0 + (h1 if x != xs[1] else 0)}' x2='{x}' y2='{y}' stroke='{INK}' stroke-width='1'/>"
 s += f"<line x1='{xs[1]}' y1='{Y0}' x2='{xs[1]}' y2='{y}' stroke='{INK}' stroke-width='1.4'/>"
 s += f"<rect x='{X0}' y='{Y0}' width='{TW}' height='{y-Y0}' fill='none' stroke='{INK}' stroke-width='1.6'/>"
+s += f"<text x='{X0}' y='{y+16}' {KG} font-size='8' fill='#555555'>Source : ministère de l’Éducation, Grille d’évaluation en écriture – fin du 3e cycle du primaire (annexe I).</text>"
 print('bas du tableau :', y)
 svg = f"<svg xmlns='http://www.w3.org/2000/svg' width='{W}' height='{H}' viewBox='0 0 {W} {H}'>{s}</svg>"
 open('grille-ecriture-3e-cycle.svg', 'w', encoding='utf-8').write(svg)
 cairosvg.svg2png(bytestring=svg.encode(), write_to='grille-ecriture-3e-cycle.png', scale=3)
+cairosvg.svg2pdf(bytestring=svg.encode(), write_to='../grille-evaluation-ecriture-3e-cycle.pdf')

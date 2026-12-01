@@ -65,7 +65,9 @@ Modèle : le cahier « La catastrophe au village des lutins » (`../projet-ecrit
 ## Décisions de la créatrice
 - 3 éléments déclencheurs (le choix libre est retiré).
 - Nouveau titre proposé : « Le jour de la grande tempête » (autres idées : « Prisonniers de la tempête », « Une journée toute blanche »).
-- Grille du 3e cycle : la créatrice a fourni un exemple (5 critères, niveaux A à E à 20, 16, 12, 8 et 4 points, total sur 100). Elle est refaite dans le même style que la grille du 2e cycle des lutins.
+- Grille du 3e cycle : la grille du ministère (fin du 3e cycle du primaire, annexe I), fournie par la créatrice, reprise mot pour mot.
+- Titre final choisi par la créatrice : « La tempête de janvier ».
+- Comme pour les lutins, un cahier de rédaction finale à part : couverture, 3 pages lignées « Mon histoire de tempête », grille du 2e cycle et grille du 3e cycle.
 - Comme pour les lutins : une présentation pour l'enseignant (titre, message, choix de l'élément déclencheur, étapes) et le cahier de l'élève.
 
 ## Présentation pour l'enseignant (16:9)
