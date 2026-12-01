@@ -4,8 +4,9 @@ Dossier Canva du projet : https://www.canva.com/folder/FAHcfsl1ct8 (« Multiplic
 
 | Design | Pages | Lien d'édition |
 |---|---|---|
-| Fiches « Les multiplications à deux chiffres » (Lettre), selon le modèle de la créatrice | 4 | https://www.canva.com/design/DAHcf9NUIOM/edit |
-| Premier jet (9 cadres par page), remplacé : peut être supprimé | 4 | https://www.canva.com/design/DAHcfjAgEfI/edit |
+| Fiches « Multiplications par deux chiffres » (Lettre), version finale de la créatrice | 4 | https://www.canva.com/design/DAHcfjAgEfI/edit |
+| Corrigé (copie des fiches, réponses en couleurs) | 4 | https://www.canva.com/design/DAHcgJ6Q9Do/edit |
+| Version intermédiaire (16 cases sans bandeau), remplacée : peut être supprimée | 4 | https://www.canva.com/design/DAHcf9NUIOM/edit |
 
 Les fiches sont une copie de la page 1 du design de la créatrice « Exercices multiplication/division à un chiffre » (DAGbwR_RxUY), qui n'a pas été modifié.
 
@@ -14,9 +15,21 @@ Les fiches sont une copie de la page 1 du design de la créatrice « Exercices m
 - Petite correction : le multiplicateur de la 2e rangée, 1re colonne, était décalé de 2,7 px vers la droite dans le modèle. Il est maintenant aligné sur les autres.
 - `dessins/canva_ids.py` donne les identifiants des zones de texte des 15 cases et génère les modifications de chaque page à partir de `donnees.py`.
 
+## Version finale (créatrice)
+La créatrice a refait la mise en page dans DAHcfjAgEfI : bandeau « MULTIPLICATIONS / par deux chiffres », « Nom » et « Date », consigne, 16 cases (la 1re est un exemple « ex : » en couleurs), logo, pied de page et numéro de page. Exemples : 123 × 21 (page 1), 167 × 21 (pages 2 et 4), 437 × 53 (page 3). Consigne de la page 1 : « Il n'y a pas de retenue. »
+
+## Corrigé
+Copie de la version finale avec, par-dessus chaque page, une image transparente (`dessins/corrige-p1.png` à `corrige-p4.png`; mediaId MAHcgFdBrvw, MAHcgNSd_98, MAHcgKQsduU, MAHcgG8uXcI), dans la police (Quicksand gras) et les couleurs des exemples de la créatrice :
+- rouge : 1er produit partiel (chiffre des unités du multiplicateur) et ses retenues ;
+- bleu : 2e produit partiel, avec le zéro, et ses retenues, une rangée plus haut ;
+- vert : retenues de l'addition (en petit, en haut à gauche du chiffre) et produit final.
+`dessins/corrige.py` lit les multiplications et la position des chiffres dans le PDF des fiches, puis calcule tout. Il faut le relancer si les nombres ou la mise en page changent.
+
 ## Fichiers
 - `plan.md` : le plan et les décisions.
-- `fiches-multiplications-2-chiffres.pdf` : les 4 pages (Lettre).
+- `fiches-multiplications-2-chiffres.pdf` : les 4 pages (Lettre), version finale.
+- `corrige-multiplications-2-chiffres.pdf` : le corrigé (4 pages).
+- `dessins/corrige.py` : génère les calques du corrigé.
 - `dessins/donnees.py` : tire et classe les multiplications.
 - `dessins/canva_ids.py` : identifiants Canva et modifications par page.
 - `dessins/grilles.py`, `grilles.png`, `grilles.svg` : cadres du premier jet (remplacé).
