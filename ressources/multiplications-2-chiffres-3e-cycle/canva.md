@@ -5,7 +5,7 @@ Dossier Canva du projet : https://www.canva.com/folder/FAHcfsl1ct8 (« Multiplic
 | Design | Pages | Lien d'édition |
 |---|---|---|
 | Fiches « Multiplications par deux chiffres » (Lettre), version finale de la créatrice | 4 | https://www.canva.com/design/DAHcfjAgEfI/edit |
-| Corrigé (copie des fiches, réponses en couleurs) | 4 | https://www.canva.com/design/DAHcgJ6Q9Do/edit |
+| Corrigé (copie des fiches : tout en noir, réponses en rouge) | 4 | https://www.canva.com/design/DAHcgJ6Q9Do/edit |
 | Version intermédiaire (16 cases sans bandeau), remplacée : peut être supprimée | 4 | https://www.canva.com/design/DAHcf9NUIOM/edit |
 
 Les fiches sont une copie de la page 1 du design de la créatrice « Exercices multiplication/division à un chiffre » (DAGbwR_RxUY), qui n'a pas été modifié.
@@ -19,10 +19,8 @@ Les fiches sont une copie de la page 1 du design de la créatrice « Exercices m
 La créatrice a refait la mise en page dans DAHcfjAgEfI : bandeau « MULTIPLICATIONS / par deux chiffres », « Nom » et « Date », consigne, 16 cases (la 1re est un exemple « ex : » en couleurs), logo, pied de page et numéro de page. Exemples : 123 × 21 (page 1), 167 × 21 (pages 2 et 4), 437 × 53 (page 3). Consigne de la page 1 : « Il n'y a pas de retenue. »
 
 ## Corrigé
-Copie de la version finale avec, par-dessus chaque page, une image transparente (`dessins/corrige-p1.png` à `corrige-p4.png`; mediaId MAHcgFdBrvw, MAHcgNSd_98, MAHcgKQsduU, MAHcgG8uXcI), dans la police (Quicksand gras) et les couleurs des exemples de la créatrice :
-- rouge : 1er produit partiel (chiffre des unités du multiplicateur) et ses retenues ;
-- bleu : 2e produit partiel, avec le zéro, et ses retenues, une rangée plus haut ;
-- vert : retenues de l'addition (en petit, en haut à gauche du chiffre) et produit final.
+Copie de la version finale avec, par-dessus chaque page, une image transparente (`dessins/corrige-p1.png` à `corrige-p4.png`; mediaId MAHcgy5r1i4, MAHcgySydOM, MAHcg4CERLc, MAHcg2Y7ZyA), en Quicksand gras.
+Choix de la créatrice : tout est en noir (retenues, produits partiels, retenues de l'addition), sauf la réponse (produit final), en rouge. La case de l'exemple a été mise aux mêmes couleurs dans le corrigé seulement; les fiches gardent l'exemple en couleurs.
 `dessins/corrige.py` lit les multiplications et la position des chiffres dans le PDF des fiches, puis calcule tout. Il faut le relancer si les nombres ou la mise en page changent.
 
 ## Fichiers

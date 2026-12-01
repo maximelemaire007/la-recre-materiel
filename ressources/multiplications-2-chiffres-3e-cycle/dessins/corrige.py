@@ -1,13 +1,14 @@
 """Calques du corrigé (3e cycle) : une image transparente par page (816 x 1056, à poser en 0,0
-sur une copie des fiches). Les couleurs suivent l'exemple de la créatrice :
-- chiffre des unités du multiplicateur : 1er produit partiel et ses retenues en rouge ;
-- chiffre des dizaines : 2e produit partiel (avec le zéro) et ses retenues en bleu, une rangée plus haut ;
-- addition : retenues et produit final en vert.
+sur une copie des fiches). Couleurs : tout en noir (retenues, produits partiels, retenues de l'addition), sauf la
+réponse (produit final) en rouge. La disposition suit l'exemple de la créatrice : retenues du
+chiffre des unités juste au-dessus du multiplicande, celles des dizaines une rangée plus haut.
 Les multiplications et la position de chaque chiffre sont lues dans le PDF des fiches
 (argument 1), pour que tout tombe dans les bonnes colonnes."""
 import sys, cairosvg, pdfplumber
 K = 816 / 612
-RED, BLUE, GREEN = '#ff3131', '#5170ff', '#00bf63'
+# Choix de la créatrice pour le corrigé : tout en noir, sauf la réponse (produit final) en rouge.
+NOIR, REPONSE = '#000000', '#ff3131'
+RED = BLUE = GREEN = NOIR
 FONT = "font-family='Quicksand' font-weight='bold'"
 # décalages verticaux (haut des caractères), mesurés dans les exemples de la créatrice
 D_RET_ROUGE, D_RET_BLEU = -6.0, -16.6        # petits chiffres : +5 px mesurés sur l'exemple
@@ -78,9 +79,9 @@ def svg_page(pg):
             if c and k + 1 < len(p2):
                 s += chiffre(rep(k + 1) - 8, t + D_RET_VERT, c, P, GREEN)
         for k, d in enumerate(reversed(tot)):
-            s += chiffre(rep(k), t + D_TOT, d, G, GREEN)
+            s += chiffre(rep(k), t + D_TOT, d, G, REPONSE)
     s += (f"<text x='786' y='{168 + ASC * 21}' {FONT} font-size='21' text-anchor='end' "
-          f"fill='{RED}'>Corrigé</text>")
+          f"fill='{NOIR}'>Corrigé</text>")
     return f"<svg xmlns='http://www.w3.org/2000/svg' width='816' height='1056' viewBox='0 0 816 1056'>{s}</svg>"
 
 if __name__ == '__main__':
