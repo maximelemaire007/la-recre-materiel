@@ -10,8 +10,8 @@ Le design est une copie du cahier « Additions et soustractions à 3 chiffres »
 
 - Pages 1 et 2 : troisième année (2 chiffres × 1 chiffre; 3 chiffres × 1 chiffre).
 - Pages 3 et 4 : quatrième année (3 chiffres × 1 chiffre, une retenue; deux retenues).
-- Les grilles de l'opération et les tableaux c | d | u sont une image transparente (`dessins/grilles.png`, mediaId MAHcfCJY4dA) posée sur toute la page.
-- Les chiffres sont dans des zones de texte (une par colonne de chiffres, police scolaire du cahier des additions), donc modifiables dans Canva. `dessins/donnees.py` contient les 48 multiplications et vérifie les produits (tous sous 1000).
+- Mise en page (version 2, selon l'exemple de la créatrice) : 12 cadres, chacun avec la multiplication posée sans grille (× et trait du produit) et un grand tableau c | d | u. Pas de numéros. Les cadres sont une image transparente (`dessins/grilles.png`, mediaId MAHcfG4mE_g) posée sur toute la page.
+- Les nombres sont dans 3 zones de texte par page (une par colonne de cadres, alignées à droite, police scolaire du cahier des additions), donc modifiables dans Canva. `dessins/donnees.py` contient les 48 multiplications et vérifie les produits (tous sous 1000).
 
 ## Fichiers
 - `plan.md` : le plan validé.
