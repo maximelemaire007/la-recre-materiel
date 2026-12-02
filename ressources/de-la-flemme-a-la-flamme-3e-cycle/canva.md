@@ -12,8 +12,8 @@ Dossier Canva : https://www.canva.com/folder/FAHcmv0jtEI
 
 Tous les designs sont des copies de vos modèles existants; les originaux n'ont pas été modifiés.
 
-## À faire par la créatrice
-- **Couverture de l'entretien et de son corrigé :** l'image de couverture est un espace réservé (petite flamme). Remplacez-la par votre propre photo de l'album si vous le souhaitez.
+## Couverture de l'album
+La photo de couverture fournie par la créatrice (redressée et recadrée) est placée dans le cadre polaroïd de l'entretien et de son corrigé.
 
 ## Notes techniques
 - Les pages d'activités du cahier, du corrigé de vocabulaire et les six cases de l'affiche sont des **images** (PNG) composées avec la police KG Perfect Penmanship, grilles et trames en gris. Pour modifier un mot, il faut remplacer l'image (ou retaper le texte dans Canva).
