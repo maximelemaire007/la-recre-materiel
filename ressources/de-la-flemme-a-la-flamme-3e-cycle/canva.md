@@ -9,8 +9,12 @@ Dossier Canva : https://www.canva.com/folder/FAHcmv0jtEI
 | Cahier de l'élève – Vocabulaire et écriture | 7 | https://www.canva.com/design/DAHcmhI7ayU/edit |
 | CORRIGÉ – Vocabulaire – J'ai la flamme! – 3e cycle | 3 | https://www.canva.com/design/DAHcm1_8qS4/edit |
 | Affiche – Quand j'ai la flemme, je peux… – J'ai la flamme! – 3e cycle | 1 | https://www.canva.com/design/DAHcm46gKwE/edit |
+| Aperçu boutique – J'ai la flamme! – 3e cycle (1080 × 1350) | 1 | https://www.canva.com/design/DAHc7DYv-40/edit (image : `apercus/apercu-boutique-1.png`) |
 
 Tous les designs sont des copies de vos modèles existants; les originaux n'ont pas été modifiés.
+
+## Aperçu boutique
+Copie de l'aperçu « Maman j'ai raté l'avion! » (DAHcJlLGLaE, non modifié), même disposition. Vagues aux couleurs de l'affiche (#858d42, #a9af70, #f2a541). Pages montrées : fiche Vocabulaire p. 1, entretien p. 1 et l'affiche de la créatrice.
 
 ## Couverture de l'album
 La photo de couverture fournie par la créatrice (redressée et recadrée) est placée dans le cadre polaroïd de l'entretien et de son corrigé.
