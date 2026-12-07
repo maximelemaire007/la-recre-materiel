@@ -49,7 +49,7 @@
 | 1 | Damier peint à très petits carreaux | rose pâle et crème | transparente |
 | 2 | Très grosses fleurs aquarelle, peu nombreuses, éparpillées à distance à peu près égale sans alignement, qui peuvent dépasser les bords ; jamais deux voisines de la même couleur | multicolore pastel sur crème | jaune beurre ou bleu ciel |
 | 3 | Rayures « strawberry matcha » | vert matcha sur rose pâle | transparente |
-| 4 | Vague rétro à bandes larges (forme à revoir d'après le dessin de la créatrice) | orange, jaune orangé, rose pâle, rose | orange |
+| 4 | Vague rétro à bandes larges, d'après le croquis de la créatrice (`apercus/croquis-vague-retro.jpg`) : les bandes partent du bord gauche, en haut, descendent en diagonale, s'arrondissent en bas et remontent vers le bord droit ; titre en haut à droite, beige en bas | orange, jaune orangé, rose pâle, rose | orange |
 | 5 | Petits bonshommes sourires, espacés également, sans former de lignes | noir sur crème (même fond que la couverture 2) | noire |
 
 - **Endos (toutes les couvertures) :** un fond beige uni, avec le logo La Récré en petit, en bas.
