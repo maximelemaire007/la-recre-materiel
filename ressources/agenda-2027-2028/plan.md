@@ -48,7 +48,7 @@
 - **Lien avec l'intérieur :** les pages de présentation des catégories reprennent le motif de la couverture, en version adoucie.
 
 ## Direction esthétique
-- **Base :** crème et blanc. Police à empattements fine pour les titres, cursive délicate pour les jours et les sous-titres, police lisible pour les cases. Illustrations au trait, discrètes.
+- **Base :** pages blanches (pas crème). Cursive délicate pour le nom du mois, les jours et les titres de page (police exacte à venir, fournie par La Récré) ; police lisible pour les cases et les matières. Aucun petit dessin ni illustration.
 - **Traits :** fins, gris pâle.
 - **Couleur du mois** (teinte très pâle). Elle s'applique au :
   - titre du mois ;
@@ -62,7 +62,7 @@
 |---|---|---|---|
 | Août | sable | Février | rose poudré |
 | Septembre | sauge | Mars | lilas |
-| Octobre | terracotta pâle | Avril | vert tendre |
+| Octobre | orange pâle | Avril | vert tendre |
 | Novembre | taupe | Mai | pêche |
 | Décembre | vert sapin pâle | Juin | jaune beurre |
 | Janvier | bleu glacier | | |
@@ -108,7 +108,7 @@
 
 ### Page de planification hebdomadaire
 - **Titre imprimé :** « Semaine 9 · du 25 au 29 octobre ».
-- **Tableau à deux colonnes :** la matière à gauche, en cursive, sur la teinte du mois ; un grand espace ligné à droite.
+- **Tableau à deux colonnes :** la matière à gauche, en lettres détachées (petites capitales), sans couleur de fond ; un grand espace ligné à droite.
 - **Rubriques :**
   - Leçons (vocabulaire, verbe, grammaire, math)
   - Lecture
@@ -128,6 +128,7 @@
   - à gauche : lundi, mardi, mercredi ;
   - à droite : jeudi, vendredi, puis une colonne avec samedi, dimanche et une zone de notes lignée.
 - **Numéro de semaine** imprimé sur chaque double page : « Semaine 1 », « Semaine 2 »…
+- **En-tête compact :** le mois et le numéro de semaine tout en haut, sur une seule ligne ; les colonnes des jours commencent juste en dessous, pour laisser le plus d'espace possible pour écrire dans les cases.
 - **En-tête du jour :** le jour en cursive, la date et un **rond** pour inscrire le jour de cycle, au-dessus d'une bande dans la teinte du mois.
 - **Cases de chaque jour, de haut en bas, sans aucun texte imprimé :**
 
