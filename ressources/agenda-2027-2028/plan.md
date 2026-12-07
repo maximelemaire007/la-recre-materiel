@@ -26,17 +26,16 @@
 ## Couverture
 - **Texte :** « Agenda 2027-2028 », en cursive noire faite main. Aucun espace pour le nom.
 - **Style :** motifs peints ou dessinés à la main, imparfaits et joyeux, sur fond crème. Les couleurs : rose, vert sauge ou olive, orange et pêche, jaune beurre, bleu ciel, lilas.
-- **Nombre :** 4 couvertures au choix (sélection à venir parmi les motifs ci-dessous).
+- **Nombre :** 5 couvertures au choix.
 - **Inspirations :** des images Pinterest qui servent seulement de référence. Les motifs seront dessinés par nous.
 
-| Motif | Couleurs |
-|---|---|
-| Rayures peintes ondulées | vert olive et rose |
-| Fleurs aquarelle | multicolore pastel sur crème |
-| Damier peint | rose et crème |
-| Sourires dessinés | noir sur crème |
-| Vague rétro | orange, rose, pêche |
-| Damier multicolore | rose, vert, orange, lilas, menthe |
+| Couverture | Motif | Couleurs | Spirale (suggestion) |
+|---|---|---|---|
+| 1 | Damier peint | rose et crème | rose |
+| 2 | Fleurs aquarelle | multicolore pastel sur crème | jaune beurre ou bleu ciel |
+| 3 | Rayures peintes ondulées | vert olive et rose | vert olive |
+| 4 | Vague rétro | orange, rose, pêche | orange |
+| 5 | Bonshommes sourires dessinés | noir sur crème | noire |
 
 - **Lien avec l'intérieur :** les pages de présentation des catégories reprennent le motif de la couverture, en version adoucie.
 
@@ -234,7 +233,7 @@ Elles ont été vérifiées avec le calendrier scolaire 2027-2028 du centre de s
 ---
 
 ## À décider
-0. **Couvertures :** on en offre **4**, à choisir parmi les 6 motifs. Il reste à décider lesquels, la couleur de la spirale de chacune, et ce qu'on met à l'endos.
+0. **Couvertures :** il reste à confirmer la couleur de la spirale de chacune et ce qu'on met à l'endos.
 1. **Feuilles de suppléance :**
    - recto seulement, ou recto-verso ?
    - perforées et détachables dans la version reliée (à vérifier avec le fournisseur) ?
