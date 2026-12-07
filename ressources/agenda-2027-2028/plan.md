@@ -24,7 +24,11 @@
 - **Intérieur :** une thématique de couleurs pastel différente chaque mois.
 
 ## Couverture
-- **Texte :** « Agenda 2027-2028 », en cursive noire faite main. Aucun espace pour le nom.
+- **Texte :** sur trois niveaux, en gris-noir, sans espace pour le nom :
+  - « agenda » en cursive fine monoligne, tout en minuscules ;
+  - « planificateur » en petites lettres espacées, police sans empattements légère ;
+  - « 2027-2028 » en police sans empattements simple.
+- **Mise en page du titre :** directement sur le motif quand le fond est calme (vague rétro, sourires). Dans une étiquette crème aux bords arrondis quand le motif est chargé (damier, fleurs, rayures).
 - **Style :** motifs peints ou dessinés à la main, imparfaits et joyeux, sur fond crème. Les couleurs : rose, vert sauge ou olive, orange et pêche, jaune beurre, bleu ciel, lilas.
 - **Nombre :** 5 couvertures au choix.
 - **Inspirations :** des images Pinterest qui servent seulement de référence. Les motifs seront dessinés par nous.
