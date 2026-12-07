@@ -9,7 +9,7 @@
 | Version | Format | Particularités |
 |---|---|---|
 | Reliée (imprimée par un fournisseur) | 9 × 12 po | Avec les pochettes plastifiées. Marge intérieure plus large pour la reliure. |
-| Non reliée (PDF) | 8,5 × 11 po | Sans les pochettes plastifiées. |
+| Non reliée (PDF à imprimer à la maison) | 8,5 × 11 po | PDF que les gens impriment eux-mêmes, sans les pochettes plastifiées. |
 | Numérique | PDF avec hyperliens | Onglets par mois et par catégorie (GoodNotes, Notability). |
 
 - **Exclus :** autocollants, relevé de notes (ce sera un cahier séparé, à faire plus tard), journées pédagogiques, numéros de jour de cycle, dates des communications et des bulletins, 100e jour, relâche.
@@ -20,7 +20,7 @@
 - **Papier :** épais et de qualité, 32 lb (environ 120 g/m²), sans transparence.
 - **Couverture :** laminée recto-verso, fini mat velours.
 - **Reliure :** spirale de couleur, assortie à la couverture choisie.
-- **Formats :** reliée en 9 × 12 po ; non reliée en 8,5 × 11 po.
+- **Format :** 9 × 12 po, relié. (La version non reliée en 8,5 × 11 po est un PDF que les gens impriment chez eux.)
 - **Intérieur :** une thématique de couleurs pastel différente chaque mois.
 
 ## Couverture
@@ -37,6 +37,7 @@
 | 4 | Vague rétro | orange, rose, pêche | orange |
 | 5 | Bonshommes sourires dessinés | noir sur crème | noire |
 
+- **Endos (toutes les couvertures) :** un fond beige uni, avec le logo La Récré en petit, en bas.
 - **Lien avec l'intérieur :** les pages de présentation des catégories reprennent le motif de la couverture, en version adoucie.
 
 ## Direction esthétique
@@ -233,7 +234,7 @@ Elles ont été vérifiées avec le calendrier scolaire 2027-2028 du centre de s
 ---
 
 ## À décider
-0. **Couvertures :** il reste à confirmer la couleur de la spirale de chacune et ce qu'on met à l'endos.
+0. **Couvertures :** il reste à confirmer la couleur de la spirale de chacune.
 1. **Feuilles de suppléance :**
    - recto seulement, ou recto-verso ?
    - perforées et détachables dans la version reliée (à vérifier avec le fournisseur) ?
