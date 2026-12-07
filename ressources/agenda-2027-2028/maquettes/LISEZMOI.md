@@ -5,6 +5,8 @@ Ces fichiers servent à regénérer les aperçus du dossier `apercus/`. Ce ne so
 - `covers.html` : la planche des 5 couvertures et de l'endos.
 - `interieur.html` : les pages intérieures. Le paramètre `?s=` choisit la double page : 1 pour l'ouverture du mois, 2 pour la planification hebdomadaire, 3 pour la semaine.
 - Les polices viennent de Google Fonts (licence libre) : Sacramento, Cormorant Garamond, Josefin Sans et Poppins.
+- Le mot « agenda » utilise Shorelines Script Bold (`shorelines.otf`), une police commerciale : le fichier n'est pas versionné (.gitignore). Il faut le copier dans ce dossier pour que la maquette s'affiche correctement.
+- La date « 2027-2028 » est un tracé vectoriel fait d'après l'étiquette fournie (`etiquette-rose.png`).
 
 Regénérer (Playwright requis) :
 

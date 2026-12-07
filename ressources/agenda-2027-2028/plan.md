@@ -25,8 +25,8 @@
 
 ## Couverture
 - **Texte :** sur deux niveaux, en gris-noir, petit et minimaliste, sans espace pour le nom :
-  - « agenda » en cursive fine monoligne (Sacramento), tout en minuscules ;
-  - « 2027-2028 » juste en dessous, décalé vers la droite, en gras (Josefin Sans), en petites lettres espacées.
+  - « agenda » en Shorelines Script Bold, tout en minuscules (police fournie par La Récré) ;
+  - « 2027-2028 » juste en dessous, décalé vers la droite, dans la même police que sur l'étiquette rose fournie (pas en Shorelines). Police exacte à confirmer ; dans les maquettes, la date est retracée d'après l'image.
 - **Polices :** les mêmes sur les 5 couvertures.
 - **Mise en page du titre :**
   - **strawberry matcha :** l'étiquette rose fournie par La Récré, reproduite telle quelle, sans le fond blanc autour (fichier `maquettes/etiquette-rose.png`) : haut et bas bombés, coins en escalier arrondis, épais contour rose, filet rose intérieur, centre crème, avec son propre lettrage « agenda » et « 2027-2028 » ;
