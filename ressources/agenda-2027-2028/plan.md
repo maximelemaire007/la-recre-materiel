@@ -28,18 +28,18 @@
   - « agenda » en cursive fine monoligne, tout en minuscules ;
   - « planificateur » en petites lettres espacées, police sans empattements légère ;
   - « 2027-2028 » en police sans empattements simple.
-- **Mise en page du titre :** directement sur le motif quand le fond est calme (vague rétro, sourires). Dans une étiquette crème aux bords arrondis quand le motif est chargé (damier, fleurs, rayures).
+- **Mise en page du titre :** petit, centré et posé directement sur le motif, sans encadré, pour qu'il se fonde dans la couverture. Sur les fleurs et les sourires, on laisse un espace libre autour du titre.
 - **Style :** motifs peints ou dessinés à la main, imparfaits et joyeux, sur fond crème. Les couleurs : rose, vert sauge ou olive, orange et pêche, jaune beurre, bleu ciel, lilas.
 - **Nombre :** 5 couvertures au choix.
 - **Inspirations :** des images Pinterest qui servent seulement de référence. Les motifs seront dessinés par nous.
 
 | Couverture | Motif | Couleurs | Spirale (suggestion) |
 |---|---|---|---|
-| 1 | Damier peint | rose et crème | rose |
-| 2 | Fleurs aquarelle | multicolore pastel sur crème | jaune beurre ou bleu ciel |
-| 3 | Rayures peintes ondulées | vert olive et rose | vert olive |
+| 1 | Damier peint à petits carreaux | rose et crème | rose |
+| 2 | Petites fleurs minimalistes | multicolore pastel sur crème | jaune beurre ou bleu ciel |
+| 3 | Rayures « strawberry matcha » | vert matcha sur rose pâle | vert matcha |
 | 4 | Vague rétro | orange, rose, pêche | orange |
-| 5 | Bonshommes sourires dessinés | noir sur crème | noire |
+| 5 | Petits bonshommes sourires dessinés | noir sur crème | noire |
 
 - **Endos (toutes les couvertures) :** un fond beige uni, avec le logo La Récré en petit, en bas.
 - **Lien avec l'intérieur :** les pages de présentation des catégories reprennent le motif de la couverture, en version adoucie.
