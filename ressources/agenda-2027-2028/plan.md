@@ -28,7 +28,7 @@
   - « agenda » en cursive fine monoligne, tout en minuscules ;
   - « planificateur » en petites lettres espacées, police sans empattements légère ;
   - « 2027-2028 » en police sans empattements simple.
-- **Mise en page du titre :** petit, centré et posé directement sur le motif, sans encadré, pour qu'il se fonde dans la couverture. Sur les fleurs et les sourires, on laisse un espace libre autour du titre.
+- **Mise en page du titre :** petit et centré. Sur le damier et les rayures, il est dans un cadre de style ancien (fond crème, double filet, coins rentrants, petit ornement au centre), de la couleur du motif. Sur les fleurs, la vague et les sourires, il est posé directement sur le fond, avec un petit espace libre autour.
 - **Style :** motifs peints ou dessinés à la main, imparfaits et joyeux, sur fond crème. Les couleurs : rose, vert sauge ou olive, orange et pêche, jaune beurre, bleu ciel, lilas.
 - **Nombre :** 5 couvertures au choix.
 - **Inspirations :** des images Pinterest qui servent seulement de référence. Les motifs seront dessinés par nous.
@@ -38,7 +38,7 @@
 | 1 | Damier peint à très petits carreaux | rose et crème | transparente |
 | 2 | Petites fleurs minimalistes, semées au hasard | multicolore pastel sur crème | jaune beurre ou bleu ciel |
 | 3 | Rayures « strawberry matcha » | vert matcha sur rose pâle | transparente |
-| 4 | Vague rétro | orange, rose, pêche | orange |
+| 4 | Vague rétro : quelques lignes qui traversent le fond beige, sans toucher le bas | orange, rose, pêche | orange |
 | 5 | Petits bonshommes sourires dessinés | noir sur crème | noire |
 
 - **Endos (toutes les couvertures) :** un fond beige uni, avec le logo La Récré en petit, en bas.
