@@ -29,8 +29,8 @@
   - « 2027-2028 » juste en dessous, décalé vers la droite, dans la même police que sur l'étiquette rose fournie (pas en Shorelines). Police exacte à confirmer ; dans les maquettes, la date est retracée d'après l'image.
 - **Polices :** les mêmes sur les 5 couvertures.
 - **Mise en page du titre :**
-  - **strawberry matcha :** l'étiquette rose fournie par La Récré, reproduite telle quelle, sans le fond blanc autour (fichier `maquettes/etiquette-rose.png`) : haut et bas bombés, coins en escalier arrondis, épais contour rose, filet rose intérieur, centre crème, avec son propre lettrage « agenda » et « 2027-2028 » ;
-  - **damier :** directement sur le fond, entouré d'un épais contour blanc qui suit la forme des lettres, comme un autocollant découpé ;
+  - **strawberry matcha :** l'étiquette rose fournie par La Récré, reproduite telle quelle, sans le fond blanc autour (fichiers `maquettes/etiquette-rose.png` et `maquettes/etiquette-rose-creme.png`) : haut et bas bombés, coins en escalier arrondis, épais contour rose, filet rose intérieur, centre beige crème (plus foncé que l'original), avec son propre lettrage « agenda » et « 2027-2028 » ;
+  - **damier :** directement sur le fond, entouré d'un contour très épais, beige crème comme le fond de la couverture (ou rose pâle), qui suit la forme des lettres, comme un autocollant découpé ;
   - **fleurs, vague et sourires :** directement sur le fond.
 - **Style :** motifs peints ou dessinés à la main, imparfaits et joyeux, sur fond crème. Les couleurs : rose, vert sauge ou olive, orange et pêche, jaune beurre, bleu ciel, lilas.
 - **Nombre :** 5 couvertures au choix.
@@ -39,10 +39,10 @@
 | Couverture | Motif | Couleurs | Spirale (suggestion) |
 |---|---|---|---|
 | 1 | Damier peint à très petits carreaux | rose pâle et crème | transparente |
-| 2 | Très grosses fleurs aquarelle, peu nombreuses, éparpillées à distance à peu près égale sans alignement, qui peuvent dépasser les bords ; jamais deux voisines de la même couleur | multicolore pastel sur crème | jaune beurre ou bleu ciel |
+| 2 | Très grosses fleurs aquarelle, peu nombreuses, éparpillées à distance à peu près égale sans alignement, qui peuvent dépasser les bords ; jamais deux voisines de la même couleur ; couleurs variées et utilisées à parts égales (rose, jaune, bleu ciel, vert, orange, lilas : 2 fleurs chacune) | multicolore pastel sur crème | jaune beurre ou bleu ciel |
 | 3 | Rayures « strawberry matcha » | vert matcha sur rose pâle | transparente |
-| 4 | Vague rétro à bandes larges, d'après le croquis de la créatrice (`apercus/croquis-vague-retro.jpg`) : les bandes partent du bord gauche, en haut, tournent franchement vers le bas, creusent une courbe en U profonde et remontent presque jusqu'en haut du bord droit ; courbes intenses, bandes très larges ; titre en haut à droite, beige en bas | orange, jaune orangé, rose pâle, rose | orange |
-| 5 | Petits bonshommes sourires, espacés également, sans former de lignes | noir sur crème (même fond que la couverture 2) | noire |
+| 4 | Vague rétro à bandes très larges, d'après l'exemple envoyé par la créatrice : les bandes partent du bord gauche tout en haut, filent vers la droite, descendent presque à la verticale au tiers gauche, tournent en bas et repartent vers le bord droit en remontant un peu, avec une petite bosse ; le rose est à l'extérieur, l'orange remplit le coin en bas à gauche ; titre en haut à droite ; fond crème pêche | orange, jaune orangé, rose pâle, rose | orange |
+| 5 | Petits bonshommes sourires, moins nombreux (environ 35), espacés également partout, sans former de lignes | noir sur crème (même fond que la couverture 2) | noire |
 
 - **Endos (toutes les couvertures) :** un fond beige uni, avec le logo La Récré en petit, en bas.
 - **Lien avec l'intérieur :** les pages de présentation des catégories reprennent le motif de la couverture, en version adoucie.
