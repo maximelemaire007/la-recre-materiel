@@ -39,8 +39,8 @@
 | 1 | Damier peint à très petits carreaux | rose pâle et crème | transparente |
 | 2 | Grosses fleurs aquarelle, peu nombreuses et espacées, qui peuvent dépasser les bords ; jamais deux voisines de la même couleur | multicolore pastel sur crème | jaune beurre ou bleu ciel |
 | 3 | Rayures « strawberry matcha » | vert matcha sur rose pâle | transparente |
-| 4 | Vague rétro en S : les bandes sortent du bord gauche, en haut, font un S et se terminent vers la droite, avec du beige en bas | orange, jaune orangé, rose pâle, rose | orange |
-| 5 | Petits bonshommes sourires, espacés également, sans former de lignes | noir sur le beige de l'endos | noire |
+| 4 | Vague rétro en S, à bandes larges : elles sortent du bord gauche, en haut, font un S et se terminent vers la droite, avec du beige en bas | orange, jaune orangé, rose pâle, rose | orange |
+| 5 | Petits bonshommes sourires, espacés également, sans former de lignes | noir sur crème (même fond que la couverture 2) | noire |
 
 - **Endos (toutes les couvertures) :** un fond beige uni, avec le logo La Récré en petit, en bas.
 - **Lien avec l'intérieur :** les pages de présentation des catégories reprennent le motif de la couverture, en version adoucie.
