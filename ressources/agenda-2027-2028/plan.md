@@ -29,7 +29,7 @@
   - « 2027-2028 » juste en dessous, décalé vers la droite, en gras (Josefin Sans), en petites lettres espacées.
 - **Polices :** les mêmes sur les 5 couvertures.
 - **Mise en page du titre :**
-  - **strawberry matcha :** dans une étiquette de style ancien (haut et bas bombés, coins en escalier arrondis, côtés légèrement bombés), crème avec un épais contour rose et un mince filet rose à l'intérieur ;
+  - **strawberry matcha :** l'étiquette rose fournie par La Récré, reproduite telle quelle, sans le fond blanc autour (fichier `maquettes/etiquette-rose.png`) : haut et bas bombés, coins en escalier arrondis, épais contour rose, filet rose intérieur, centre crème, avec son propre lettrage « agenda » et « 2027-2028 » ;
   - **damier :** directement sur le fond, entouré d'un épais contour blanc qui suit la forme des lettres, comme un autocollant découpé ;
   - **fleurs, vague et sourires :** directement sur le fond.
 - **Style :** motifs peints ou dessinés à la main, imparfaits et joyeux, sur fond crème. Les couleurs : rose, vert sauge ou olive, orange et pêche, jaune beurre, bleu ciel, lilas.
