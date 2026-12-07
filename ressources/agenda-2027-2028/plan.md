@@ -28,20 +28,19 @@
   - « agenda » en cursive fine monoligne, tout en minuscules ;
   - « 2027-2028 » juste en dessous, décalé vers la droite, en petites lettres espacées.
 - **Mise en page du titre :**
-  - **damier :** dans un médaillon rose au contour ondulé, avec une ligne pointillée blanche à l'intérieur ;
-  - **strawberry matcha :** dans une étiquette de style ancien (haut et bas bombés, coins rentrants, double contour), crème avec un contour vert matcha foncé ;
-  - **fleurs, vagues et sourires :** directement sur le fond.
+  - **strawberry matcha :** dans une étiquette de style ancien (haut et bas bombés, coins rentrants, double contour), crème avec un contour vert matcha foncé, centrée et ajustée près du texte ;
+  - **damier, fleurs, vague et sourires :** directement sur le fond.
 - **Style :** motifs peints ou dessinés à la main, imparfaits et joyeux, sur fond crème. Les couleurs : rose, vert sauge ou olive, orange et pêche, jaune beurre, bleu ciel, lilas.
 - **Nombre :** 5 couvertures au choix.
 - **Inspirations :** des images Pinterest qui servent seulement de référence. Les motifs seront dessinés par nous.
 
 | Couverture | Motif | Couleurs | Spirale (suggestion) |
 |---|---|---|---|
-| 1 | Damier peint à très petits carreaux | rose et crème | transparente |
-| 2 | Petites fleurs minimalistes, toutes de la même taille, réparties également sans alignement | multicolore pastel sur crème | jaune beurre ou bleu ciel |
+| 1 | Damier peint à très petits carreaux | rose pâle et crème | transparente |
+| 2 | Petites fleurs minimalistes, toutes de la même taille, réparties également sans alignement, jamais deux voisines de la même couleur | multicolore pastel sur crème | jaune beurre ou bleu ciel |
 | 3 | Rayures « strawberry matcha » | vert matcha sur rose pâle | transparente |
-| 4 | Vagues rétro dans le coin en bas à gauche, sur fond crème | rouge orangé, orange, sable, menthe | orange |
-| 5 | Petits bonshommes sourires, à distance égale (quinconce) | noir sur crème | noire |
+| 4 | Vague rétro d'après le modèle : bandes qui descendent du haut, s'arrondissent à gauche et repartent vers la droite, avec du beige en bas | orange, jaune orangé, rose pâle, rose | orange |
+| 5 | Petits bonshommes sourires, espacés également, sans former de lignes | noir sur crème | noire |
 
 - **Endos (toutes les couvertures) :** un fond beige uni, avec le logo La Récré en petit, en bas.
 - **Lien avec l'intérieur :** les pages de présentation des catégories reprennent le motif de la couverture, en version adoucie.
