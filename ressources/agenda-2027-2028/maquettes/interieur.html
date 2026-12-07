@@ -9,12 +9,12 @@ svg{display:block}
 </style></head><body><div id="o"></div><script>
 const W=1100,H=720,INK='#3d3734',LN='#ddd5cc',LN2='#ebe5de',T='#FCE4CF',TD='#E0975C',PAPER='#FFFFFF';
 const q=new URLSearchParams(location.search).get('s')||'1';
-let g='';
-const t=(x,y,txt,o={})=>`<text x="${x}" y="${y}" font-family="${o.f||'Jos'}" font-size="${o.s||11}" fill="${o.c||INK}" text-anchor="${o.a||'start'}" letter-spacing="${o.ls||0}" ${o.w?`stroke="${o.c||INK}" stroke-width="${o.w}"`:''}>${txt}</text>`;
+let g='';const PRINT=new URLSearchParams(location.search).get('print')=='1';
+const t=(x,y,txt,o={})=>`<text x="${x}" y="${y}" font-family="${o.f||'Jos'}" font-size="${o.s||11}" fill="${o.c||INK}" text-anchor="${o.a||'start'}" letter-spacing="${o.ls||0}" ${o.w&&!PRINT?`stroke="${o.c||INK}" stroke-width="${o.w}"`:''}>${txt}</text>`;
 const r=(x,y,w,h,o={})=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${o.fill||'none'}" stroke="${o.st||LN}" stroke-width="${o.sw||1}" ${o.rx?`rx="${o.rx}"`:''}/>`;
 const l=(x1,y1,x2,y2,o={})=>`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${o.st||LN}" stroke-width="${o.sw||1}" ${o.da?`stroke-dasharray="${o.da}"`:''}/>`;
-function pages(){let s=`<rect width="${W}" height="${H}" fill="#ece6de"/>`;s+=`<rect x="0" y="0" width="540" height="${H}" fill="${PAPER}"/><rect x="560" y="0" width="540" height="${H}" fill="${PAPER}"/>`;s+=`<rect x="520" y="0" width="20" height="${H}" fill="url(#shl)"/><rect x="560" y="0" width="20" height="${H}" fill="url(#shr)"/>`;return s}
-function spiral(){let s='';for(let y=18;y<H;y+=24){s+=`<circle cx="532" cy="${y}" r="3.2" fill="#b9b0a6"/><circle cx="568" cy="${y}" r="3.2" fill="#b9b0a6"/><path d="M532 ${y} C 532 ${y-9}, 568 ${y-9}, 568 ${y}" fill="none" stroke="#c9c1b8" stroke-width="3.2" stroke-linecap="round"/><path d="M534 ${y-4} C 545 ${y-8}, 556 ${y-8}, 566 ${y-4}" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="1"/>`}return s}
+function pages(){if(PRINT)return `<rect width="${W}" height="${H}" fill="#fff"/>`;let s=`<rect width="${W}" height="${H}" fill="#ece6de"/>`;s+=`<rect x="0" y="0" width="540" height="${H}" fill="${PAPER}"/><rect x="560" y="0" width="540" height="${H}" fill="${PAPER}"/>`;s+=`<rect x="520" y="0" width="20" height="${H}" fill="url(#shl)"/><rect x="560" y="0" width="20" height="${H}" fill="url(#shr)"/>`;return s}
+function spiral(){if(PRINT)return '';let s='';for(let y=18;y<H;y+=24){s+=`<circle cx="532" cy="${y}" r="3.2" fill="#b9b0a6"/><circle cx="568" cy="${y}" r="3.2" fill="#b9b0a6"/><path d="M532 ${y} C 532 ${y-9}, 568 ${y-9}, 568 ${y}" fill="none" stroke="#c9c1b8" stroke-width="3.2" stroke-linecap="round"/><path d="M534 ${y-4} C 545 ${y-8}, 556 ${y-8}, 566 ${y-4}" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="1"/>`}return s}
 const defs=`<defs><linearGradient id="shl" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".07"/></linearGradient><linearGradient id="shr" x1="1" x2="0"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".07"/></linearGradient></defs>`;
 function leaf(x,y,sc=1,rot=0){return `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${sc})" fill="none" stroke="${TD}" stroke-width="1.1" stroke-linecap="round"><path d="M0 0 C 8 -14, 26 -16, 34 -12 C 30 -2, 16 8, 0 0 Z"/><path d="M0 0 C 10 -6, 20 -9, 30 -11"/><path d="M-2 2 C -6 6, -8 10, -8 14"/></g>`}
 function hdrMonth(x,y){return t(x,y,'octobre',{f:'Sac',s:44,w:.3})+t(x+128,y-2,'2027',{f:'JosB',s:11,ls:2})}
@@ -58,5 +58,5 @@ function semaine(){let s=pages();
  s+=t(sx+4,414,'notes',{f:'Sac',s:22,w:.2})+`<rect x="${sx}" y="421" width="${sw}" height="7" fill="${T}"/>`;for(let y=452;y<=690;y+=22)s+=l(sx,y,sx+sw,y,{st:LN2});
  return s+spiral()}
 const body=q=='1'?ouverture():q=='2'?planif():semaine();
-document.getElementById('o').innerHTML=`<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${defs}${body}</svg>`;
+if(PRINT){document.body.style.background='#fff';let h='<style>@page{size:9in 12in;margin:0}body{margin:0}svg{page-break-after:always}</style>';[ouverture(),planif(),semaine()].forEach(b=>{[0,560].forEach(ox=>{h+=`<svg xmlns="http://www.w3.org/2000/svg" width="9in" height="12in" viewBox="${ox} 0 540 720">${defs}${b}</svg>`})});document.getElementById('o').innerHTML=h}else document.getElementById('o').innerHTML=`<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${defs}${body}</svg>`;
 </script></body></html>
