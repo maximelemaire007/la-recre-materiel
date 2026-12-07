@@ -25,18 +25,9 @@
 
 ## Couverture
 - **Texte :** sur deux niveaux, en gris-noir, petit et minimaliste, sans espace pour le nom :
-  - « agenda » en minuscules, dans une écriture manuscrite ;
-  - « 2027-2028 » juste en dessous, décalé vers la droite, **en gras**, en petites lettres espacées.
-- **Polices (différentes pour chaque couverture) :**
-
-| Couverture | « agenda » | « 2027-2028 » |
-|---|---|---|
-| 1 Damier | Sacramento (cursive fine) | Josefin Sans gras |
-| 2 Fleurs | Ms Madi (cursive élégante) | Quicksand gras |
-| 3 Strawberry matcha | Pinyon Script (calligraphie ancienne) | Cormorant Garamond gras |
-| 4 Vague rétro | Yellowtail (script rétro) | Poppins demi-gras |
-| 5 Sourires | Caveat (écriture au crayon) | Nunito extra-gras |
-
+  - « agenda » en cursive fine monoligne (Sacramento), tout en minuscules ;
+  - « 2027-2028 » juste en dessous, décalé vers la droite, en gras (Josefin Sans), en petites lettres espacées.
+- **Polices :** les mêmes sur les 5 couvertures.
 - **Mise en page du titre :**
   - **strawberry matcha :** dans une étiquette de style ancien (haut et bas bombés, coins rentrants, double contour), crème avec un contour vert matcha foncé, un filet pointillé intérieur, des volutes et un petit losange en haut et en bas ; centrée sur le mot « agenda », avec le même espace à gauche et à droite ;
   - **damier, fleurs, vague et sourires :** directement sur le fond.
@@ -49,7 +40,7 @@
 | 1 | Damier peint à très petits carreaux | rose pâle et crème | transparente |
 | 2 | Très grosses fleurs aquarelle, peu nombreuses, éparpillées à distance à peu près égale sans alignement, qui peuvent dépasser les bords ; jamais deux voisines de la même couleur | multicolore pastel sur crème | jaune beurre ou bleu ciel |
 | 3 | Rayures « strawberry matcha » | vert matcha sur rose pâle | transparente |
-| 4 | Vague rétro à bandes larges, d'après le croquis de la créatrice (`apercus/croquis-vague-retro.jpg`) : les bandes partent du bord gauche, en haut, descendent en diagonale, s'arrondissent en bas et remontent vers le bord droit ; titre en haut à droite, beige en bas | orange, jaune orangé, rose pâle, rose | orange |
+| 4 | Vague rétro à bandes larges, d'après le croquis de la créatrice (`apercus/croquis-vague-retro.jpg`) : les bandes partent du bord gauche, en haut, descendent en diagonale, font une courbe prononcée en bas et remontent haut sur le bord droit ; bandes très larges ; titre en haut à droite, beige en bas | orange, jaune orangé, rose pâle, rose | orange |
 | 5 | Petits bonshommes sourires, espacés également, sans former de lignes | noir sur crème (même fond que la couverture 2) | noire |
 
 - **Endos (toutes les couvertures) :** un fond beige uni, avec le logo La Récré en petit, en bas.
