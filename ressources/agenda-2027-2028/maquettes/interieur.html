@@ -1,0 +1,62 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Sac;src:url(sacramento.ttf)}
+@font-face{font-family:Cor;src:url(cormorant.ttf)}
+@font-face{font-family:Jos;src:url(JosefinSans300.ttf)}
+@font-face{font-family:Jos4;src:url(JosefinSans400.ttf)}
+@font-face{font-family:JosB;src:url(JosefinSans700.ttf)}
+body{margin:0;background:#ece6de}
+svg{display:block}
+</style></head><body><div id="o"></div><script>
+const W=1100,H=720,INK='#3d3734',LN='#ddd5cc',LN2='#ebe5de',T='#F5DED2',TD='#C9906F',PAPER='#FFFDF9';
+const q=new URLSearchParams(location.search).get('s')||'1';
+let g='';
+const t=(x,y,txt,o={})=>`<text x="${x}" y="${y}" font-family="${o.f||'Jos'}" font-size="${o.s||11}" fill="${o.c||INK}" text-anchor="${o.a||'start'}" letter-spacing="${o.ls||0}" ${o.w?`stroke="${o.c||INK}" stroke-width="${o.w}"`:''}>${txt}</text>`;
+const r=(x,y,w,h,o={})=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${o.fill||'none'}" stroke="${o.st||LN}" stroke-width="${o.sw||1}" ${o.rx?`rx="${o.rx}"`:''}/>`;
+const l=(x1,y1,x2,y2,o={})=>`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${o.st||LN}" stroke-width="${o.sw||1}" ${o.da?`stroke-dasharray="${o.da}"`:''}/>`;
+function pages(){let s=`<rect width="${W}" height="${H}" fill="#ece6de"/>`;s+=`<rect x="0" y="0" width="540" height="${H}" fill="${PAPER}"/><rect x="560" y="0" width="540" height="${H}" fill="${PAPER}"/>`;s+=`<rect x="520" y="0" width="20" height="${H}" fill="url(#shl)"/><rect x="560" y="0" width="20" height="${H}" fill="url(#shr)"/>`;return s}
+function spiral(){let s='';for(let y=18;y<H;y+=24){s+=`<circle cx="532" cy="${y}" r="3.2" fill="#b9b0a6"/><circle cx="568" cy="${y}" r="3.2" fill="#b9b0a6"/><path d="M532 ${y} C 532 ${y-9}, 568 ${y-9}, 568 ${y}" fill="none" stroke="#c9c1b8" stroke-width="3.2" stroke-linecap="round"/><path d="M534 ${y-4} C 545 ${y-8}, 556 ${y-8}, 566 ${y-4}" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="1"/>`}return s}
+const defs=`<defs><linearGradient id="shl" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".07"/></linearGradient><linearGradient id="shr" x1="1" x2="0"><stop offset="0" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".07"/></linearGradient></defs>`;
+function leaf(x,y,sc=1,rot=0){return `<g transform="translate(${x} ${y}) rotate(${rot}) scale(${sc})" fill="none" stroke="${TD}" stroke-width="1.1" stroke-linecap="round"><path d="M0 0 C 8 -14, 26 -16, 34 -12 C 30 -2, 16 8, 0 0 Z"/><path d="M0 0 C 10 -6, 20 -9, 30 -11"/><path d="M-2 2 C -6 6, -8 10, -8 14"/></g>`}
+function hdrMonth(x,y){return t(x,y,'octobre',{f:'Sac',s:44,w:.3})+t(x+128,y-2,'2027',{f:'JosB',s:11,ls:2})}
+// ===== 1. Ouverture du mois =====
+function ouverture(){let s=pages();
+ // gauche : à faire + notes de réunions
+ s+=hdrMonth(40,78)+leaf(470,64,1,-10);
+ s+=t(40,118,'À FAIRE CE MOIS-CI',{f:'JosB',s:10,ls:2.2,c:TD});s+=l(40,126,500,126,{st:T,sw:2});
+ for(let i=0;i<9;i++){const y=148+i*24;s+=r(42,y-10,10,10,{st:'#cbbfb3',rx:2})+l(60,y+1,270,y+1,{st:LN2});const x2=290;s+=r(x2,y-10,10,10,{st:'#cbbfb3',rx:2})+l(x2+18,y+1,500,y+1,{st:LN2})}
+ s+=t(40,388,'NOTES DE RÉUNIONS',{f:'JosB',s:10,ls:2.2,c:TD});s+=l(40,396,500,396,{st:T,sw:2});
+ for(let b=0;b<2;b++){const y0=414+b*146;s+=`<rect x="40" y="${y0}" width="460" height="22" fill="${T}" opacity=".6" rx="3"/>`+t(48,y0+15,'réunion :',{f:'Jos4',s:10})+t(300,y0+15,'date :',{f:'Jos4',s:10});for(let i=1;i<=5;i++)s+=l(40,y0+22+i*22,500,y0+22+i*22,{st:LN2})}
+ // droite : calendrier
+ const X=594,Wc=472/7,Y=128,Hc=88;
+ s+=t(1066,78,'calendrier',{f:'Sac',s:34,a:'end',w:.3});
+ const jours=['dim','lun','mar','mer','jeu','ven','sam'];
+ jours.forEach((j,i)=>{s+=`<rect x="${X+i*Wc}" y="${Y-26}" width="${Wc}" height="22" fill="${T}"/>`+t(X+i*Wc+Wc/2,Y-11,j,{f:'Jos4',s:10,a:'middle',ls:1})});
+ const ev={5:'Journée mondiale<br>des enseignants',11:'Action de grâces',31:'Halloween'};
+ for(let d=1;d<=31;d++){const idx=d+4;const c=idx%7,row=Math.floor(idx/7);const x=X+c*Wc,y=Y+row*Hc;s+=t(x+6,y+15,d,{f:'Jos4',s:11});if(ev[d])ev[d].split('<br>').forEach((e,k)=>s+=t(x+6,y+Hc-18+k*10-(ev[d].includes('<br>')?8:0),e,{f:'Jos',s:7.5,c:TD}))}
+ for(let i=0;i<=7;i++)s+=l(X+i*Wc,Y,X+i*Wc,Y+6*Hc);for(let j=0;j<=6;j++)s+=l(X,Y+j*Hc,X+7*Wc,Y+j*Hc);
+ s+=t(594,Y+6*Hc+24,'Semaines 6 à 9',{f:'Jos',s:9,c:'#9b918a',ls:1});
+ return s+spiral()}
+// ===== 2. Planification hebdomadaire (2 pages) =====
+function planif(){let s=pages();const rows=['Leçons','Lecture','Écriture','Grammaire','Mathématique','Univers social','Science et techno','CCQ','Arts','Plan de travail'];
+ [[0,8,'du 18 au 22 octobre'],[560,9,'du 25 au 29 octobre']].forEach(([ox,n,d])=>{const X=ox+34,Wd=472;s+=t(X,66,'planification',{f:'Sac',s:30,w:.25})+t(X+Wd,60,'SEMAINE '+n,{f:'JosB',s:11,ls:2.4,a:'end'})+t(X+Wd,76,d,{f:'Jos',s:10,a:'end',c:'#8c827b'});
+  const Y=96,Hr=59.5;rows.forEach((lab,i)=>{const y=Y+i*Hr;s+=`<rect x="${X}" y="${y}" width="112" height="${Hr}" fill="${T}" opacity="${i%2?'.55':'.8'}"/>`+t(X+10,y+Hr/2+6,lab=='CCQ'?'CCQ':lab.toLowerCase(),{f:'Sac',s:lab.length>14?17:20,w:.2});for(let k=1;k<=2;k++)s+=l(X+124,y+k*Hr/3,X+Wd,y+k*Hr/3,{st:LN2,da:'2 3'});s+=l(X,y,X+Wd,y)});
+  s+=l(X,Y+rows.length*Hr,X+Wd,Y+rows.length*Hr)+l(X+112,Y,X+112,Y+rows.length*Hr);});
+ return s+spiral()}
+// ===== 3. Semaine =====
+function semaine(){let s=pages();
+ const units=[['p',1.45],['r',.3],['p',1.45],['r',.3],['p',1.45],['d',.45],['p',1.45],['r',.3],['p',1.45],['f',.55]];const tot=units.reduce((a,u)=>a+u[1],0);const Y0=142,GH=544,U=GH/tot;
+ const col=(x,w,name,date)=>{let c='';c+=t(x+6,120,name,{f:'Sac',s:25,w:.2})+t(x+w-30,120,date,{f:'JosB',s:12,a:'end'})+`<circle cx="${x+w-14}" cy="116" r="9" fill="none" stroke="${TD}" stroke-width="1"/>`;c+=`<rect x="${x}" y="130" width="${w}" height="8" fill="${T}"/>`;let y=Y0;units.forEach(([k,h])=>{const hh=h*U;if(k=='d'||k=='f')c+=`<rect x="${x}" y="${y}" width="${w}" height="${hh}" fill="${T}" opacity=".7"/>`;c+=r(x,y,w,hh);y+=hh});return c};
+ s+=hdrMonth(34,70)+leaf(250,58,.9,-15);
+ const L=[['lundi',25],['mardi',26],['mercredi',27]],R=[['jeudi',28],['vendredi',29]];const cw=157.3;
+ L.forEach((d,i)=>s+=col(34+i*cw,cw,d[0],d[1]));R.forEach((d,i)=>s+=col(594+i*cw,cw,d[0],d[1]));
+ s+=t(1066,66,'SEMAINE 9',{f:'JosB',s:11,ls:2.4,a:'end'})+t(1066,82,'du 25 au 29 octobre',{f:'Jos',s:10,a:'end',c:'#8c827b'});
+ const sx=594+2*cw+10,sw=1066-sx;
+ [['samedi',30,''],['dimanche',31,'Halloween']].forEach(([n,d,e],i)=>{const y=Y0+i*118- (i?0:0);s+=t(sx+4,y-8+ (i?0:-14),'',{});});
+ // samedi / dimanche
+ s+=t(sx+4,120,'samedi',{f:'Sac',s:22,w:.2})+t(sx+sw,120,'30',{f:'JosB',s:12,a:'end'})+`<rect x="${sx}" y="130" width="${sw}" height="8" fill="${T}"/>`+r(sx,142,sw,96);
+ s+=t(sx+4,268,'dimanche',{f:'Sac',s:22,w:.2})+t(sx+sw,268,'31',{f:'JosB',s:12,a:'end'})+`<rect x="${sx}" y="278" width="${sw}" height="8" fill="${T}"/>`+r(sx,290,sw,96)+t(sx+8,306,'Halloween',{f:'Jos',s:8,c:TD});
+ s+=t(sx+4,420,'notes',{f:'Sac',s:22,w:.2})+`<rect x="${sx}" y="430" width="${sw}" height="8" fill="${T}"/>`;for(let y=462;y<=686;y+=22)s+=l(sx,y,sx+sw,y,{st:LN2});
+ return s+spiral()}
+const body=q=='1'?ouverture():q=='2'?planif():semaine();
+document.getElementById('o').innerHTML=`<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${defs}${body}</svg>`;
+</script></body></html>

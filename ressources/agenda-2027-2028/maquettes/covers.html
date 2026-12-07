@@ -1,0 +1,76 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Sac;src:url(sacramento.ttf)}
+@font-face{font-family:Cor;src:url(cormorant.ttf)}
+@font-face{font-family:Jos;src:url(JosefinSans300.ttf)}
+@font-face{font-family:JosB;src:url(JosefinSans700.ttf)}
+@font-face{font-family:Madi;src:url(MsMadi.ttf)}
+@font-face{font-family:Quick;src:url(Quicksand700.ttf)}
+@font-face{font-family:Pinyon;src:url(PinyonScript400.ttf)}
+@font-face{font-family:CorB;src:url(CormorantGaramond700.ttf)}
+@font-face{font-family:Yell;src:url(Yellowtail400.ttf)}
+@font-face{font-family:PopB;src:url(Poppins600.ttf)}
+@font-face{font-family:Oooh;src:url(OoohBaby.ttf)}
+@font-face{font-family:Nun;src:url(Nunito800.ttf)}
+@font-face{font-family:Cav;src:url(Caveat.ttf)}
+@font-face{font-family:Pop;src:url(Poppins400.ttf)}
+body{margin:0;background:#efe9e1;font-family:Inter,sans-serif;color:#3a342e}
+h1{font:500 40px Cor;text-align:center;margin:34px 0 4px;letter-spacing:.5px}
+p.sub{text-align:center;margin:0 0 30px;font-size:15px;color:#857a6f}
+.grid{display:grid;grid-template-columns:repeat(3,560px);gap:46px 40px;justify-content:center;padding-bottom:50px}
+.item{text-align:center}
+.cap{margin-top:14px;font-size:17px;font-weight:600}
+.cap small{display:block;font-weight:400;color:#857a6f;font-size:14px;margin-top:3px}
+svg{filter:drop-shadow(0 10px 18px rgba(60,40,20,.18))}
+.title{font-family:Sac;fill:#1d1d1d;stroke:#1d1d1d;stroke-width:1.8px}
+</style></head><body>
+<h1>Agenda 2027-2028 · propositions de couvertures</h1>
+<p class="sub">Maquettes de travail · format 9 × 12 po · couverture mat velours · spirale assortie</p>
+<div class="grid" id="g"></div>
+<script>
+const W=540,H=720,NS='http://www.w3.org/2000/svg';
+let seed=7;const rnd=()=>{seed=(seed*16807)%2147483647;return (seed-1)/2147483646};
+const defs=`<defs>
+<filter id="wob" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="9"/></filter>
+<filter id="wob2" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="8"/><feDisplacementMap in="SourceGraphic" scale="5"/></filter>
+<filter id="paint"><feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" seed="2" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -0.9 0.55" result="m"/><feComposite in="m" in2="SourceGraphic" operator="in" result="t"/><feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="t"/></feMerge></filter>
+<filter id="water" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="3" seed="5"/><feDisplacementMap in="SourceGraphic" scale="10" result="d"/><feGaussianBlur in="d" stdDeviation="1.2"/></filter>
+<filter id="water2" x="-20%" y="-20%" width="140%" height="140%"><feTurbulence type="fractalNoise" baseFrequency="0.08" numOctaves="2" seed="5"/><feDisplacementMap in="SourceGraphic" scale="3.5" result="d"/><feGaussianBlur in="d" stdDeviation=".5"/></filter>
+<filter id="wob3" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="2" seed="11"/><feDisplacementMap in="SourceGraphic" scale="2.6"/></filter>
+<filter id="wobU" filterUnits="userSpaceOnUse" x="-100" y="-100" width="800" height="1000"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="8"/><feDisplacementMap in="SourceGraphic" scale="5"/></filter>
+<filter id="waterU" filterUnits="userSpaceOnUse" x="-100" y="-100" width="800" height="1000"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="3" seed="5"/><feDisplacementMap in="SourceGraphic" scale="9" result="d"/><feGaussianBlur in="d" stdDeviation="1"/></filter>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency="0.75" numOctaves="2" seed="4"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 0.05"/></feComponentTransfer></filter>
+<clipPath id="clip"><rect x="20" y="0" width="${W-20}" height="${H}" rx="10"/></clipPath>
+</defs>`;
+function spiral(col){let s='';const clear=col==='clear';for(let y=26;y<H-10;y+=27){s+=`<circle cx="44" cy="${y}" r="4.2" fill="#3b332c" opacity=".45"/>`;const d=`M45 ${y} C 28 ${y-3}, 4 ${y-1}, 6 ${y+8} C 8 ${y+15}, 30 ${y+13}, 40 ${y+9}`;if(clear){s+=`<path d="${d}" fill="none" stroke="#8d8a86" stroke-opacity=".45" stroke-width="6.5" stroke-linecap="round"/><path d="${d}" fill="none" stroke="#ffffff" stroke-opacity=".75" stroke-width="4" stroke-linecap="round"/>`}else{s+=`<path d="${d}" fill="none" stroke="${col}" stroke-width="5.5" stroke-linecap="round"/>`}s+=`<path d="M42 ${y-1} C 30 ${y-3}, 14 ${y-2}, 12 ${y+3}" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="1.6" stroke-linecap="round"/>`}return s}
+const F={dam:{s:'Sac',k:1,sw:.4,d:'JosB',dk:.26,ls:.03,dx:.6},fle:{s:'Madi',k:1.05,sw:.3,d:'Quick',dk:.25,ls:.03,dx:.55},mat:{s:'Pinyon',k:.82,sw:.2,d:'CorB',dk:.3,ls:.02,dx:.55},vag:{s:'Yell',k:.95,sw:0,d:'PopB',dk:.23,ls:.03,dx:.55},sou:{s:'Cav',k:1.15,sw:.2,d:'Nun',dk:.24,ls:.03,dx:.5}};
+function title(x,y,rot,size=62,f=F.dam){const S=size*f.k;return `<g fill="#2b2826"><text x="${x}" y="${y}" font-family="${f.s}" font-size="${S}" text-anchor="middle" stroke="#2b2826" stroke-width="${f.sw}">agenda</text><text x="${x+size*f.dx}" y="${y+size*0.42}" font-family="${f.d}" font-size="${size*f.dk}" letter-spacing="${size*f.ls}" text-anchor="middle">2027-2028</text></g>`}
+function tag(x,y){return '';}
+function cadre(cx,cy,col,W1=320,H1=205,fill='#FCF6EE'){const sh=(w,h,r)=>{const x0=cx-w/2,x1=cx+w/2,y0=cy-h/2,y1=cy+h/2;return `M${x0+r} ${y0} L${x1-r} ${y0} A${r} ${r} 0 0 0 ${x1} ${y0+r} L${x1} ${y1-r} A${r} ${r} 0 0 0 ${x1-r} ${y1} L${x0+r} ${y1} A${r} ${r} 0 0 0 ${x0} ${y1-r} L${x0} ${y0+r} A${r} ${r} 0 0 0 ${x0+r} ${y0} Z`};let g=`<path d="${sh(W1,H1,22)}" fill="${fill}" stroke="${col}" stroke-width="1.8"/><path d="${sh(W1-14,H1-14,16)}" fill="none" stroke="${col}" stroke-width=".8"/>`;[[cx-W1/2,cy-H1/2],[cx+W1/2,cy-H1/2],[cx-W1/2,cy+H1/2],[cx+W1/2,cy+H1/2]].forEach(([a,b])=>{g+=`<circle cx="${a+(a<cx?9:-9)}" cy="${b+(b<cy?9:-9)}" r="2.2" fill="${col}"/>`});[cy-H1/2,cy+H1/2].forEach(b=>{g+=`<path d="M${cx-24} ${b} q12 ${b<cy?-7:7} 24 0 q12 ${b<cy?7:-7} 24 0" fill="${fill}" stroke="${col}" stroke-width="1.3"/><rect x="${cx-4}" y="${b-4}" width="8" height="8" transform="rotate(45 ${cx} ${b})" fill="${col}"/>`});return g}
+function cover(bg,pattern,tl,spCol){return `<svg xmlns="${NS}" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${defs}<g clip-path="url(#clip)"><rect x="0" y="0" width="${W}" height="${H}" fill="${bg}"/>${pattern}<rect width="${W}" height="${H}" filter="url(#grain)"/></g>${tl}${spiral(spCol)}</svg>`}
+// 1 damier rose
+function damier(){let s='<g filter="url(#wob3)"><g filter="url(#paint)">';const c=32;for(let r=-1;r<24;r++)for(let k=-1;k<18;k++)if((r+k)%2==0)s+=`<rect x="${k*c+6}" y="${r*c+12}" width="${c+1}" height="${c+1}" fill="${['#FAD3DA','#F9CDD5','#FBD8DE'][(r*3+k)%3<0?0:(r*3+k)%3]}"/>`;return s+'</g></g>'}
+// 2 fleurs
+function fleur(x,y,r,col,cen,rot){let s=`<g transform="translate(${x} ${y}) rotate(${rot})" opacity=".9">`;for(let i=0;i<5;i++){const a=i*72*Math.PI/180;s+=`<circle cx="${Math.cos(a)*r*.55}" cy="${Math.sin(a)*r*.55}" r="${r*.52}" fill="${col}"/>`}s+=`<circle r="${r*.4}" fill="${col}"/><circle r="${r*.17}" fill="${cen}"/></g>`;return s}
+function fleurs(){const P=[['#F7C3D2','#FBE39A'],['#FBE08E','#F49556'],['#C6E1F4','#E6EC8A'],['#C9DE96','#C6E1F4'],['#F6A266','#F7C3D2'],['#EDB6D6','#E6EC8A']];let s='<g filter="url(#waterU)">';const pts=poisson(190,-40,-50,620,780,(x,y)=>x>130&&x<455&&y>185&&y<405,0.12);const col=[];pts.forEach((p,i)=>{const near=new Set();pts.forEach((q,j)=>{if(j<i&&Math.hypot(p[0]-q[0],p[1]-q[1])<300)near.add(col[j])});const opts=[0,1,2,3,4,5].filter(c=>!near.has(c));const c=opts.length?opts[Math.floor(rnd()*opts.length)]:Math.floor(rnd()*6);col.push(c);const pp=P[c];s+=fleur(p[0],p[1],74,pp[0],pp[1],rnd()*72)});return s+'</g>'}
+// 3 rayures
+function rayures(){let s='<g filter="url(#wob)"><g filter="url(#paint)">';for(let x=-10;x<W+40;x+=56)s+=`<rect x="${x}" y="-20" width="28" height="${H+40}" fill="#AEC38B"/>`;return s+'</g></g>'}
+// 4 vague
+function vague(){const P='M -40 40 C 200 30, 305 110, 305 265 C 305 360, 310 440, 385 468 C 470 498, 520 380, 545 200 C 552 150, 560 110, 575 60';const w=48;const cols=[['#F27D2C',8],['#F6A12A',6],['#F6DEE5',4],['#F4B8CE',2]];let s='';cols.forEach(([c,k])=>{s+=`<path d="${P}" fill="none" stroke="${c}" stroke-width="${w*k}" stroke-linejoin="round"/>`});s+=`<path d="${P} L 650 60 L 650 -80 L -40 -80 Z" fill="#F3E6D9"/>`;return `<g filter="url(#wobU)">${s}</g>`}
+// 5 sourires
+function poisson(r,x0,y0,x1,y1,skip,spread=1){const pts=[],act=[];const add=p=>{pts.push(p);act.push(p)};let sd;do{sd=[x0+rnd()*(x1-x0),y0+rnd()*(y1-y0)]}while(skip(sd[0],sd[1]));add(sd);while(act.length){const i=Math.floor(rnd()*act.length),c=act[i];let ok=false;for(let t=0;t<80;t++){const a=rnd()*6.283,d=r*(1+rnd()*spread);const q=[c[0]+Math.cos(a)*d,c[1]+Math.sin(a)*d];if(q[0]<x0||q[0]>x1||q[1]<y0||q[1]>y1||skip(q[0],q[1]))continue;if(pts.some(p=>Math.hypot(p[0]-q[0],p[1]-q[1])<r))continue;add(q);ok=true;break}if(!ok)act.splice(i,1)}return pts.filter(p=>!skip(p[0],p[1]))}
+function retro(cx,cy,col,w,h,fill='#FCF6EE'){const r=11,nx=Math.round(w/(2*r)),ny=Math.round(h/(2*r));const W=nx*2*r,Hh=ny*2*r,x0=cx-W/2,y0=cy-Hh/2;let d=`M${x0} ${y0}`;for(let i=0;i<nx;i++)d+=` a${r} ${r} 0 0 1 ${2*r} 0`;for(let i=0;i<ny;i++)d+=` a${r} ${r} 0 0 1 0 ${2*r}`;for(let i=0;i<nx;i++)d+=` a${r} ${r} 0 0 1 ${-2*r} 0`;for(let i=0;i<ny;i++)d+=` a${r} ${r} 0 0 1 0 ${-2*r}`;d+='Z';return `<path d="${d}" fill="${fill}" stroke="${col}" stroke-width="2"/><rect x="${x0+9}" y="${y0+9}" width="${W-18}" height="${Hh-18}" rx="${(Hh-18)/2}" fill="none" stroke="${col}" stroke-width="1.2"/>`}
+function festo(cx,cy,a,b,fill,dash){const pt=(k,t)=>{const c=Math.cos(t),si=Math.sin(t);const sx=Math.sign(c)*Math.pow(Math.abs(c),0.85),sy=Math.sign(si)*Math.pow(Math.abs(si),0.85);const m=1+0.04*Math.cos(10*t);return [cx+a*k*sx*m,cy+b*k*sy*m]};const path=k=>{let d='';for(let i=0;i<=240;i++){const [x,y]=pt(k,i/240*6.2832);d+=(i?'L':'M')+x.toFixed(1)+' '+y.toFixed(1)}return d+'Z'};return `<path d="${path(1)}" fill="${fill}"/><path d="${path(.88)}" fill="none" stroke="${dash}" stroke-width="1.3" stroke-dasharray="4 3"/>`}
+function etiquette(cx,cy,w,h,col,fill='#FCF6EE'){const f=(k,sw)=>{const W=w*k,H=h*k,x0=cx-W/2,x1=cx+W/2,y0=cy-H/2,y1=cy+H/2,r=12*k,o=7*k,bl=13*k,sb=7*k;return `<path d="M${x0+r} ${y0+o} Q${cx} ${y0-bl} ${x1-r} ${y0+o} A${r} ${r} 0 0 0 ${x1} ${y0+o+r} Q${x1+sb} ${cy} ${x1} ${y1-o-r} A${r} ${r} 0 0 0 ${x1-r} ${y1-o} Q${cx} ${y1+bl} ${x0+r} ${y1-o} A${r} ${r} 0 0 0 ${x0} ${y1-o-r} Q${x0-sb} ${cy} ${x0} ${y0+o+r} A${r} ${r} 0 0 0 ${x0+r} ${y0+o} Z" fill="${k==1?fill:'none'}" stroke="${col}" stroke-width="${sw}"/>`};return f(1,3.2)+f(.91,1.2)+`<g stroke-dasharray="1.5 3">${f(.84,1).replace('stroke-width','stroke-linecap="round" stroke-width')}</g>`+orne(cx,cy-h/2-6,1)+orne(cx,cy+h/2+6,-1)+`<circle cx="${cx-w/2-9}" cy="${cy}" r="2.4" fill="${col}"/><circle cx="${cx+w/2+9}" cy="${cy}" r="2.4" fill="${col}"/>`}
+function orne(cx,y,dir){const sc=(sx)=>`<path transform="translate(${cx} ${y}) scale(${sx} ${dir})" d="M 7 0 C 14 -9, 30 -10, 36 -3 C 40 2, 35 8, 29 5 C 25 3, 26 -2, 30 -2 M 36 -3 C 42 -6, 50 -4, 56 0" fill="none" stroke="#6F8A52" stroke-width="1.3" stroke-linecap="round"/>`;return sc(1)+sc(-1)+`<rect x="${cx-4}" y="${y-4-6*dir}" width="8" height="8" transform="rotate(45 ${cx} ${y-6*dir})" fill="#6F8A52"/>`}
+function smile(x,y,rot,v){const eye=v?`<circle cx="-8" cy="-6" r="3"/><circle cx="8" cy="-6" r="3"/>`:`<circle cx="-7" cy="-7" r="3"/><circle cx="4" cy="-8" r="3"/>`;return `<g transform="translate(${x} ${y}) rotate(${rot}) scale(.55)" fill="#1d1d1d"><path d="M -24 2 C -25 -18, -6 -27, 6 -24 C 22 -21, 28 -6, 23 9 C 18 23, 0 27, -11 22 C -21 18, -24 10, -24 2" fill="none" stroke="#1d1d1d" stroke-width="5" stroke-linecap="round"/>${eye}<path d="M -12 6 C -6 15, 7 15, 12 5" fill="none" stroke="#1d1d1d" stroke-width="4.2" stroke-linecap="round"/></g>`}
+function sourires(){let s='<g filter="url(#wob2)">';poisson(70,45,15,555,725,(x,y)=>x>180&&x<425&&y>232&&y<378).forEach(([x,y])=>{s+=smile(x,y,rnd()*360,rnd()>.5)});return s+'</g>'}
+function label(){return `<g filter="url(#wob2)"><rect x="95" y="175" width="390" height="250" rx="40" fill="#FBF3E8"/></g>`}
+const C=[
+ ['Damier rose','reliure transparente',cover('#FBF3E8',damier(),title(282,300,0),'clear')],
+ ['Grosses fleurs','spirale jaune beurre',cover('#FDFAF3',fleurs(),title(282,300,0,62,F.dam),'#F2D178')],
+ ['Rayures strawberry matcha','reliure transparente',cover('#F9DDE2',rayures(),etiquette(284,291,226,118,'#6F8A52')+title(284,300,0,62,F.dam),'clear')],
+ ['Vague rétro','spirale orange',cover('#F3E6D9',vague(),title(410,240,0,62,F.dam),'#F07A2B')],
+ ['Bonshommes sourires','spirale noire',cover('#FDFAF3',sourires(),title(282,300,0,62,F.dam),'#2b2622')],
+ ['Endos (les 5 couvertures)','fond beige uni, logo en petit en bas',`<svg xmlns="${NS}" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${defs}<g clip-path="url(#clip)"><rect width="${W}" height="${H}" fill="#E8DCCB"/><rect width="${W}" height="${H}" filter="url(#grain)"/></g><g transform="translate(${W/2+10} ${H-60})" text-anchor="middle"><circle r="22" fill="none" stroke="#8a7a68" stroke-width="1.5" stroke-dasharray="4 3"/><text y="5" font-size="10" fill="#8a7a68" font-family="Inter">logo</text><text y="40" font-size="11" fill="#8a7a68" font-family="Inter">La Récré</text></g></svg>`]];
+document.getElementById('g').innerHTML=C.map((c,i)=>`<div class="item">${c[2]}<div class="cap">${i<5?(i+1)+' · ':''}${c[0]}<small>${c[1]}</small></div></div>`).join('');
+</script></body></html>

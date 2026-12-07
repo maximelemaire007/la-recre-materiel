@@ -103,6 +103,8 @@
     - **c) Pages hebdomadaires de l'agenda.**
 22. En juin, après la semaine 41 : une page de préparation de l'année prochaine (idées, notes, à faire).
 
+*Maquettes : `apercus/interieur-1-ouverture-du-mois.png`, `apercus/interieur-2-planification-hebdomadaire.png`, `apercus/interieur-3-semaine.png` (exemple d'octobre 2027).*
+
 ### Page de planification hebdomadaire
 - **Titre imprimé :** « Semaine 9 · du 25 au 29 octobre ».
 - **Tableau à deux colonnes :** la matière à gauche, en cursive, sur la teinte du mois ; un grand espace ligné à droite.
