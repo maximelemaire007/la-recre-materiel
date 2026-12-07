@@ -29,7 +29,7 @@
   - « 2027-2028 » juste en dessous, décalé vers la droite, en gras (Josefin Sans), en petites lettres espacées.
 - **Polices :** les mêmes sur les 5 couvertures.
 - **Mise en page du titre :**
-  - **strawberry matcha :** dans une étiquette de style ancien (haut et bas bombés, coins rentrants, double contour), crème avec un contour vert matcha foncé, un filet pointillé intérieur, des volutes et un petit losange en haut et en bas ; centrée sur le mot « agenda », avec le même espace à gauche et à droite ;
+  - **strawberry matcha :** dans une étiquette de style ancien (haut et bas bombés, coins en escalier arrondis, côtés légèrement bombés), crème avec un épais contour rose et un mince filet rose à l'intérieur ;
   - **damier :** directement sur le fond, entouré d'un épais contour blanc qui suit la forme des lettres, comme un autocollant découpé ;
   - **fleurs, vague et sourires :** directement sur le fond.
 - **Style :** motifs peints ou dessinés à la main, imparfaits et joyeux, sur fond crème. Les couleurs : rose, vert sauge ou olive, orange et pêche, jaune beurre, bleu ciel, lilas.
