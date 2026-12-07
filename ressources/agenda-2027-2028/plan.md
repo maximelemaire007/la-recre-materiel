@@ -30,7 +30,8 @@
 - **Polices :** les mêmes sur les 5 couvertures.
 - **Mise en page du titre :**
   - **strawberry matcha :** dans une étiquette de style ancien (haut et bas bombés, coins rentrants, double contour), crème avec un contour vert matcha foncé, un filet pointillé intérieur, des volutes et un petit losange en haut et en bas ; centrée sur le mot « agenda », avec le même espace à gauche et à droite ;
-  - **damier, fleurs, vague et sourires :** directement sur le fond.
+  - **damier :** directement sur le fond, entouré d'un épais contour blanc qui suit la forme des lettres, comme un autocollant découpé ;
+  - **fleurs, vague et sourires :** directement sur le fond.
 - **Style :** motifs peints ou dessinés à la main, imparfaits et joyeux, sur fond crème. Les couleurs : rose, vert sauge ou olive, orange et pêche, jaune beurre, bleu ciel, lilas.
 - **Nombre :** 5 couvertures au choix.
 - **Inspirations :** des images Pinterest qui servent seulement de référence. Les motifs seront dessinés par nous.
