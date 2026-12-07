@@ -14,6 +14,31 @@
 
 - **Exclus :** autocollants, relevé de notes (ce sera un cahier séparé, à faire plus tard), journées pédagogiques, numéros de jour de cycle, dates des communications et des bulletins, 100e jour, relâche.
 
+## Fiche technique (version imprimée)
+- **Agenda daté** 2027-2028.
+- **Impression :** 100 % en couleurs.
+- **Papier :** épais et de qualité, 32 lb (environ 120 g/m²), sans transparence.
+- **Couverture :** laminée recto-verso, fini mat velours.
+- **Reliure :** spirale de couleur, assortie à la couverture choisie.
+- **Formats :** reliée en 9 × 12 po ; non reliée en 8,5 × 11 po.
+- **Intérieur :** une thématique de couleurs pastel différente chaque mois.
+
+## Couverture
+- **Texte :** « Agenda 2027-2028 », en cursive noire faite main. Aucun espace pour le nom.
+- **Style :** motifs peints ou dessinés à la main, imparfaits et joyeux, sur fond crème. Les couleurs : rose, vert sauge ou olive, orange et pêche, jaune beurre, bleu ciel, lilas.
+- **Inspirations :** des images Pinterest qui servent seulement de référence. Les motifs seront dessinés par nous.
+
+| Motif | Couleurs |
+|---|---|
+| Rayures peintes ondulées | vert olive et rose |
+| Fleurs aquarelle | multicolore pastel sur crème |
+| Damier peint | rose et crème |
+| Sourires dessinés | noir sur crème |
+| Vague rétro | orange, rose, pêche |
+| Damier multicolore | rose, vert, orange, lilas, menthe |
+
+- **Lien avec l'intérieur :** les pages de présentation des catégories reprennent le motif de la couverture, en version adoucie.
+
 ## Direction esthétique
 - **Base :** crème et blanc. Police à empattements fine pour les titres, cursive délicate pour les jours et les sous-titres, police lisible pour les cases. Illustrations au trait, discrètes.
 - **Traits :** fins, gris pâle.
@@ -208,6 +233,7 @@ Elles ont été vérifiées avec le calendrier scolaire 2027-2028 du centre de s
 ---
 
 ## À décider
+0. **Couvertures :** combien en offre-t-on, et quels motifs garde-t-on ? Quelle couleur de spirale pour chacune ? Que met-on à l'endos ?
 1. **Feuilles de suppléance :**
    - recto seulement, ou recto-verso ?
    - perforées et détachables dans la version reliée (à vérifier avec le fournisseur) ?
