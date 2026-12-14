@@ -76,4 +76,4 @@ Le nom du premier journal d'information de Drummondville le disait déjà : *La 
 
 **Sources :** L'Express et Histoire Drummond, série « 100 ans de presse » et exposition *Le journal La Parole : miroir de notre langue et de notre histoire*; Commission de toponymie du Québec; La Nouvelle Union; Vingt55, chroniques d'André Pelchat; Société d'histoire de Drummond, fonds Radio Drummond; CRTC, décision 96-763; archives de la famille Lemaire.
 
-*Note : des membres de la famille Lemaire, dont Maxime Lemaire, font partie des actionnaires du Vingt55, aux côtés d'autres investisseurs de la région.*
+*Note de transparence : Maxime Lemaire fait partie des actionnaires du Vingt55, aux côtés d'autres investisseurs de la région. Sa mère, Marie-Josée Lemaire, conseillère municipale à Drummondville, y conserve une participation indirecte, sans aucun rôle dans l'administration du média.*
