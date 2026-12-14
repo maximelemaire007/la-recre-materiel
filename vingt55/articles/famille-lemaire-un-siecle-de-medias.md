@@ -50,11 +50,15 @@ C'est en **mai 2017** que Vingt55 prend son envol comme journal Web indépendant
 
 Contrairement aux journaux d'autrefois, Vingt55 n'a ni papier ni presse d'imprimerie. Il mise sur la rapidité : les nouvelles sont publiées en direct, sur le site Web et sur Facebook, souvent quelques minutes après les événements. On y trouve l'actualité municipale, économique, communautaire et sportive, et même l'histoire de Drummondville, notamment avec la chronique « Raconte-moi l'histoire » de l'historien André Pelchat. Le succès est au rendez-vous : le média dépasse aujourd'hui les 6,5 millions de pages vues par année.
 
-Pendant huit ans, Éric Beaupré est l'éditeur et le visage du média, avec une mission claire : informer les gens d'ici « avec rigueur, transparence et intégrité ». En septembre 2025, après 17 ans de journalisme et de photoreportage, il cède la propriété du média à l'entreprise Versom VR pour se présenter à la mairie. Il promet alors à ses lecteurs que « le Vingt55 est là pour rester ». Après l'élection, il revient à ce qu'il fait de mieux : couvrir l'actualité de Drummondville. Il signe toujours des articles et des photos pour Vingt55.
+Pendant huit ans, Éric Beaupré est l'éditeur et le visage du média, avec une mission claire : informer les gens d'ici « avec rigueur, transparence et intégrité ». En 2025, après 17 ans de journalisme et de photoreportage, il cède la propriété du média. Il promet alors à ses lecteurs que « le Vingt55 est là pour rester ». Promesse tenue : il signe toujours des articles et des photos pour Vingt55.
 
-Une nouvelle équipe s'est aussi formée pour poursuivre le travail. Elle réunit plusieurs actionnaires de la région, dont **Maxime Lemaire**, enseignante au primaire et petite-fille de Daniel Lemaire.
+## Maxime Lemaire : une nouvelle génération
 
-Les projets ne manquent pas : des réseaux sociaux plus vivants, plus de visibilité pour ce qui se passe chez nous, un site Web modernisé et plus facile à consulter, et surtout plus de place pour les citoyens, qui auront la chance de prendre la parole.
+C'est ici que l'histoire de la famille Lemaire rejoint celle du Vingt55. Plusieurs investisseurs de la région se sont réunis pour assurer l'avenir du média. Parmi eux, **Maxime Lemaire**, enseignante au primaire, petite-fille de Daniel Lemaire et arrière-petite-nièce de Doria.
+
+Près d'un siècle après que Doria a pris la plume à Victoriaville, et une trentaine d'années après que son grand-père s'est intéressé à la radio, Maxime prend à son tour part à l'aventure des médias d'ici, cette fois sur le Web.
+
+Avec une nouvelle équipe, elle participe à la relance du média. Les projets ne manquent pas : des réseaux sociaux plus vivants, plus de visibilité pour ce qui se passe chez nous, un site Web modernisé et plus facile à consulter, et surtout plus de place pour les citoyens, qui auront la chance de prendre la parole.
 
 ## Une même idée, d'un siècle à l'autre
 
@@ -65,3 +69,5 @@ Le nom du premier journal d'information de Drummondville le disait déjà : *La 
 ---
 
 **Sources :** L'Express et Histoire Drummond, série « 100 ans de presse » et exposition *Le journal La Parole : miroir de notre langue et de notre histoire*; Commission de toponymie du Québec; La Nouvelle Union; Vingt55, chroniques d'André Pelchat; Société d'histoire de Drummond, fonds Radio Drummond; CRTC, décision 96-763; archives de la famille Lemaire.
+
+*Note : des membres de la famille Lemaire, dont Maxime Lemaire, font partie des actionnaires du Vingt55, aux côtés d'autres investisseurs de la région.*
