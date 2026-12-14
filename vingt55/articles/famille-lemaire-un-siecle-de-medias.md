@@ -54,7 +54,7 @@ Pendant huit ans, Éric Beaupré est l'éditeur et le visage du média, avec une
 
 ## Maxime Lemaire : une nouvelle génération
 
-C'est ici que l'histoire de la famille Lemaire rejoint celle du Vingt55. Plusieurs investisseurs de la région se sont réunis pour assurer l'avenir du média. Parmi eux, **Maxime Lemaire**, enseignante au primaire, petite-fille de Daniel Lemaire et arrière-petite-nièce de Doria.
+C'est ici que l'histoire de la famille Lemaire rejoint celle du Vingt55. Plusieurs investisseurs de la région se sont réunis pour assurer l'avenir du média. Parmi eux, **Maxime Lemaire**, enseignante au primaire, petite-fille de Daniel Lemaire et descendante de la famille de Doria.
 
 Près d'un siècle après que Doria a pris la plume à Victoriaville, et une trentaine d'années après que son grand-père s'est intéressé à la radio, Maxime prend à son tour part à l'aventure des médias d'ici, cette fois sur le Web.
 
