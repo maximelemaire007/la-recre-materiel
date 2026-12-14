@@ -1,4 +1,4 @@
-# Compréhension de lecture : Plus fort que le redoux (texte narratif, février, 3e cycle) — plan à valider
+# Compréhension de lecture : Le harfang de la cour (texte narratif, février, 3e cycle) — plan à valider
 
 ## Le besoin
 - **Public :** 3e cycle (5e et 6e année). Français, compétence *Lire des textes variés*. Une version 2e cycle suivra plus tard.
@@ -22,7 +22,7 @@
 
 ## Texte narratif (version à valider)
 
-# PLUS FORT QUE LE REDOUX
+# LE HARFANG DE LA COUR
 *Sous-titre manuscrit :* une histoire de carnaval d'hiver
 
 ① En février, l'école du Boisé organisait chaque année son carnaval d'hiver. Le moment le plus attendu était le concours de sculptures sur neige. Le vendredi, toute l'école venait admirer les œuvres des élèves de 6e année. Laurie, Mathis et Inès faisaient équipe. Ils avaient une semaine pour réaliser leur sculpture dans la cour.
@@ -79,13 +79,13 @@ Inès a souri pour la première fois de la semaine. Même Mathis a hoché la tê
 
 **Critère 2 : Interpréter (/6)**
 9. Nomme un trait de caractère de Laurie au début de l'histoire et un autre à la fin. Justifie chacun à l'aide d'un passage du texte. (/3)
-10. Pourquoi peut-on dire que le deuxième harfang est « plus fort » que le premier? Donne deux raisons tirées du texte. (/3)
+10. Pourquoi le deuxième harfang résiste-t-il mieux que le premier? Donne deux raisons tirées du texte. (/3)
 
 **Critère 3 : Réagir (/3)**
 11. Dans un travail d'équipe, préfères-tu diriger ou suivre les idées des autres? Explique ta réponse en faisant un lien avec l'histoire.
 
 **Critère 4 : Apprécier (/3)**
-12. Le titre « Plus fort que le redoux » convient-il bien à cette histoire? Donne ton opinion et appuie-la sur deux éléments du texte.
+12. Le titre « Le harfang de la cour » convient-il bien à cette histoire? Donne ton opinion et appuie-la sur deux éléments du texte.
 
 ## Pistes de réponses (pour le corrigé)
 1. Un carnaval d'hiver, avec un concours de sculptures sur neige.
@@ -115,3 +115,4 @@ Inès a souri pour la première fois de la semaine. Même Mathis a hoché la tê
 ## Notes
 - Le harfang des neiges est l'oiseau emblème du Québec depuis 1987. Tasser et arroser la neige pour durcir une sculpture est une technique réelle.
 - La première version du plan (Saint-Valentin) a été refusée par la créatrice : elle ne voulait pas de lien avec cette fête.
+- Le titre « Plus fort que le redoux » a été remplacé par « Le harfang de la cour », au choix de la créatrice.
