@@ -58,11 +58,23 @@ Contrairement aux journaux d'autrefois, Vingt55 n'a ni papier ni presse d'imprim
 
 Pendant huit ans, Éric Beaupré est l'éditeur et le visage du média, avec une mission claire : informer les gens d'ici « avec rigueur, transparence et intégrité ». En 2025, après 17 ans de journalisme et de photoreportage, il cède la propriété du média. Il promet alors à ses lecteurs que « le Vingt55 est là pour rester ». Promesse tenue : il signe toujours des articles et des photos pour Vingt55.
 
+## Marie-Josée Lemaire : l'esprit d'entreprise
+
+Entre Daniel et la nouvelle génération, il y a **Marie-Josée Lemaire**, sa fille. Ceux qui la connaissent le savent : c'est une femme de projets et d'action, qui a l'entrepreneuriat à cœur.
+
+Après une carrière chez Desjardins, elle se lance dans les bars laitiers et devient pendant longtemps propriétaire de La Lichette et de L'Avalanche. Elle investit aussi dans l'immobilier, à Drummondville comme à Trois-Rivières. Elle retourne ensuite sur les bancs d'école pour ouvrir sa clinique d'esthétique, l'Institut Marie-Josée Lemaire, qu'elle dirige toujours aujourd'hui.
+
+Fonceuse, elle n'a jamais eu peur de se relancer. Après deux tentatives au centre-ville, elle est aujourd'hui conseillère municipale du district 2, au service d'une ville qu'elle adore. C'est elle qui, avec d'autres investisseurs de la région, a eu l'idée de s'impliquer pour assurer l'avenir du Vingt55.
+
 ## Maxime Lemaire : une nouvelle génération
 
-C'est ici que l'histoire de la famille Lemaire rejoint celle du Vingt55. Plusieurs investisseurs de la région se sont réunis pour assurer l'avenir du média. Parmi eux, **Maxime Lemaire**, enseignante au primaire, petite-fille de Daniel Lemaire et descendante de la famille de Doria.
+C'est ici qu'entre en scène **Maxime Lemaire**, fille de Marie-Josée, petite-fille de Daniel et arrière-arrière-petite-nièce de Doria. Enseignante au primaire de formation, elle a toujours eu un intérêt marqué pour les médias et la création de contenu.
 
-Près d'un siècle après que Doria a pris la plume à Victoriaville, et une trentaine d'années après que son grand-père s'est intéressé à la radio, Maxime prend à son tour part à l'aventure des médias d'ici, cette fois sur le Web.
+« Je suis le Vingt55 sur Facebook depuis plus de dix ans, raconte-t-elle. Avec toutes les nouvelles technologies, je voyais un énorme potentiel pour sa visibilité sur les réseaux sociaux. Quand ma mère m'a parlé du projet, j'ai eu envie de faire partie de l'équipe et de créer du contenu. »
+
+Elle prend donc le relais au sein de l'actionnariat, ce qui permet à sa mère de se consacrer pleinement à son travail à la Ville. « C'était une belle occasion de m'impliquer dans un projet qui m'interpelle, et qui fait tout son sens quand on connaît l'histoire de notre famille », souligne-t-elle.
+
+Près d'un siècle après que Doria a pris la plume à Victoriaville, et une trentaine d'années après que Daniel s'est intéressé à la radio, Maxime prend à son tour part à l'aventure des médias d'ici, cette fois sur le Web.
 
 Avec une nouvelle équipe, elle participe à la relance du média. Les projets ne manquent pas : des réseaux sociaux plus vivants, plus de visibilité pour ce qui se passe chez nous, un site Web modernisé et plus facile à consulter, et surtout plus de place pour les citoyens, qui auront la chance de prendre la parole.
 
