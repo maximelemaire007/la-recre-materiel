@@ -62,9 +62,9 @@ Pendant huit ans, Éric Beaupré est l'éditeur et le visage du média, avec une
 
 Entre Daniel et la nouvelle génération, il y a **Marie-Josée Lemaire**, sa fille. Ceux qui la connaissent le savent : c'est une femme de projets et d'action, qui a l'entrepreneuriat à cœur.
 
-Après une carrière chez Desjardins, elle se lance dans les bars laitiers et devient pendant longtemps propriétaire de La Lichette et de L'Avalanche. Elle investit aussi dans l'immobilier, à Drummondville comme à Trois-Rivières. Elle retourne ensuite sur les bancs d'école pour ouvrir sa clinique d'esthétique, l'Institut Marie-Josée Lemaire, qu'elle dirige toujours aujourd'hui.
+Alors qu'elle travaille chez Desjardins, elle se lance dans les bars laitiers et devient pendant longtemps propriétaire de La Lichette et de L'Avalanche. Elle investit aussi dans l'immobilier, à Drummondville comme à Trois-Rivières. Elle retourne ensuite sur les bancs d'école pour ouvrir sa clinique d'esthétique, l'Institut Marie-Josée Lemaire, qu'elle dirige toujours aujourd'hui.
 
-Fonceuse, elle n'a jamais eu peur de se relancer. Après deux tentatives au centre-ville, elle est aujourd'hui conseillère municipale du district 2, au service d'une ville qu'elle adore. C'est elle qui, avec d'autres investisseurs de la région, a eu l'idée de s'impliquer pour assurer l'avenir du Vingt55.
+Fonceuse, elle n'a jamais eu peur de se relancer. Après deux candidatures aux élections dans le secteur du centre-ville, elle est aujourd'hui conseillère municipale du district 2, au service d'une ville qu'elle adore. C'est elle qui, avec d'autres investisseurs de la région, a eu l'idée de s'impliquer pour assurer l'avenir du Vingt55.
 
 ## Maxime Lemaire : une nouvelle génération
 
