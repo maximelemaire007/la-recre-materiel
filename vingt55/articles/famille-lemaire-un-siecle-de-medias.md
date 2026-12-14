@@ -36,7 +36,13 @@ Pendant longtemps, les Drummondvillois écoutent à la radio des stations venues
 
 Le **23 décembre 1954**, **CHRD** entre en ondes. C'est la première station de radio commerciale de la ville. Pour son tout premier Noël, elle diffuse la messe de minuit.
 
-Pendant des décennies, CHRD fait partie du quotidien des familles : les nouvelles du matin, les émissions en direct, les animateurs que tout le monde connaît. Elle sert aussi de tremplin : Claude Rajotte, devenu une figure connue de la radio et de la télévision au Québec, y fait ses débuts en 1974.
+**Que veulent dire les lettres CHRD ?** Au Canada, chaque station de radio reçoit un indicatif de quatre lettres. Les premières lettres sont réservées au pays : c'est pourquoi tant de stations canadiennes commencent par CF, CH, CJ ou CK. Les deux dernières lettres, elles, rappellent le nom de son propriétaire : **R**adio **D**rummond. CHRD, c'est donc en quelque sorte « la radio de Drummond ».
+
+Au départ, la station est bien modeste. Elle émet au 1340 sur la bande AM, avec une puissance de seulement 250 watts. Ses premiers studios se trouvent rue Lindsay, juste en face du cinéma Capitol. Au début des années 1960, CHRD s'installe au 449, rue Heriot, un édifice construit vers 1936 qui fait aujourd'hui partie de l'inventaire du patrimoine de la région. Le centre-ville a ainsi eu, pendant des années, sa propre radio en plein cœur de l'action.
+
+En 1969, Radio Drummond obtient même la permission d'ouvrir une deuxième station, sur la bande FM : CFDM. Drummondville a maintenant deux stations bien à elle.
+
+Pendant des décennies, CHRD fait partie du quotidien des familles. On l'écoute le matin pour savoir ce qui se passe en ville, en déjeunant ou en route vers l'usine, le bureau ou l'école. Elle annonce les nouvelles d'ici, fait tourner la musique de l'heure et fait connaître les commerces de la région. Ses animateurs deviennent des voix familières, comme Michel Trahan au début des années 1960. La station sert aussi de tremplin : Claude Rajotte, né à Drummondville et devenu une figure connue de la radio et de la télévision au Québec, y fait ses débuts en 1974.
 
 Le goût des médias de Doria se retrouve d'ailleurs dans sa famille. Doria avait six frères et sœurs, dont Nephtalie Lemaire. Son petit-fils, **Daniel Lemaire**, s'intéresse à son tour aux médias, mais cette fois à la radio : dans les années 1990, il fait partie pendant quelques années des neuf actionnaires de CHRD. C'est une période importante pour la station, qui passe de la bande AM à la bande FM, au 105,3.
 
