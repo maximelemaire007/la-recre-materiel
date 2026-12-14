@@ -1,4 +1,4 @@
-# Compréhension de lecture : Le harfang de la cour (texte narratif, février, 3e cycle) — plan à valider
+# Compréhension de lecture : Le harfang de la cour (texte narratif, février, 3e cycle)
 
 ## Le besoin
 - **Public :** 3e cycle (5e et 6e année). Français, compétence *Lire des textes variés*. Une version 2e cycle suivra plus tard.
@@ -14,13 +14,13 @@
   - **Inès** : timide, de bon conseil.
   - **M. Roy**, le concierge.
 - **Modèle :** la compréhension narrative « La plus belle victoire » (3e cycle). On copie ses designs Canva (texte DAHcKqzb3ps, questionnaire DAHcKhPbJqg, corrigé DAHcKqFGTgo) ; les originaux ne seront pas modifiés. L'aperçu boutique suit le même modèle.
-- **Barème :** 12 questions sur 26 au total, comme « La plus belle victoire » :
+- **Barème :** 12 questions sur 24 au total, comme la version finale de « La plus belle victoire » :
   - 8 questions pour comprendre ;
   - 2 pour interpréter ;
   - 1 pour réagir ;
   - 1 pour apprécier.
 
-## Texte narratif (version à valider)
+## Texte narratif
 
 # LE HARFANG DE LA COUR
 *Sous-titre manuscrit :* une histoire de carnaval d'hiver
@@ -65,21 +65,21 @@ Inès a souri pour la première fois de la semaine. Même Mathis a hoché la tê
 - Dénouement : ⑨ et ⑩ (le nouveau harfang tient et gagne le coup de cœur des petits) ;
 - Situation finale : ⑪.
 
-## Questionnaire (version à valider), total /26
+## Questionnaire (version finale, dans Canva), total /24
 
 **Critère 1 : Comprendre (/14)**
-1. Quel événement l'école du Boisé organise-t-elle chaque année en février? (/1)
-2. Quelle sculpture Laurie veut-elle réaliser? Que représente cet animal pour le Québec? (/2)
-3. Quel conseil Inès donne-t-elle à son équipe? Comment Laurie réagit-elle? (/2)
+1. Quel événement l'école du Boisé organise-t-elle en février? (/1)
+2. Quel oiseau Laurie veut-elle sculpter pour le concours? (/1)
+3. Quel conseil Inès donne-t-elle? Comment Laurie réagit-elle? (/2)
 4. Qu'arrive-t-il à la sculpture le mercredi matin? Pourquoi? (/2)
-5. Pourquoi Laurie a-t-elle honte le mercredi soir? (/1)
-6. Que fait Laurie le jeudi pour régler le conflit avec ses coéquipiers? Nomme deux gestes ou paroles. (/2)
+5. Pourquoi Mathis se fâche-t-il contre Laurie le mercredi? Donne deux raisons. (/2)
+6. Le jeudi, que fait Laurie pour régler le conflit? Nomme deux gestes. (/2)
 7. Nomme deux difficultés que l'équipe rencontre en construisant le nouveau harfang. (/2)
-8. Quel prix l'équipe remporte-t-elle? Qui l'a choisie? (/2)
+8. Quel prix l'équipe remporte-t-elle? Qui a choisi ce prix? (/2)
 
-**Critère 2 : Interpréter (/6)**
-9. Nomme un trait de caractère de Laurie au début de l'histoire et un autre à la fin. Justifie chacun à l'aide d'un passage du texte. (/3)
-10. Pourquoi le deuxième harfang résiste-t-il mieux que le premier? Donne deux raisons tirées du texte. (/3)
+**Critère 2 : Interpréter (/4)**
+9. Nomme un trait de caractère de Laurie au début de l'histoire et un autre à la fin. Justifie chacun à l'aide d'un passage du texte. (/2)
+10. Pourquoi le deuxième harfang résiste-t-il mieux que le premier? Donne deux raisons tirées du texte. (/2)
 
 **Critère 3 : Réagir (/3)**
 11. Dans un travail d'équipe, préfères-tu diriger ou suivre les idées des autres? Explique ta réponse en faisant un lien avec l'histoire.
@@ -87,32 +87,22 @@ Inès a souri pour la première fois de la semaine. Même Mathis a hoché la tê
 **Critère 4 : Apprécier (/3)**
 12. Le titre « Le harfang de la cour » convient-il bien à cette histoire? Donne ton opinion et appuie-la sur deux éléments du texte.
 
-## Pistes de réponses (pour le corrigé)
-1. Un carnaval d'hiver, avec un concours de sculptures sur neige.
-2. Un harfang des neiges, les ailes grandes ouvertes (1). C'est l'oiseau emblème du Québec (1).
-3. Tasser la neige dans des boîtes et l'arroser pour qu'elle durcisse (1). Laurie refuse sans même la regarder : « Pas besoin, mon plan est parfait » (1).
-4. Elle a fondu et s'est effondrée : une aile est tombée et le bec a fondu (1). C'est à cause d'un redoux et de la pluie (5 °C) (1).
-5. Elle n'a pas écouté le conseil d'Inès et lui a coupé la parole, alors que ce conseil aurait pu sauver la sculpture. Elle a aussi accusé Mathis (1).
-6. Deux parmi (1 + 1) :
-   - elle s'excuse ;
-   - elle reconnaît avoir voulu tout décider seule ;
-   - elle propose d'essayer l'idée d'Inès.
-7. Deux parmi (1 + 1) :
-   - un bloc se fend et doit être recommencé ;
-   - les mitaines sont trempées ;
-   - les doigts sont gelés ;
-   - il fait froid (−15 °C).
+## Réponses (telles qu'au corrigé)
+1. Un carnaval d'hiver, avec un concours de sculptures sur neige (1).
+2. Un harfang des neiges, les ailes grandes ouvertes (1).
+3. Tasser la neige dans des boîtes et l'arroser pour qu'elle durcisse (1). Laurie refuse sans l'écouter : « Mon plan est parfait. » (1).
+4. Elle a fondu : une aile s'est effondrée et le bec a fondu (1). C'est à cause du redoux : il pleut et il fait 5 °C (1).
+5. Laurie l'accuse de ne pas avoir assez tassé la neige (1). Elle ne les a jamais laissés décider de rien (1).
+6. Deux gestes parmi (1 + 1) : elle s'excuse; elle avoue avoir voulu tout décider seule; elle propose d'essayer l'idée d'Inès.
+7. Deux difficultés parmi (1 + 1) : un bloc se fend en deux et doit être recommencé; les mitaines sont trempées; les doigts sont gelés; il fait très froid (−15 °C).
 8. Le prix « coup de cœur des petits » (1). Il a été choisi par les élèves de maternelle (1).
-9. Pistes :
-   - **au début :** autoritaire, sûre d'elle, orgueilleuse ou têtue (« J'ai tout calculé », « Mon plan est parfait », elle dirigeait tout) ;
-   - **à la fin :** à l'écoute, humble ou coopérative (elle s'excuse, elle demande l'avis des autres avant chaque étape).
-10. Pistes :
-    - la neige a été tassée et arrosée, puis elle a gelé : la sculpture est dure comme de la glace ;
-    - elle résiste à deux autres redoux ;
-    - elle a été construite en équipe, avec les idées de tous.
-11 et 12. Réponses personnelles. On attend une réponse claire, une justification et un lien avec le texte ou avec sa vie.
+9. Au début : autoritaire ou têtue (« Mon plan est parfait », elle dirigeait tout). À la fin : à l'écoute ou coopérative (elle s'excuse, elle demande l'avis des autres avant chaque étape). 1 point par trait justifié.
+10. Deux raisons parmi (1 + 1) : la neige a été tassée dans des bacs, puis arrosée; l'eau a gelé pendant la nuit et la sculpture est devenue dure comme de la glace; il est plus petit et ses ailes sont repliées.
+11. Réponse personnelle : réponse claire (1), justification avec un « parce que » (1), lien avec le texte ou avec sa vie (1).
+12. Réponse personnelle : opinion claire (1), deux éléments du texte (1 + 1), par exemple : toute l'histoire tourne autour de la sculpture du harfang; il veille sur la cour jusqu'à la fin de l'hiver.
 
 ## Notes
 - Le harfang des neiges est l'oiseau emblème du Québec depuis 1987. Tasser et arroser la neige pour durcir une sculpture est une technique réelle.
 - La première version du plan (Saint-Valentin) a été refusée par la créatrice : elle ne voulait pas de lien avec cette fête.
 - Le titre « Plus fort que le redoux » a été remplacé par « Le harfang de la cour », au choix de la créatrice.
+- Le barème est de 24 points (et non 26 comme prévu au départ) pour suivre la version finale du questionnaire « La plus belle victoire » de la créatrice.
