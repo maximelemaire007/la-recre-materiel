@@ -44,11 +44,15 @@ Plus de 70 ans après sa naissance, CHRD diffuse toujours à Drummondville, aujo
 
 ## Vingt55 : les nouvelles d'ici, sur le Web
 
-Le chapitre suivant s'écrit en ligne. **Vingt55** est un média d'information entièrement numérique, fondé à Drummondville par le journaliste **Éric Beaupré**. Son premier rédacteur en chef, Guy Levasseur, était un journaliste bien connu à Drummondville et en Mauricie.
+Le chapitre suivant s'écrit en ligne. Vous êtes-vous déjà demandé d'où vient le nom **Vingt55** ? Il fait référence au carrefour des autoroutes 20 et 55, en plein cœur du Centre-du-Québec. Difficile de trouver un nom plus drummondvillois !
 
-Sans papier ni presse d'imprimerie, Vingt55 rejoint ses lecteurs sur son site Web et sur Facebook. Le média compte plus de 6,5 millions de pages vues par année. On y trouve l'actualité municipale, la culture, le commerce local et même l'histoire de Drummondville, notamment avec la chronique « Raconte-moi l'histoire » d'André Pelchat.
+Le projet remonte à 2008, mais c'est en **mai 2017** que Vingt55 prend son envol comme journal Web indépendant. Derrière lui, on trouve **Éric Beaupré**, photoreporter et journaliste bien connu à Drummondville. Son premier rédacteur en chef, Guy Levasseur, était lui aussi un journaliste réputé, à Drummondville comme en Mauricie. À son lancement, le maire de l'époque, Alexandre Cusson, et les députés Sébastien Schneeberger et André Lamontagne saluent l'arrivée de cette nouvelle voix pour l'information locale.
 
-Depuis peu, une nouvelle équipe s'est formée pour poursuivre le travail. Elle réunit plusieurs actionnaires de la région, dont **Maxime Lemaire**, enseignante au primaire et petite-fille de Daniel Lemaire. Éric Beaupré continue, lui, d'y signer des articles comme journaliste.
+Contrairement aux journaux d'autrefois, Vingt55 n'a ni papier ni presse d'imprimerie. Il mise sur la rapidité : les nouvelles sont publiées en direct, sur le site Web et sur Facebook, souvent quelques minutes après les événements. On y trouve l'actualité municipale, économique, communautaire et sportive, et même l'histoire de Drummondville, notamment avec la chronique « Raconte-moi l'histoire » de l'historien André Pelchat. Le succès est au rendez-vous : le média dépasse aujourd'hui les 6,5 millions de pages vues par année.
+
+Pendant huit ans, Éric Beaupré est l'éditeur et le visage du média. À l'automne 2025, il en cède la propriété à une entreprise d'ici, Versom VR, pour se présenter à la mairie. Après l'élection, il revient à ce qu'il fait de mieux : couvrir l'actualité de Drummondville. Il signe toujours des articles et des photos pour Vingt55.
+
+Une nouvelle équipe s'est aussi formée pour poursuivre le travail. Elle réunit plusieurs actionnaires de la région, dont **Maxime Lemaire**, enseignante au primaire et petite-fille de Daniel Lemaire.
 
 Les projets ne manquent pas : des réseaux sociaux plus vivants, plus de visibilité pour ce qui se passe chez nous, un site Web modernisé et plus facile à consulter, et surtout plus de place pour les citoyens, qui auront la chance de prendre la parole.
 
