@@ -1,112 +1,117 @@
-# Compréhension de lecture : Un mot pour Antoine (texte narratif, février, 3e cycle) — plan à valider
+# Compréhension de lecture : Plus fort que le redoux (texte narratif, février, 3e cycle) — plan à valider
 
 ## Le besoin
 - **Public :** 3e cycle (5e et 6e année). Français, compétence *Lire des textes variés*. Une version 2e cycle suivra plus tard.
-- **Type de texte :** narratif, une histoire continue **sans intertitres**. Les cinq étapes du schéma narratif sont intégrées dans le récit.
-- **Thème :** février et la Saint-Valentin sous l'angle de l'amitié et de la gentillesse (pas d'histoire d'amour). Le texte complète la compréhension informative sur la Saint-Valentin déjà en boutique.
+- **Type de texte :** narratif. C'est une histoire continue, **sans intertitres**, dont les cinq étapes du schéma narratif sont intégrées dans le récit.
+- **Thème :** le carnaval d'hiver de l'école et son concours de sculptures sur neige, en février. Il n'a aucun lien avec la Saint-Valentin (demande de la créatrice). Les valeurs abordées sont la persévérance et le travail d'équipe.
 - **Notions travaillées :**
   - le schéma narratif ;
-  - les sentiments d'un personnage et leur évolution ;
-  - les inférences (comprendre ce qui n'est pas écrit).
+  - les traits de caractère d'un personnage et leur évolution ;
+  - la résolution d'un conflit.
 - **Personnages :**
-  - **Rosalie** (principal) : élève de 6e année. Aime écrire, sincère, gênée par les moqueries, persévérante.
-  - **Antoine** (secondaire) : nouvel élève arrivé en janvier. Timide, solitaire, passionné d'oiseaux, talentueux en dessin.
-  - **Maude** : la meilleure amie de Rosalie. Taquine, puis s'excuse.
-  - **M. Gauthier** : l'enseignant.
-- **Modèle :** la compréhension narrative « La plus belle victoire » (3e cycle). On copie ses trois designs Canva : texte DAHcKqzb3ps, questionnaire DAHcKhPbJqg, corrigé DAHcKqFGTgo. Les originaux ne seront pas modifiés. L'aperçu boutique suit le même modèle.
-- **Barème :** 12 questions (8 comprendre, 2 interpréter, 1 réagir, 1 apprécier), total sur 26, comme « La plus belle victoire ».
+  - **Laurie** (principal), élève de 6e année : organisée et sûre d'elle, mais autoritaire au début. Elle devient à l'écoute et coopérative.
+  - **Mathis** : grand, drôle, se décourage vite.
+  - **Inès** : timide, de bon conseil.
+  - **M. Roy**, le concierge.
+- **Modèle :** la compréhension narrative « La plus belle victoire » (3e cycle). On copie ses designs Canva (texte DAHcKqzb3ps, questionnaire DAHcKhPbJqg, corrigé DAHcKqFGTgo) ; les originaux ne seront pas modifiés. L'aperçu boutique suit le même modèle.
+- **Barème :** 12 questions sur 26 au total, comme « La plus belle victoire » :
+  - 8 questions pour comprendre ;
+  - 2 pour interpréter ;
+  - 1 pour réagir ;
+  - 1 pour apprécier.
 
-## Texte narratif (version à valider, environ 620 mots)
+## Texte narratif (version à valider)
 
-# UN MOT POUR ANTOINE
-*Sous-titre manuscrit :* une histoire de Saint-Valentin
+# PLUS FORT QUE LE REDOUX
+*Sous-titre manuscrit :* une histoire de carnaval d'hiver
 
-① Au début du mois de février, une grande boîte rouge décorée de cœurs avait fait son apparition sur le bureau de M. Gauthier. Comme chaque année, les élèves de 6e année de l'école des Bouleaux allaient participer à l'échange de la Saint-Valentin. Cette fois, leur enseignant avait ajouté une règle : chacun devait piger un nom et écrire à cet élève un message sincère, sans le signer.
+① En février, l'école du Boisé organisait chaque année son carnaval d'hiver. Le moment le plus attendu était le concours de sculptures sur neige. Le vendredi, toute l'école venait admirer les œuvres des élèves de 6e année. Laurie, Mathis et Inès faisaient équipe. Ils avaient une semaine pour réaliser leur sculpture dans la cour.
 
-② Rosalie avait hâte. Elle adorait écrire et passait des heures à inventer des histoires dans son cahier mauve. Les mots gentils, c'était sa spécialité! Elle a plongé la main dans le pot et déplié le petit papier. Son sourire s'est figé : Antoine.
+② Laurie avait déjà tout prévu. Dans son cahier, elle avait dessiné un immense harfang des neiges, l'oiseau emblème du Québec, les ailes grandes ouvertes. Chaque plume était tracée avec soin.
+— On le fait exactement comme ça, a-t-elle annoncé. J'ai tout calculé.
+Inès a levé la main timidement.
+— Mon grand-père fait des sculptures de neige depuis longtemps. Il dit qu'il faut tasser la neige dans des boîtes et l'arroser pour qu'elle durcisse.
+— Pas besoin, a répondu Laurie sans même la regarder. Mon plan est parfait.
 
-③ Antoine était arrivé à l'école après les vacances de Noël. Il parlait peu, gardait souvent les yeux baissés et passait toutes les récréations seul, près de la clôture au fond de la cour. Rosalie ne lui avait jamais adressé la parole. Comment écrire un message sincère à quelqu'un qu'on ne connaît pas?
+③ Le lundi et le mardi, l'équipe a travaillé sans relâche. Laurie dirigeait tout : où mettre la neige, comment façonner le bec, quelle hauteur donner aux ailes. Mardi soir, le harfang dépassait presque Mathis, qui mesurait pourtant une tête de plus que les autres. Laurie était fière. Le premier prix était à eux, elle en était certaine.
 
-④ Le lendemain, à la récréation, elle a décidé de l'observer. Antoine était assis sur un banc de neige, un carnet sur les genoux. Il dessinait sans arrêt en levant parfois la tête vers les arbres. Rosalie s'est approchée un peu, curieuse de voir ce qu'il regardait.
-— Rosalie espionne Antoine! s'est écriée Maude, sa meilleure amie, assez fort pour que tout le monde l'entende. Elle est en amour!
-Plusieurs élèves ont éclaté de rire. Rosalie est devenue rouge comme la boîte de la Saint-Valentin. Elle s'est sauvée à l'autre bout de la cour.
+④ Mercredi matin, Laurie s'est réveillée au son de la pluie sur sa fenêtre. Un redoux! Le thermomètre indiquait 5 °C. Elle a couru jusqu'à l'école, le cœur battant. Dans la cour, le harfang n'était plus qu'une masse grise et molle. Une aile s'était effondrée et le bec avait fondu.
 
-⑤ Toute la soirée, elle a ruminé. Pour faire taire les moqueries, elle pourrait simplement écrire « Bonne Saint-Valentin » sur une carte et l'oublier. Personne ne verrait la différence… sauf elle. Ce ne serait pas un message sincère.
+⑤ — C'est fini, a soupiré Mathis. On a juste à faire un bonhomme de neige.
+— C'est ta faute! a lancé Laurie. Tu n'as pas assez tassé la neige!
+— Ma faute? Tu ne nous as jamais laissés décider de rien! a répliqué Mathis, les joues rouges de colère.
+Inès regardait ses bottes sans rien dire. Le reste de la journée, les trois amis ne se sont pas adressé la parole.
 
-⑥ Le jeudi suivant, en sortant de l'école, Rosalie a aperçu un objet à moitié enfoui dans la neige, près de la clôture. C'était le carnet d'Antoine! Elle l'a ouvert avec précaution. Chaque page était remplie d'oiseaux : des mésanges, un geai bleu, un cardinal rouge perché sur une branche. Les dessins étaient si précis qu'on aurait dit qu'ils allaient s'envoler. Sous chacun, Antoine avait noté la date et l'endroit où il avait vu l'oiseau.
+⑥ Ce soir-là, Laurie a relu son cahier. Son plan était peut-être parfait sur papier, mais il n'avait pas résisté à la première pluie. Elle a repensé au conseil d'Inès… et à la façon dont elle lui avait coupé la parole. Elle avait honte.
 
-⑦ Le lendemain matin, elle a attendu Antoine à l'entrée de l'école et lui a tendu le carnet.
-— Je l'ai trouvé dans la neige. Tes dessins sont vraiment beaux.
-Antoine a serré le carnet contre lui. Pour la première fois, il a souri.
-— Merci. Je pensais l'avoir perdu pour toujours, a-t-il murmuré.
+⑦ Le jeudi, le froid était revenu : −15 °C. À la récréation, Laurie s'est approchée de ses coéquipiers.
+— Je m'excuse. J'ai voulu tout décider toute seule. Inès, ton idée des boîtes… on pourrait l'essayer?
+Inès a souri pour la première fois de la semaine. Même Mathis a hoché la tête.
 
-⑧ Ce soir-là, Rosalie savait exactement quoi écrire. Elle a choisi un carton blanc et y a dessiné un petit cardinal. À l'intérieur, de sa plus belle écriture, elle a inscrit : « Tes oiseaux ont l'air vivants. Quand tu dessines, tu remarques des choses que personne ne voit. J'aimerais bien apprendre à les observer comme toi. » Puis, comme le voulait la règle, elle n'a pas signé.
+⑧ Après l'école, M. Roy, le concierge, leur a prêté des bacs de recyclage et un arrosoir. Les trois amis ont rempli les bacs de neige, l'ont tassée avec leurs bottes, puis l'ont arrosée. Un des blocs s'est fendu en deux en sortant du bac : ils l'ont recommencé. Leurs mitaines étaient trempées et leurs doigts gelés, mais personne ne se plaignait. Mathis racontait des blagues pour garder le moral, et Laurie demandait l'avis des autres avant chaque étape.
 
-⑨ Le 14 février, M. Gauthier a distribué les cartes. Rosalie surveillait Antoine du coin de l'œil. Il a lu son message une fois, puis une deuxième fois. Ensuite, il a levé la tête et a regardé directement vers elle. Il avait deviné : une seule personne avait vu son carnet.
+⑨ À la tombée de la nuit, un nouveau harfang se dressait dans la cour. Il était plus petit que celui du cahier et ses ailes étaient repliées, mais il était solide. Pendant la nuit, l'eau a gelé et la sculpture est devenue dure comme de la glace.
 
-⑩ À la récréation, Antoine s'est avancé vers Rosalie, son carnet à la main.
-— Il y a des mésanges près de la clôture tous les matins. Veux-tu venir les voir?
-Maude, un peu gênée, s'est approchée à son tour.
-— Je m'excuse pour l'autre jour. Est-ce que je peux venir moi aussi?
+⑩ Le vendredi, les élèves de toute l'école ont défilé devant les sculptures. Le premier prix est allé à un magnifique château, réalisé par une autre équipe. Puis la directrice a annoncé le prix « coup de cœur des petits », choisi par les élèves de maternelle : le harfang de Laurie, Mathis et Inès! Les petits avaient adoré son air sérieux et ses gros yeux jaunes, faits de deux couvercles.
 
-⑪ Depuis ce jour-là, un petit groupe se retrouve chaque matin au fond de la cour, les yeux tournés vers les arbres. Antoine montre aux autres comment reconnaître les oiseaux à leur chant, et la classe a même installé une mangeoire près de la fenêtre.
+⑪ Le harfang a veillé sur la cour jusqu'à la fin de l'hiver, malgré deux autres redoux. Laurie, elle, a gardé son cahier. Sous son dessin, elle a ajouté une phrase : « Un bon plan, c'est un plan où chacun a sa place. » Depuis, chaque fois qu'un projet tourne mal, elle se rappelle que tout peut se reconstruire, surtout à plusieurs.
 
-⑫ Rosalie, elle, a compris quelque chose d'important. Un message sincère ne demande pas de grands mots. Il suffit de prendre le temps de vraiment regarder l'autre.
-
-*(Paragraphes numérotés pour le questionnaire et le corrigé.)*
+*(Environ 650 mots. Les paragraphes sont numérotés pour le questionnaire et le corrigé.)*
 
 **Schéma narratif (pour le corrigé) :**
-- Situation initiale : ① et ② ;
-- Élément déclencheur : ② (Rosalie pige le nom d'Antoine, qu'elle ne connaît pas) ;
-- Péripéties : ③ à ⑦ ;
-- Dénouement : ⑧ à ⑩ ;
-- Situation finale : ⑪ et ⑫.
+- Situation initiale : ① à ③ (le concours, le plan de Laurie, la première sculpture) ;
+- Élément déclencheur : ④ (le redoux fait fondre le harfang) ;
+- Péripéties : ⑤ à ⑧ (la dispute, la honte de Laurie, les excuses, la reconstruction difficile) ;
+- Dénouement : ⑨ et ⑩ (le nouveau harfang tient et gagne le coup de cœur des petits) ;
+- Situation finale : ⑪.
 
 ## Questionnaire (version à valider), total /26
 
 **Critère 1 : Comprendre (/14)**
-1. À quelle occasion les élèves de M. Gauthier doivent-ils écrire un message? (/1)
-2. Quelle règle M. Gauthier a-t-il ajoutée cette année? Donne deux éléments. (/2)
-3. Pourquoi le sourire de Rosalie se fige-t-il quand elle lit le nom qu'elle a pigé? (/2)
-4. Nomme deux comportements d'Antoine depuis son arrivée à l'école. (/2)
-5. Que se passe-t-il quand Rosalie s'approche d'Antoine à la récréation? Comment se sent-elle à ce moment? (/2)
-6. Quelle solution facile Rosalie envisage-t-elle pour faire taire les moqueries? Pourquoi ne la choisit-elle pas? (/2)
-7. Que découvre Rosalie en ouvrant le carnet d'Antoine? Nomme deux éléments. (/2)
-8. Comment Antoine devine-t-il qui lui a écrit le message? (/1)
+1. Quel événement l'école du Boisé organise-t-elle chaque année en février? (/1)
+2. Quelle sculpture Laurie veut-elle réaliser? Que représente cet animal pour le Québec? (/2)
+3. Quel conseil Inès donne-t-elle à son équipe? Comment Laurie réagit-elle? (/2)
+4. Qu'arrive-t-il à la sculpture le mercredi matin? Pourquoi? (/2)
+5. Pourquoi Laurie a-t-elle honte le mercredi soir? (/1)
+6. Que fait Laurie le jeudi pour régler le conflit avec ses coéquipiers? Nomme deux gestes ou paroles. (/2)
+7. Nomme deux difficultés que l'équipe rencontre en construisant le nouveau harfang. (/2)
+8. Quel prix l'équipe remporte-t-elle? Qui l'a choisie? (/2)
 
 **Critère 2 : Interpréter (/6)**
-9. Comment les sentiments de Rosalie changent-ils entre le moment où elle pige le nom d'Antoine et le 14 février? Justifie ta réponse à l'aide de deux passages du texte. (/3)
-10. À la fin, Rosalie comprend qu'« il suffit de prendre le temps de vraiment regarder l'autre ». Explique cette phrase à l'aide de ce qui arrive à Antoine dans l'histoire. (/3)
+9. Nomme un trait de caractère de Laurie au début de l'histoire et un autre à la fin. Justifie chacun à l'aide d'un passage du texte. (/3)
+10. Pourquoi peut-on dire que le deuxième harfang est « plus fort » que le premier? Donne deux raisons tirées du texte. (/3)
 
 **Critère 3 : Réagir (/3)**
-11. Maude se moque de Rosalie, puis elle s'excuse. Que penses-tu de son comportement? As-tu déjà vécu une situation semblable? Explique ta réponse.
+11. Dans un travail d'équipe, préfères-tu diriger ou suivre les idées des autres? Explique ta réponse en faisant un lien avec l'histoire.
 
 **Critère 4 : Apprécier (/3)**
-12. Le titre « Un mot pour Antoine » convient-il bien à cette histoire? Donne ton opinion et appuie-la sur deux éléments du texte.
+12. Le titre « Plus fort que le redoux » convient-il bien à cette histoire? Donne ton opinion et appuie-la sur deux éléments du texte.
 
 ## Pistes de réponses (pour le corrigé)
-1. L'échange de la Saint-Valentin (le 14 février).
-2. Piger un nom (1). Écrire à cet élève un message sincère, sans le signer (1).
-3. Elle a pigé Antoine (1), un élève qu'elle ne connaît pas et à qui elle n'a jamais parlé. Elle ne sait pas quoi lui écrire de sincère (1).
-4. Deux parmi :
-   - il parle peu ;
-   - il garde souvent les yeux baissés ;
-   - il passe les récréations seul près de la clôture ;
-   - il dessine dans un carnet.
-   (1 + 1)
-5. Maude crie qu'elle espionne Antoine et qu'elle est en amour, et les élèves rient (1). Rosalie est gênée ou humiliée : elle devient rouge et se sauve (1).
-6. Écrire seulement « Bonne Saint-Valentin » sur une carte (1). Ce ne serait pas un message sincère, comme le demande la règle (1).
-7. Deux parmi :
-   - des dessins d'oiseaux (mésanges, geai bleu, cardinal) ;
-   - des dessins très précis ;
-   - la date et l'endroit où il a vu chaque oiseau.
-   (1 + 1)
-8. Rosalie est la seule personne qui a vu son carnet (1).
+1. Un carnaval d'hiver, avec un concours de sculptures sur neige.
+2. Un harfang des neiges, les ailes grandes ouvertes (1). C'est l'oiseau emblème du Québec (1).
+3. Tasser la neige dans des boîtes et l'arroser pour qu'elle durcisse (1). Laurie refuse sans même la regarder : « Pas besoin, mon plan est parfait » (1).
+4. Elle a fondu et s'est effondrée : une aile est tombée et le bec a fondu (1). C'est à cause d'un redoux et de la pluie (5 °C) (1).
+5. Elle n'a pas écouté le conseil d'Inès et lui a coupé la parole, alors que ce conseil aurait pu sauver la sculpture. Elle a aussi accusé Mathis (1).
+6. Deux parmi (1 + 1) :
+   - elle s'excuse ;
+   - elle reconnaît avoir voulu tout décider seule ;
+   - elle propose d'essayer l'idée d'Inès.
+7. Deux parmi (1 + 1) :
+   - un bloc se fend et doit être recommencé ;
+   - les mitaines sont trempées ;
+   - les doigts sont gelés ;
+   - il fait froid (−15 °C).
+8. Le prix « coup de cœur des petits » (1). Il a été choisi par les élèves de maternelle (1).
 9. Pistes :
-   - au début, elle est déçue et inquiète (son sourire se fige, elle ne sait pas quoi écrire) ;
-   - elle devient curieuse (elle l'observe) ;
-   - elle est gênée par les moqueries (elle rougit et se sauve) ;
-   - elle devient admirative (« Tes dessins sont vraiment beaux ») ;
-   - elle est enfin sûre d'elle (« Rosalie savait exactement quoi écrire »).
-10. Pistes : Rosalie a observé Antoine et découvert son talent. Son message parle de ce qu'il aime vraiment, ce qui le touche. Antoine sort de sa solitude, se fait des amis et partage sa passion.
-11 et 12. Réponses personnelles (réponse claire, justification, lien avec le texte ou avec sa vie).
+   - **au début :** autoritaire, sûre d'elle, orgueilleuse ou têtue (« J'ai tout calculé », « Mon plan est parfait », elle dirigeait tout) ;
+   - **à la fin :** à l'écoute, humble ou coopérative (elle s'excuse, elle demande l'avis des autres avant chaque étape).
+10. Pistes :
+    - la neige a été tassée et arrosée, puis elle a gelé : la sculpture est dure comme de la glace ;
+    - elle résiste à deux autres redoux ;
+    - elle a été construite en équipe, avec les idées de tous.
+11 et 12. Réponses personnelles. On attend une réponse claire, une justification et un lien avec le texte ou avec sa vie.
+
+## Notes
+- Le harfang des neiges est l'oiseau emblème du Québec depuis 1987. Tasser et arroser la neige pour durcir une sculpture est une technique réelle.
+- La première version du plan (Saint-Valentin) a été refusée par la créatrice : elle ne voulait pas de lien avec cette fête.
