@@ -4,7 +4,7 @@
 - **Public :** 3e cycle du primaire (5e et 6e année).
 - **Matière :** Français, compétence *Lire des textes variés* (lien possible avec l'univers social).
 - **Type de texte :** informatif, sur l'origine du 8 mars, les droits gagnés par les femmes au Canada et au Québec, et quelques pionnières.
-- **Évaluation :** les 4 critères du MEQ (comprendre, interpréter, réagir, apprécier), barème sur 26, comme « La Saint-Valentin » et « Les Canadiens de Montréal ».
+- **Évaluation :** les 4 critères du MEQ (comprendre, interpréter, réagir, apprécier), barème sur 26 : 8 questions pour comprendre (14 points), 2 pour interpréter (6 points), 1 pour réagir (3 points), 1 pour apprécier (3 points).
 - **Format :** copies du texte, du questionnaire et du corrigé du 3e cycle de la créatrice (ceux de la Saint-Valentin).
 
 **Adapté pour des élèves de 10 à 12 ans :**
@@ -82,18 +82,20 @@
 
 ## Questionnaire (version à valider) : 26 points
 
-### Critère 1 : Comprendre (13 points)
+Répartition demandée : 8 questions pour comprendre, 2 pour interpréter, 1 pour réagir, 1 pour apprécier. Les questions suivent l'ordre du texte.
+
+### Critère 1 : Comprendre (14 points)
 1. **Qui** a eu l'idée d'une journée des femmes? **En quelle année?** *(2 points)*
 2. **Combien** de personnes ont participé à la première journée, en 1911? **Que** demandaient-elles? *(2 points)*
 3. **Que** demandaient les femmes de Russie le 8 mars 1917? *(1 point)*
-4. **Quelle** province a été la première à donner le droit de vote aux femmes? **Quelle** province a été la dernière? *(2 points)*
-5. **Combien d'années** les Québécoises ont-elles attendu de plus que les Manitobaines pour obtenir le droit de vote? Montre ton calcul. *(2 points, implicite : 1940 − 1916 = 24)*
-6. Lis l'encadré « Le savais-tu? ». **Qu'est-ce que** la Cour suprême avait décidé en 1928? **Qu'est-ce que** les femmes ont pu faire après 1929? *(2 points)*
-7. Nomme **deux** femmes du texte et ce qu'elles ont fait. *(2 points)*
+4. **Qu'est-ce que** l'ONU? *(1 point)*
+5. **Quelle** province a été la première à donner le droit de vote aux femmes? **Quelle** province a été la dernière? *(2 points)*
+6. **Combien d'années** les Québécoises ont-elles attendu de plus que les Manitobaines pour obtenir le droit de vote? Montre ton calcul. *(2 points, implicite : 1940 − 1916 = 24)*
+7. Lis l'encadré « Le savais-tu? ». **Qu'est-ce que** la Cour suprême avait décidé en 1928? **Qu'est-ce que** les femmes ont pu faire après 1929? *(2 points)*
+8. Nomme **deux** femmes du texte et ce qu'elles ont fait. *(2 points)*
 
-### Critère 2 : Interpréter (7 points)
-8. Au paragraphe ⑦, l'auteur écrit : « Mais attention : pas toutes! » **Que** veut-il dire? Donne un exemple du texte. *(2 points)*
-9. Au paragraphe ⑨, on lit qu'une femme qui réussit une première « montre aux autres filles que c'est possible ». **Explique** cette idée avec l'exemple d'une femme du texte. *(2 points)*
+### Critère 2 : Interpréter (6 points)
+9. Au paragraphe ⑦, l'auteur écrit : « Mais attention : pas toutes! » **Que** veut-il dire? Donne un exemple du texte et explique pourquoi c'était injuste. *(3 points)*
 10. Le 8 mars « n'est donc pas une fête comme les autres ». **Prouve-le** avec **deux** informations du texte. *(3 points)*
 
 ### Critère 3 : Réagir (3 points)
@@ -108,12 +110,12 @@
 1. Clara Zetkin (1 point). En 1910 (1 point).
 2. Plus d'un million de personnes (1 point). Que les femmes puissent voter, travailler et étudier comme les hommes (1 point ; accepter deux des trois droits).
 3. « Du pain et la paix » (1 point).
-4. Le Manitoba (1 point). Le Québec (1 point).
-5. 24 ans (1 point). Démarche : 1940 − 1916 = 24 (1 point).
-6. Que les femmes n'étaient pas des « personnes » selon la loi (1 point). Elles pouvaient entrer au Sénat (1 point).
-7. Deux parmi (1 point par femme avec ce qu'elle a fait) : Clara Zetkin a proposé la journée des femmes ; Thérèse Casgrain s'est battue pour le droit de vote au Québec ; Roberta Bondar est la première Canadienne allée dans l'espace ; Julie Payette est la première Canadienne à bord de la Station spatiale internationale ; Malala Yousafzai défend l'école pour les filles et a reçu le prix Nobel de la paix à 17 ans.
-8. Pistes : en 1918, ce ne sont pas toutes les Canadiennes qui pouvaient voter ; certaines ont dû attendre longtemps. Exemple : les femmes des Premières Nations ont attendu jusqu'en 1960.
-9. Pistes : en voyant une femme réussir, d'autres filles comprennent qu'elles peuvent le faire aussi. Exemple : après Roberta Bondar (1992), Julie Payette est allée à son tour dans l'espace (1999).
+4. L'Organisation des Nations unies : un groupe où presque tous les pays du monde travaillent ensemble (1 point).
+5. Le Manitoba (1 point). Le Québec (1 point).
+6. 24 ans (1 point). Démarche : 1940 − 1916 = 24 (1 point).
+7. Que les femmes n'étaient pas des « personnes » selon la loi (1 point). Elles pouvaient entrer au Sénat (1 point).
+8. Deux parmi (1 point par femme avec ce qu'elle a fait) : Clara Zetkin a proposé la journée des femmes ; Thérèse Casgrain s'est battue pour le droit de vote au Québec ; Roberta Bondar est la première Canadienne allée dans l'espace ; Julie Payette est la première Canadienne à bord de la Station spatiale internationale ; Malala Yousafzai défend l'école pour les filles et a reçu le prix Nobel de la paix à 17 ans.
+9. Le sens (1 point) : en 1918, ce ne sont pas toutes les Canadiennes qui pouvaient voter. L'exemple (1 point) : les femmes des Premières Nations ont dû attendre jusqu'en 1960. L'explication (1 point), pistes : elles n'avaient pas les mêmes droits que les autres femmes ; elles ont attendu plus de 40 ans de plus.
 10. Deux informations parmi : on n'offre pas de cadeaux ; on apprend, on se souvient et on agit ; elle rappelle des combats importants (droit de vote, droit d'aller à l'école) ; l'égalité n'est pas encore atteinte partout. (1 point pour l'idée reprise ou expliquée, 1 point par information.)
 11. Réponse personnelle : une femme du texte nommée, une justification et un lien précis avec sa vie.
 12. Réponse personnelle : une appréciation claire (1 point), justifiée par un élément du texte nommé (1 point) et expliquée à l'aide d'un exemple précis (1 point). Exemples : l'encadré « Le savais-tu? » m'a surpris, car je ne savais pas que les femmes n'étaient pas des « personnes » ; les explications de mots m'ont aidé à comprendre ce qu'est l'ONU ; l'auteur me pose des questions (« Et toi…? »).
@@ -121,8 +123,8 @@
 ## Barème
 | Critère | Questions | Points |
 |---|---|---|
-| 1 : comprendre | 1 à 7 | 13 |
-| 2 : interpréter | 8 à 10 | 7 |
+| 1 : comprendre | 1 à 8 | 14 |
+| 2 : interpréter | 9 et 10 | 6 |
 | 3 : réagir | 11 | 3 |
 | 4 : apprécier | 12 | 3 |
 | **Total** | | **26** |
