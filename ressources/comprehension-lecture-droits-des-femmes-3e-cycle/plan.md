@@ -95,7 +95,7 @@ Répartition demandée : 8 questions pour comprendre, 2 pour interpréter, 1 pou
 8. Nomme **deux** femmes du texte et ce qu'elles ont fait. *(2 points)*
 
 ### Critère 2 : Interpréter (6 points)
-9. Au paragraphe ⑦, l'auteur écrit : « Mais attention : pas toutes! » **Que** veut-il dire? Donne un exemple du texte et explique pourquoi c'était injuste. *(3 points)*
+9. Dans la partie « Le droit de vote chez nous », l'auteur écrit : « Mais attention : pas toutes! » **Que** veut-il dire? Donne un exemple du texte et explique pourquoi c'était injuste. *(3 points)*
 10. Le 8 mars « n'est donc pas une fête comme les autres ». **Prouve-le** avec **deux** informations du texte. *(3 points)*
 
 ### Critère 3 : Réagir (3 points)
