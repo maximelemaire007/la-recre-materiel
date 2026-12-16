@@ -10,8 +10,8 @@ Le même cahier sert au 2e et au 3e cycle. Les attentes changent selon le cycle 
 |---|---|---|
 | 1 | Mise en situation, choix de la femme, début de la recherche | 2 à 4 |
 | 2 | Recherche à l'ordinateur (fiche de recherche) | 4 et 5 |
-| 3 | Plan, puis brouillon | 6 à 8 |
-| 4 | Révision et mise au propre | 9 et rédaction finale |
+| 3 | Plan, banque de mots, puis brouillon | 6 à 9 |
+| 4 | Révision et mise au propre | 10 et rédaction finale |
 
 ## La mise en situation (page 2 du cahier)
 > Le 8 mars, c'est la Journée internationale des droits des femmes. Pour l'occasion, notre classe prépare **la galerie des femmes remarquables**. Ces femmes ont changé le monde par leur courage, leurs découvertes ou leurs exploits.

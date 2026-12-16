@@ -1,0 +1,47 @@
+# Liens Canva : Situation d'écriture « Une femme remarquable » (2e et 3e cycle)
+
+Dossier Canva : https://www.canva.com/folder/FAHd6jSlCkQ
+
+| Design | Pages | Lien d'édition |
+|---|---|---|
+| Présentation pour l'enseignant (16:9) | 5 | https://www.canva.com/design/DAHd6kWV4hI/edit |
+| Cahier de l'élève (situation, choix, recherche, plan, banque de mots, brouillon, révision) | 10 | https://www.canva.com/design/DAHd6naLK_k/edit |
+| Rédaction finale (couverture, 2 pages lignées, grille 2e cycle, grille 3e cycle) | 5 | https://www.canva.com/design/DAHd6gaVNoY/edit |
+
+Les designs sont des copies de ceux de « La tempête de janvier » (`../situation-ecriture-janvier-2e-3e-cycle/`) : présentation DAHcbhKbURI, cahier DAHcbj2S5eA et rédaction finale DAHccCPBKVU. Les originaux n'ont pas été modifiés.
+
+## Cahier de l'élève
+1. Couverture.
+2. La situation d'écriture et le tableau des attentes selon le cycle.
+3. ① Je choisis : les 8 femmes, à cocher.
+4. ② Ma recherche : qui est-elle?, et les sources.
+5. ② Ma recherche : ce qu'elle a fait.
+6. ③ Mon plan.
+7. ④ Banque de mots : verbes, marqueurs de temps, mots pour la décrire.
+8. ⑤ Rédaction au brouillon.
+9. Suite du brouillon (page lignée).
+10. ⑥ Révision : liste de vérification (pour tous, et en plus pour le 3e cycle).
+
+## Présentation
+1. Titre : Une femme remarquable, situation d'écriture, 2e et 3e cycle.
+2. Le 8 mars et le défi de la classe (la galerie des femmes remarquables).
+3. Choisis ta femme remarquable (8 cartes avec pictogramme).
+4. Comment faire une bonne recherche?
+5. Les étapes de la situation d'écriture.
+
+## Rédaction finale
+1. Couverture.
+2. La galerie des femmes remarquables : titre, cadre pour une image, nombre de mots, lignes.
+3. Suite de mon texte (3e cycle).
+4. Grille d'évaluation du 2e cycle (à l'horizontale).
+5. Grille d'évaluation du 3e cycle (à l'horizontale).
+
+## Images (mediaId Canva)
+- Illustration principale (couverture du cahier et de la rédaction finale, diapositive 1) : MAHd6gg4MXk.
+- Pictogrammes de la diapositive 3 : Malala Yousafzai MAHd6xqNGoI, Rosa Parks MAHd686Zcbw, Marie Curie MAHd6yerZWc, Jeanne Mance MAHd6xdOzMo, Chantal Petitclerc MAHd65U1l-M, Amelia Earhart MAHd61WA0-U, Frida Kahlo MAHd6-Et6Vk, Jane Goodall MAHd62c97-Q.
+
+## Fichiers (dans ce dossier)
+- `plan.md` : la situation, les attentes selon le cycle, la liste des femmes et les décisions.
+- `presentation-femme-remarquable.pdf` : la présentation pour l'enseignant (5 diapositives, 16:9).
+- `cahier-eleve-femme-remarquable.pdf` : le cahier de l'élève (10 pages, Lettre).
+- `redaction-finale-femme-remarquable.pdf` : la rédaction finale (5 pages, Lettre; grilles à l'horizontale).
