@@ -31,7 +31,7 @@ body{width:${w}px;height:${h}px;background:#FFFFFF;color:${INK};font-family:Jose
 <div class="photo"></div><div class="badge">HORAIRE DES FÊTES</div>
 <div class="body"><div class="txt" style="display:flex;flex-direction:column;align-items:center">
 <div class="ferme">La clinique sera fermée</div>
-<div class="dates">${s?'du 24 décembre<br><i>au</i> 4 janvier':'du 24 décembre <i>au</i> 4 janvier'}</div>
+<div class="dates">${s?'du 24 décembre<br><i>au</i> 3 janvier':'du 24 décembre <i>au</i> 3 janvier'}</div>
 <div class="incl">inclusivement</div>
 <div class="rule"></div>
 <div class="merci">Merci de votre fidélité et joyeuses Fêtes!<br>Au plaisir de vous retrouver en 2027.</div>

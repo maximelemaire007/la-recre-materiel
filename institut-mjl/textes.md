@@ -6,7 +6,7 @@
 
 Chères clientes, chers clients,
 
-Veuillez noter que la clinique sera fermée du 24 décembre au 4 janvier inclusivement, le temps de profiter de ce beau moment en famille.
+Veuillez noter que la clinique sera fermée du 24 décembre au 3 janvier inclusivement, le temps de profiter de ce beau moment en famille.
 
 Vous souhaitez être belle pour les Fêtes? Il reste encore quelques places d'ici le 23 décembre : réservez votre rendez-vous dès maintenant!
 
@@ -20,7 +20,7 @@ Au plaisir de vous chouchouter à notre retour!
 
 ✨ Horaire des Fêtes ✨
 
-La clinique sera fermée du 24 décembre au 4 janvier inclusivement. 🎄
+La clinique sera fermée du 24 décembre au 3 janvier inclusivement. 🎄
 
 Encore quelques places disponibles d'ici le 23 décembre : réservez vite!
 
