@@ -48,11 +48,15 @@ const stem=(d)=>`<path d="${d}" fill="none" stroke="${C.bg}" stroke-width="19" s
 // Composition : [forme, x, y, taille, ...] ; la taille est multipliée par SC (ajustée pour que rien ne se touche)
 const LAYD={
  1:[['flower',178,178,138,6],['leaf',380,290,200,14],['leaf',490,330,160,-8,-1],['flower',520,70,96,20],
-    ['burst',40,440,175,-80,80,12],['flower',312,420,118,-12],['burst',500,560,185,182,268,11],['leaf',212,562,118,6]],
+    ['burst',40,440,175,-80,80,12],['flower',312,420,118,-12],['burst',500,560,185,182,268,11],['leaf',212,562,118,6],
+    ['flower',481,392,49,25],['flower',359,52,46.6,-35],['leaf',248.1,65.8,55.1,60],['leaf',360.9,155.7,53.2,-15],['leaf',137.5,566.6,51.3,40],['leaf',439.9,328.9,49.4,-50]],
  2:[['flower',362,178,138,-6],['leaf',160,290,200,-14,-1],['leaf',50,330,160,8],['flower',20,70,96,-20],
-    ['burst',500,440,175,100,260,12],['flower',228,420,118,12],['burst',40,560,185,-88,-2,11],['leaf',328,562,118,-6,-1]]};
-let SC={1:[1.076,0.814,1.018,1.082,0.787,0.920,0.651,0.541],2:[1.033,0.814,1.018,1.082,0.845,0.919,0.605,0.581]};
+    ['burst',500,440,175,100,260,12],['flower',228,420,118,12],['burst',40,560,185,-88,-2,11],['leaf',328,562,118,-6,-1],
+    ['flower',52,391,57.2,-25],['flower',185,52,52.4,35],['leaf',216.7,149.2,57.0,-60],['leaf',171.1,571.7,53.2,15],['leaf',134.9,331.9,49.4,-40],['leaf',193.8,290.3,47.5,50]]};
+let SC={1:[1.076,0.814,1.018,1.082,0.787,0.920,0.651,0.541,1,1,1,1,1,1],2:[1.033,0.814,1.018,1.082,0.845,0.919,0.605,0.581,1,1,1,1,1,1]};
 const scq=new URLSearchParams(location.search).get('sc');if(scq)SC=JSON.parse(scq);
+const exq=new URLSearchParams(location.search).get('ex');
+if(exq){const ex=JSON.parse(exq);for(const v of [1,2]){LAYD[v]=LAYD[v].concat(ex[v]);SC[v]=SC[v].concat(ex[v].map(()=>1));}}
 const FN={flower,leaf,burst};
 const LAY={1:()=>LAYD[1].map(([t,x,y,z,...r],i)=>FN[t](x,y,z*SC[1][i],...r)),2:()=>LAYD[2].map(([t,x,y,z,...r],i)=>FN[t](x,y,z*SC[2][i],...r))};
 function cover(v){
