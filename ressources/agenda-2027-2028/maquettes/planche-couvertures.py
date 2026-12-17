@@ -20,15 +20,14 @@ def card(path, box, spiral=None):
 C = []
 cx = [40, 640, 1240]  # colonnes de covers.html (spirale comprise)
 C += [(covers2, (cx[0], 135, cx[0] + 540, 855), '1 · Damier rose', 'reliure transparente', None),
-      (covers2, (cx[0], 959, cx[0] + 540, 1679), '2 · Vague rétro', 'spirale orange', None),
-      (covers2, (cx[1], 959, cx[1] + 540, 1679), '3 · Bonshommes sourires', 'spirale noire', None)]
+      (covers2, (cx[1], 959, cx[1] + 540, 1679), '2 · Bonshommes sourires', 'spirale noire', None)]
 two = lambda f, i: (AP + f, (50 + 580 * i, 36, 590 + 580 * i, 756))
 one = lambda f: (AP + f, (40, 36, 580, 756))
-C += [(*two('couverture-fleurs.png', 0), '4 · Fleurs', 'fond crème', (95, 124, 44)),
-      (*one('couverture-cereales.png'), '5 · Bol de céréales', 'fond rose uni', (240, 240, 240)),
-      (*two('couverture-rayures.png', 1), '6 · Rayures vert et rose', 'fines lignes roses', (247, 196, 226)),
-      (*one('couverture-disco.png'), '7 · Boule disco', 'fond crème étoilé', (169, 139, 201)),
-      (*one('couverture-vagues.png'), '8 · Vagues', 'remous bleu, jaune, orange et rose', (122, 150, 214))]
+C += [(*two('couverture-fleurs.png', 0), '3 · Fleurs', 'fond crème', (95, 124, 44)),
+      (*one('couverture-cereales.png'), '4 · Bol de céréales', 'fond rose uni', (240, 240, 240)),
+      (*two('couverture-rayures.png', 1), '5 · Rayures vert et rose', 'fines lignes roses', (247, 196, 226)),
+      (*one('couverture-disco.png'), '6 · Boule disco', 'fond crème étoilé', (169, 139, 201)),
+      (*one('couverture-vagues.png'), '7 · Vagues', 'remous bleu, jaune, orange et rose', (122, 150, 214))]
 
 CW, CH = 420, 560          # taille d'une carte sur la planche
 SP = 22                    # place de la spirale à gauche
