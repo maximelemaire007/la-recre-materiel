@@ -27,6 +27,13 @@ flower:`<path d="M0,-8 C-10,-36 22,-38 8,-6 C30,-26 46,4 12,4 C38,16 20,44 4,14 
 ruler:`<path d="M-80,-16 L80,-16 L80,16 L-80,16 Z"/><path d="M-80,0 L80,0"/>
 ${Array.from({length:17},(_,i)=>{const x=-72+i*9;return `<path d="M${x},-16 L${x},${i%4==0?-6:-10}"/>`}).join('')}
 ${Array.from({length:33},(_,i)=>{const x=-76+i*4.6;return `<path d="M${x.toFixed(1)},16 L${x.toFixed(1)},${i%5==0?6:10}"/>`}).join('')}`,
+book:`<path d="M0,-14 C-12,-22 -30,-22 -40,-16 L-40,20 C-30,14 -12,14 0,22 C12,14 30,14 40,20 L40,-16 C30,-22 12,-22 0,-14 Z"/><path d="M0,-14 L0,22"/><path d="M-32,-8 C-24,-11 -14,-11 -8,-8 M-32,0 C-24,-3 -14,-3 -8,0 M8,-8 C14,-11 24,-11 32,-8 M8,0 C14,-3 24,-3 32,0"/>`,
+sun:`<circle cx="0" cy="0" r="14"/>${Array.from({length:8},(_,i)=>{const a=i*Math.PI/4,c=Math.cos(a),s=Math.sin(a);return `<path d="M${(c*21).toFixed(1)},${(s*21).toFixed(1)} L${(c*30).toFixed(1)},${(s*30).toFixed(1)}"/>`}).join('')}`,
+cloud:`<path d="M-30,12 C-42,12 -42,-4 -28,-4 C-28,-18 -10,-22 -4,-10 C2,-22 24,-20 22,-4 C36,-6 38,12 26,12 Z"/>`,
+sparkle:`<path d="M0,-18 C2,-4 4,-2 18,0 C4,2 2,4 0,18 C-2,4 -4,2 -18,0 C-4,-2 -2,-4 0,-18 Z"/>`,
+smiley:`<circle cx="0" cy="0" r="22"/><path d="M-8,-7 L-8,-3 M8,-7 L8,-3"/><path d="M-11,6 C-5,14 5,14 11,6"/>`,
+scissors:`<circle cx="-24" cy="-10" r="9"/><circle cx="-24" cy="12" r="9"/><path d="M-16,-6 L30,10 M-16,8 L30,-8"/>`,
+abc:`<path d="M-20,-20 L20,-20 L20,20 L-20,20 Z"/><path d="M-9,10 L0,-11 L9,10 M-5,2 L5,2"/>`,
 heart:`<path d="M0,26 C-30,6 -34,-12 -24,-22 C-14,-30 -4,-24 0,-14 C4,-24 14,-30 24,-22 C34,-12 30,6 0,26 Z"/>`,
 pencil:`<path d="M-60,-10 L40,-10 L62,0 L40,10 L-60,10 Z"/><path d="M40,-10 L40,10"/><path d="M54,-4 L62,0 L54,4"/>
 <path d="M-60,-10 C-70,-10 -70,10 -60,10"/><path d="M-50,-10 L-50,10"/>`,
@@ -39,9 +46,15 @@ function page(variant){
   const doodles = variant==1 ? [
     dr('star',62,112,.85,-6), dr('butterfly',marg+2,222,.95,4), dr('apple',marg+2,572,.9,0), dr('clip',66,664,.85,-22),
     dr('ruler',432,112,.95,-40), dr('heart',468,232,.5,12), dr('flower',452,628,1.05,10),
+    dr('sun',282,96,.8,0), dr('sparkle',220,180,.6,0), dr('cloud',350,214,.8,0), dr('book',300,560,.85,-6),
+    dr('pencil',300,668,.75,-12), dr('sparkle',488,410,.5,0), dr('smiley',470,520,.75,8), dr('scissors',60,400,.7,-30),
+    dr('abc',210,630,.7,8), dr('sparkle',62,300,.45,0),
   ] : [
     dr('butterfly',70,118,.85,-8), dr('star',462,104,.7,10), dr('heart',marg+4,232,.5,-6), dr('apple',466,232,.75,6),
     dr('clip',62,580,.8,16), dr('pencil',190,660,.8,-14), dr('flower',458,612,.95,0),
+    dr('ruler',300,110,.7,8), dr('cloud',236,220,.75,0), dr('sparkle',360,210,.55,0), dr('sun',62,360,.7,0),
+    dr('book',326,560,.85,4), dr('smiley',470,500,.7,-8), dr('scissors',480,318,.65,30), dr('abc',230,566,.65,-8),
+    dr('sparkle',350,664,.5,0), dr('sparkle',62,470,.42,0),
   ];
   const bg = variant==1 ? '#fbf9f6' : '#fdf3f4';
   return `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
