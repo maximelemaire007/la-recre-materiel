@@ -20,17 +20,16 @@ def card(path, box, spiral=None):
 C = []
 cx = [40, 640, 1240]  # colonnes de covers.html (spirale comprise)
 C += [(covers2, (cx[0], 135, cx[0] + 540, 855), '1 · Damier rose', 'reliure transparente', None),
-      (covers2, (cx[1], 135, cx[1] + 540, 855), '2 · Fleurs pastel', 'spirale jaune beurre', None),
-      (covers2, (cx[0], 959, cx[0] + 540, 1679), '3 · Vague rétro', 'spirale orange', None),
-      (covers2, (cx[1], 959, cx[1] + 540, 1679), '4 · Bonshommes sourires', 'spirale noire', None)]
+      (covers2, (cx[0], 959, cx[0] + 540, 1679), '2 · Vague rétro', 'spirale orange', None),
+      (covers2, (cx[1], 959, cx[1] + 540, 1679), '3 · Bonshommes sourires', 'spirale noire', None)]
 two = lambda f, i: (AP + f, (50 + 580 * i, 36, 590 + 580 * i, 756))
 one = lambda f: (AP + f, (40, 36, 580, 756))
-C += [(*two('couverture-fleurs.png', 0), '5 · Fleurs', 'fond crème', (95, 124, 44)),
-      (*one('couverture-cereales.png'), '6 · Bol de céréales', 'fond rose uni', (240, 240, 240)),
-      (*two('couverture-rayures.png', 1), '7 · Rayures rose et vert', 'fines lignes vert forêt', (247, 196, 226)),
-      (*one('couverture-disco.png'), '8 · Boule disco', 'fond crème étoilé', (169, 139, 201)),
-      (*one('couverture-vagues.png'), '9 · Vagues', 'rose, rouge et orange', (232, 145, 47)),
-      (*one('couverture-sourires.png'), '10 · Sourires', 'fond beige pâle', (60, 60, 60))]
+C += [(*two('couverture-fleurs.png', 0), '4 · Fleurs', 'fond crème', (95, 124, 44)),
+      (*one('couverture-cereales.png'), '5 · Bol de céréales', 'fond rose uni', (240, 240, 240)),
+      (*two('couverture-rayures.png', 1), '6 · Rayures rose et vert', 'fines lignes vert forêt', (247, 196, 226)),
+      (*one('couverture-disco.png'), '7 · Boule disco', 'fond crème étoilé', (169, 139, 201)),
+      (*one('couverture-vagues.png'), '8 · Vagues', 'rose, rouge et orange', (232, 145, 47)),
+      (*one('couverture-sourires.png'), '9 · Sourires', 'fond beige pâle', (60, 60, 60))]
 
 CW, CH = 420, 560          # taille d'une carte sur la planche
 SP = 22                    # place de la spirale à gauche
