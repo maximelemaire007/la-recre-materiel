@@ -1,0 +1,33 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Myn;src:url(Mynerve.ttf)}
+body{margin:0;background:#efe9e1}
+.wrap{display:flex;justify-content:center;padding:36px 40px 44px}
+svg{filter:drop-shadow(0 10px 18px rgba(60,40,20,.18));display:block}
+</style></head><body><div class="wrap" id="w"></div>
+<script>
+// Couverture « sourires » : petits ronds souriants dessinés à la main sur fond beige pâle
+// Écriture : Mynerve (Google Fonts, licence libre)
+const W=540,H=720,f=n=>n.toFixed(1);let seed=31;const rnd=()=>{seed=(seed*16807)%2147483647;return (seed-1)/2147483646};
+const COLS=['#f9c74f','#f8c6d6','#ffffff','#f7955a','#f9c74f','#f8c6d6'];
+function smiley(x,y,r,col){
+ // rond un peu irrégulier
+ let d='';const n=10;const pts=[];for(let k=0;k<n;k++){const a=k/n*2*Math.PI,rr=r*(1+(rnd()*2-1)*.05);pts.push([x+Math.cos(a)*rr,y+Math.sin(a)*rr])}
+ for(let k=0;k<n;k++){const p=pts[k],q=pts[(k+1)%n],m=[(p[0]+q[0])/2,(p[1]+q[1])/2];d+=(k?' Q':'M'+f((pts[n-1][0]+p[0])/2)+','+f((pts[n-1][1]+p[1])/2)+' Q')+f(p[0])+','+f(p[1])+' '+f(m[0])+','+f(m[1])}
+ const rot=(rnd()*2-1)*60,ink='#333';
+ return `<path d="${d}Z" fill="${col}"/><g transform="translate(${f(x)},${f(y)}) rotate(${f(rot)})">
+  <circle cx="${f(-r*.22)}" cy="${f(-r*.3)}" r="${f(r*.07)}" fill="${ink}"/><circle cx="${f(r*.12)}" cy="${f(-r*.34)}" r="${f(r*.07)}" fill="${ink}"/>
+  <path d="M${f(-r*.36)},${f(-r*.02)} Q${f(-r*.3)},${f(r*.42)} ${f(r*.04)},${f(r*.38)} Q${f(r*.34)},${f(r*.32)} ${f(r*.36)},${f(-r*.06)}" fill="none" stroke="${ink}" stroke-width="${f(r*.12)}" stroke-linecap="round"/></g>`;
+}
+const pts=[];let s='';
+for(let t=0;t<5000&&pts.length<22;t++){
+ const x=-10+rnd()*560,y=-10+rnd()*740,r=24+rnd()*3;
+ if(x>50&&x<400&&y>440&&y<690)continue; // place du titre
+ if(pts.some(p=>Math.hypot(p[0]-x,p[1]-y)<112))continue;
+ pts.push([x,y]);s+=smiley(x,y,r,COLS[Math.floor(rnd()*COLS.length)]);
+}
+const T=(txt,y,fs,sw=2.2)=>`<text x="76" y="${y}" font-family="Myn" font-size="${fs}" fill="#363636" stroke="#363636" stroke-width="${sw}" letter-spacing="2">${txt}</text>`;
+document.getElementById('w').innerHTML=`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
+<defs><filter id="wob"><feTurbulence type="fractalNoise" baseFrequency=".05" numOctaves="2" seed="3"/><feDisplacementMap in="SourceGraphic" scale="3" xChannelSelector="R" yChannelSelector="G"/></filter></defs>
+<rect width="${W}" height="${H}" fill="#f3ebdd"/><g filter="url(#wob)">${s}
+${T('AGENDA',548,84)}${T('2027-2028',620,62)}${T('planificateur',674,50,1.8)}</g></svg>`;
+</script></body></html>
