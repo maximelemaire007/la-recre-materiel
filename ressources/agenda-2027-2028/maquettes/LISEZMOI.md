@@ -11,6 +11,7 @@ Ces fichiers servent à regénérer les aperçus du dossier `apercus/`. Ce ne so
 - `couverture-disco.html` : la couverture « boule disco » dessinée à la main (tuiles lilas, rose, rouge, orange, vert sauge), AGENDA en arc, petites étoiles, en Fredoka.
 - `couverture-vagues.html` : la couverture « vagues » roses et rouges sur fond crème, vagues orange dans les coins, titre écrit le long de la vague en Mynerve.
 - `couverture-sourires.html` : la couverture à petits ronds souriants (jaune, rose, blanc, orange) sur fond beige pâle, titre manuscrit en Mynerve.
+- `planche-couvertures.py` : assemble tous les aperçus de couvertures sur une seule planche (`apercus/toutes-les-couvertures.png`). Rendre d’abord `covers.html` à l’échelle 2, puis : `python3 planche-couvertures.py <rendu-covers.png>`.
 - `interieur.html` : les pages intérieures. Le paramètre `?s=` choisit la double page : 1 pour l'ouverture du mois, 2 pour la planification hebdomadaire, 3 pour la semaine.
 - Les polices viennent de Google Fonts (licence libre) : Sacramento, Cormorant Garamond, Josefin Sans et Poppins.
 - Le mot « agenda » utilise Shorelines Script Bold (`shorelines.otf`), une police commerciale : le fichier n'est pas versionné (.gitignore). Il faut le copier dans ce dossier pour que la maquette s'affiche correctement.
