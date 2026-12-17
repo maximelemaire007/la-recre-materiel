@@ -19,7 +19,7 @@ def card(path, box, spiral=None):
 C = []
 cx = [40, 640, 1240]  # colonnes de covers.html (spirale comprise)
 C += [(covers2, (cx[0], 135, cx[0] + 540, 855), '1 · Damier rose', 'reliure transparente', None),
-      (covers2, (cx[1], 135, cx[1] + 540, 855), '2 · Grosses fleurs', 'spirale jaune beurre', None),
+      (covers2, (cx[1], 135, cx[1] + 540, 855), '2 · Fleurs pastel', 'spirale jaune beurre', None),
       (covers2, (cx[2], 135, cx[2] + 540, 855), '3 · Rayures strawberry matcha', 'reliure transparente', None),
       (covers2, (cx[0], 959, cx[0] + 540, 1679), '4 · Vague rétro', 'spirale orange', None),
       (covers2, (cx[1], 959, cx[1] + 540, 1679), '5 · Bonshommes sourires', 'spirale noire', None)]
