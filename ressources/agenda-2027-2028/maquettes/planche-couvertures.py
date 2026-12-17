@@ -1,12 +1,13 @@
 # Planche « toutes les couvertures » : rassemble les aperçus de chaque couverture sur une seule image.
 # Utilisation (depuis maquettes/) :
-#   node shot.js "$PWD/covers.html" /tmp/covers2.png 1820 900 2
-#   python3 planche-couvertures.py /tmp/covers2.png
+#   rendre covers.html à l'échelle 2 sur fond blanc et sans ombre, par exemple :
+#   node -e "const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1820,height:900},deviceScaleFactor:2});await p.goto('file://'+process.cwd()+'/covers.html');await p.addStyleTag({content:'body{background:#fff!important} svg{filter:none!important}'});await p.waitForTimeout(600);await p.screenshot({path:'/tmp/covers_w.png',fullPage:true});await b.close()})()"
+#   python3 planche-couvertures.py /tmp/covers_w.png
 import sys
 from PIL import Image, ImageDraw, ImageFont
 
 AP = '../apercus/'
-BG = (239, 233, 225)
+BG = (255, 255, 255)  # fond blanc de la planche
 covers2 = sys.argv[1]  # covers.html rendu à l'échelle 2
 
 def card(path, box, spiral=None):
