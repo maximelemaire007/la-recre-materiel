@@ -28,7 +28,7 @@ C += [(*two('couverture-fleurs.png', 0), '4 · Fleurs', 'fond crème', (95, 124,
       (*one('couverture-cereales.png'), '5 · Bol de céréales', 'fond rose uni', (240, 240, 240)),
       (*two('couverture-rayures.png', 1), '6 · Rayures vert et rose', 'fines lignes roses', (247, 196, 226)),
       (*one('couverture-disco.png'), '7 · Boule disco', 'fond crème étoilé', (169, 139, 201)),
-      (*one('couverture-vagues.png'), '8 · Vagues', 'remous bleu pâle', (122, 150, 214))]
+      (*one('couverture-vagues.png'), '8 · Vagues', 'remous bleu et jaune', (122, 150, 214))]
 
 CW, CH = 420, 560          # taille d'une carte sur la planche
 SP = 22                    # place de la spirale à gauche

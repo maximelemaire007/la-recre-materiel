@@ -9,7 +9,7 @@ Ces fichiers servent à regénérer les aperçus du dossier `apercus/`. Ce ne so
 - `couverture-rayures.html` : la couverture à rayures tracées à la main, 2 versions rose vif et vert forêt, « agenda » manuscrit blanc en Meow Script (Google Fonts, licence libre) avec un sourire.
 - `couverture-tuiles.html` : la couverture « tuiles de lettres » crème sur fond bleu pâle (AGENDA 2027 2028 PLANIFICATEUR), lettres en Mynerve (Google Fonts, licence libre).
 - `couverture-disco.html` : la couverture « boule disco » dessinée à la main (tuiles lilas, rose, rouge, orange, vert sauge), AGENDA en arc, petites étoiles, en Fredoka.
-- `couverture-vagues.html` : la couverture « vagues » en remous fluides bleu pâle (bandes dessinées sur un canvas), titre « agenda 2027-2028 » en bleu avec la même police que le damier rose (`shorelines.otf`, fichier local non versionné).
+- `couverture-vagues.html` : la couverture « vagues » en remous fluides bleu pâle et jaune beurre (bandes dessinées sur un canvas), titre « agenda 2027-2028 » en bleu avec la même police que le damier rose (`shorelines.otf`, fichier local non versionné).
 - `couverture-sourires.html` : la couverture à petits ronds souriants (jaune, rose, blanc, orange) sur fond beige pâle, titre manuscrit en Mynerve.
 - `planche-couvertures.py` : assemble tous les aperçus de couvertures sur une seule planche (`apercus/toutes-les-couvertures.png`). Fond blanc. Rendre d’abord `covers.html` à l’échelle 2 sur fond blanc et sans ombre (commande en tête du script), puis : `python3 planche-couvertures.py <rendu-covers.png>`.
 - `interieur.html` : les pages intérieures. Le paramètre `?s=` choisit la double page : 1 pour l'ouverture du mois, 2 pour la planification hebdomadaire, 3 pour la semaine.
