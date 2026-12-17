@@ -2,27 +2,26 @@
 @font-face{font-family:Myn;src:url(Mynerve.ttf)}
 body{margin:0;background:#efe9e1}
 .wrap{display:flex;justify-content:center;padding:36px 40px 44px}
-svg{filter:drop-shadow(0 10px 18px rgba(60,40,20,.18));display:block}
-</style></head><body><div class="wrap" id="w"></div>
+.card{position:relative;width:540px;height:720px;filter:drop-shadow(0 10px 18px rgba(60,40,20,.18))}
+canvas,svg{position:absolute;left:0;top:0;width:540px;height:720px}
+</style></head><body><div class="wrap"><div class="card"><canvas id="c"></canvas><svg id="t" viewBox="0 0 540 720"></svg></div></div>
 <script>
-// Couverture « vagues » : bandes ondulées roses et rouges, vagues orange dans les coins,
-// titre écrit le long de la vague (Mynerve, Google Fonts, licence libre)
-const W=540,H=720,f=n=>n.toFixed(1),T=2*Math.PI;
-// courbe ondulée : base + amplitude, longueur d'onde et décalage
-const wave=(b,a,l,p,t=0)=>x=>b+a*Math.sin(T*(x+p)/l)+t*(x-270);
-function curve(fn){let d='';for(let x=-10;x<=550;x+=5)d+=(x<-9?'M':'L')+f(x)+','+f(fn(x));return d}
-function band(top,bot,col){ // zone entre deux courbes
- let d=curve(top);for(let x=550;x>=-10;x-=5)d+='L'+f(x)+','+f(bot(x));return `<path d="${d}Z" fill="${col}"/>`}
-const c1=x=>wave(258,20,300,70,-.02)(x)+6*Math.sin(T*x/130),c2=wave(320,30,300,20,.03),c3=wave(372,32,300,20,.04),c4=wave(414,40,310,-5,.07),c5=wave(448,52,330,-40,.09);
-let s=`<rect width="${W}" height="${H}" fill="#f7f1cd"/>`;
-// vagues orange (en haut à droite, en bas à gauche)
-s+=`<path d="M560,40 C490,60 500,160 448,196 C396,232 338,214 330,262 L330,330 L560,330 Z" fill="#e8912f"/>
-<path d="M560,128 C512,150 512,228 466,256 C428,280 384,268 380,308 L380,340 L560,340 Z" fill="#eaad55"/>
-<path d="M-20,662 C40,640 36,540 82,500 C126,462 184,476 196,430 L196,380 L-20,380 Z" fill="#e8912f"/>
-<path d="M-20,580 C24,556 30,498 66,472 C100,448 146,452 156,420 L156,380 L-20,380 Z" fill="#eaad55"/>`;
-s+=band(c1,c5,'#efa9ad')+band(c2,c5,'#e48b95')+band(c3,c5,'#d9676f')+band(c4,c5,'#c32f38');
-// titre le long de la vague
-const tp=x=>c2(x)+(c3(x)-c2(x))*.72;
-s+=`<path id="tp" d="${curve(tp)}" fill="none"/><text font-family="Myn" font-size="25" fill="#fff8ea" letter-spacing=".6"><textPath href="#tp" startOffset="50%" text-anchor="middle">agenda planificateur 2027-2028</textPath></text>`;
-document.getElementById('w').innerHTML=`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">${s}</svg>`;
+// Couverture « vagues » : remous fluides en bandes bleu pâle (champ ondulé découpé en bandes),
+// titre manuscrit bleu (Mynerve, Google Fonts, licence libre)
+const W=540,H=720,S=3,cv=document.getElementById('c');cv.width=W*S;cv.height=H*S;
+const ctx=cv.getContext('2d'),img=ctx.createImageData(W*S,H*S),D=img.data;
+const PAL=['#eef6fb','#dfe8f9','#cddcf6','#b2c8f2','#cddcf6','#dfe8f9'].map(h=>[1,3,5].map(i=>parseInt(h.substr(i,2),16)));
+function field(x,y){ // coordonnées normalisées, déformées deux fois pour l'effet « remous »
+ let u=x/W,v=y/H;
+ let a=u+.16*Math.sin(v*5.1+1.3)+.07*Math.sin(v*11+u*4),b=v+.12*Math.sin(u*4.3+2.1)+.05*Math.cos(u*9-v*3);
+ let p=a+.10*Math.sin(b*7.2+.4),q=b+.10*Math.cos(a*6.1+1.7);
+ return 1.25*Math.sin(p*4.4+q*1.3)+0.9*Math.cos(q*5.2-p*1.8+.6)+.35*Math.sin((p+q)*7.5);
+}
+for(let j=0;j<H*S;j++)for(let i=0;i<W*S;i++){
+ const f=field(i/S,j/S),k=((Math.floor(f*2.7)%PAL.length)+PAL.length)%PAL.length,c=PAL[k],o=(j*W*S+i)*4;
+ D[o]=c[0];D[o+1]=c[1];D[o+2]=c[2];D[o+3]=255}
+ctx.putImageData(img,0,0);
+document.getElementById('t').innerHTML=`<g font-family="Myn" fill="#4f6fc4" stroke="#4f6fc4" text-anchor="middle">
+<text x="270" y="372" font-size="92" stroke-width="2.4" letter-spacing="2">agenda</text>
+<text x="270" y="420" font-size="30" stroke-width="1" letter-spacing="1.5">planificateur 2027-2028</text></g>`;
 </script></body></html>
