@@ -72,15 +72,11 @@ function card(v){
   const part=rnd()<.12?.45+rnd()*.25:0;
   pts.push({x,y,r});inner+=ring(x,y,r,RINGS[Math.floor(rnd()*RINGS.length)],.7+rnd()*.3,rnd()*180,part);
  }
- // anneaux éparpillés sur la table (hors du bol, hors du titre)
- let out='';const op=[];
- for(let t=0;t<4000&&op.length<10;t++){
-  const x=24+rnd()*(W-48),y=24+rnd()*(585-24),r=13+rnd()*3;
-  if(Math.hypot(x-cx,y-cy)<RO+20||Math.hypot(x-cx-16,y-cy-18)<RO+22)continue;
-  if(x>370&&y>470)continue; // place de la cuillère
-  if(op.some(p=>Math.hypot(p.x-x,p.y-y)<85))continue;
-  op.push({x,y});out+=ring(x,y,r,RINGS[Math.floor(rnd()*RINGS.length)],.75+rnd()*.25,rnd()*180);
- }
+ // quelques céréales tombées à côté du bol, en petites grappes (comme renversées)
+ let out='';
+ [[92,448,14,'#f6c945'],[118,488,15,'#e8453c'],[150,520,15,'#3cae6b'],[186,512,13,'#1f7a4d'],[170,546,13,'#f6c945'],
+  [452,104,14,'#f27aa6'],[484,136,13,'#5b8def'],[446,146,12,'#f39a2b']].forEach(([x,y,r,col])=>{
+  out+=`<ellipse cx="${x+3}" cy="${y+4}" rx="${r*.95}" ry="${r*.8}" fill="${c.bgDark}" opacity=".7"/>`+ring(x,y,r,col,.82+rnd()*.18,rnd()*180)});
  const gi=document.createElementNS(NS,'g');gi.innerHTML=inner;L.before(gi);
  const go=document.createElementNS(NS,'g');go.innerHTML=out;svg.querySelector(':scope>rect').after(go);
  // cuillère plongée dans le lait : on ne voit que le manche qui sort du lait et s'appuie sur le rebord
@@ -93,9 +89,6 @@ function card(v){
   <path d="M1,86 L0,244" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".6"/>
   <path d="M-11,62 Q3,72 17,62 Q3,66 -11,62 Z" fill="#fbf3e4" stroke="#e6d6b8" stroke-width="1.4"/></g>`;
  svg.appendChild(sp);
- // petites étincelles
- const star=(x,y,s)=>`<path d="M${x},${y-s} Q${x+s*.18},${y-s*.18} ${x+s},${y} Q${x+s*.18},${y+s*.18} ${x},${y+s} Q${x-s*.18},${y+s*.18} ${x-s},${y} Q${x-s*.18},${y-s*.18} ${x},${y-s}Z" fill="#fff"/>`;
- const st=document.createElementNS(NS,'g');st.innerHTML=star(150,180,13)+star(372,214,8)+star(408,548,10)+star(110,470,7);svg.appendChild(st);
  // sous-titre
  const tx=document.createElementNS(NS,'g');
  tx.innerHTML=`<text x="270" y="628" text-anchor="middle" font-family="Fred" font-size="32" letter-spacing="6" fill="${c.sub}">PLANIFICATEUR</text>
