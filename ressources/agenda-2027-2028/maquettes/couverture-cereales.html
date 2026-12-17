@@ -39,7 +39,7 @@ function card(v){
  document.getElementById('w').appendChild(Object.assign(document.createElement('div'),{className:'item'})).appendChild(svg);
  // lettres-céréales
  const L=svg.querySelector('#L'+v);
- const rows=[{t:'AGENDA',y:cy-2,fs:36,sp:33,arc:-6},{t:'2027-2028',y:cy+42,fs:28,sp:25,arc:4}];
+ const rows=[{t:'AGENDA',y:cy+14,fs:36,sp:33,arc:-6}];
  const boxes=[];
  rows.forEach(r=>{const n=r.t.length;r.t.split('').forEach((ch,i)=>{
   const u=(i-(n-1)/2),x=cx+u*r.sp+(rnd()*2-1)*4,y=r.y+r.arc*(1-(u/((n-1)/2))**2)+(rnd()*2-1)*7;
@@ -99,7 +99,8 @@ function card(v){
  const st=document.createElementNS(NS,'g');st.innerHTML=star(150,180,13)+star(372,214,8)+star(408,548,10)+star(110,470,7);svg.appendChild(st);
  // sous-titre
  const tx=document.createElementNS(NS,'g');
- tx.innerHTML=`<text x="270" y="648" text-anchor="middle" font-family="Fred" font-size="32" letter-spacing="6" fill="${c.sub}">PLANIFICATEUR</text>
+ tx.innerHTML=`<text x="270" y="628" text-anchor="middle" font-family="Fred" font-size="32" letter-spacing="6" fill="${c.sub}">PLANIFICATEUR</text>
+  <text x="270" y="672" text-anchor="middle" font-family="Fred" font-size="26" letter-spacing="5" fill="${c.sub}">2027-2028</text>
   <rect width="${W}" height="${H}" filter="url(#grain${v})"/>`;
  svg.appendChild(tx);
  // tout passe par un léger tremblé « dessiné à la main » (sauf le fond)
