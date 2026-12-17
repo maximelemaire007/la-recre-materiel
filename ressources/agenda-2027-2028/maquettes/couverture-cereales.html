@@ -67,7 +67,7 @@ function card(v){
  const pad=2,inBox=(x,y,r)=>boxes.some(b=>x+r>b.x-pad&&x-r<b.x+b.w+pad&&y+r>b.y-pad&&y-r<b.y+b.h+pad);
  let inner='';
  for(let t=0;t<40000&&pts.length<600;t++){
-  const a=rnd()*6.283,d=Math.sqrt(rnd())*(RI+6),x=cx+Math.cos(a)*d,y=cy+Math.sin(a)*d,r=9.5+rnd()*3.5;
+  const r=9.5+rnd()*3.5,a=rnd()*6.283,d=Math.sqrt(rnd())*(RI-r*.97),x=cx+Math.cos(a)*d,y=cy+Math.sin(a)*d;
   if(inBox(x,y,r*.75))continue;if(pts.some(p=>Math.hypot(p.x-x,p.y-y)<(p.r+r)*.95))continue;
   const part=rnd()<.12?.45+rnd()*.25:0;
   pts.push({x,y,r});inner+=ring(x,y,r,RINGS[Math.floor(rnd()*RINGS.length)],.7+rnd()*.3,rnd()*180,part);
@@ -81,7 +81,7 @@ function card(v){
   if(op.some(p=>Math.hypot(p.x-x,p.y-y)<85))continue;
   op.push({x,y});out+=ring(x,y,r,RINGS[Math.floor(rnd()*RINGS.length)],.75+rnd()*.25,rnd()*180);
  }
- const gi=document.createElementNS(NS,'g');gi.setAttribute('clip-path',`url(#mc${v})`);gi.innerHTML=inner;L.before(gi);
+ const gi=document.createElementNS(NS,'g');gi.innerHTML=inner;L.before(gi);
  const go=document.createElementNS(NS,'g');go.innerHTML=out;svg.querySelector(':scope>rect').after(go);
  // cuillère qui entre par le bas à droite
  const sp=document.createElementNS(NS,'g');
