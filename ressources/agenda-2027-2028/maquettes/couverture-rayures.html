@@ -9,7 +9,7 @@ svg{filter:drop-shadow(0 10px 18px rgba(60,40,20,.18));display:block}
 // Couverture « rayures » : rayures verticales tracées à la main, titre manuscrit blanc (Meow Script, Google Fonts, licence libre)
 const W=540,H=720;let seed=5;const rnd=()=>{seed=(seed*16807)%2147483647;return (seed-1)/2147483646};
 const f=n=>n.toFixed(1);
-const VERS=[{bg:'#f7c4e2',st:'#0f6a2e'},{bg:'#0f6a2e',st:'#f7c4e2'}];let PINK,CORAL;
+const VERS=[{bg:'#f7c4e2',st:'#0f6a2e',w:18},{bg:'#0f6a2e',st:'#f7c4e2',w:36}];let PINK,CORAL,SW;
 // une rayure : bords légèrement irréguliers, largeur qui varie un peu
 function stripe(x,w){
  const n=14,l=[],r=[];
@@ -19,7 +19,7 @@ function stripe(x,w){
  return `<path d="${d} Z" fill="${CORAL}"/>`;
 }
 function card(){seed=5;
-let s='';for(let x=-4;x<W;x+=54)s+=stripe(x,27);
+let s='';for(let x=-4;x<W;x+=54)s+=stripe(x,SW);
 const svg=`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
 <defs><filter id="wob${PINK.slice(1)}" filterUnits="userSpaceOnUse" x="-20" y="-60" width="580" height="840"><feTurbulence type="fractalNoise" baseFrequency=".012" numOctaves="1" seed="2"/><feDisplacementMap in="SourceGraphic" scale="3" xChannelSelector="R" yChannelSelector="G"/></filter>
 <filter id="wob2${PINK.slice(1)}"><feTurbulence type="fractalNoise" baseFrequency=".05" numOctaves="2" seed="9"/><feDisplacementMap in="SourceGraphic" scale="2.5" xChannelSelector="R" yChannelSelector="G"/></filter></defs>
@@ -33,5 +33,5 @@ const svg=`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
  <text x="282" y="408" text-anchor="middle" font-family="Gloock" font-size="12.5" letter-spacing="1" stroke="none">planificateur 2027-2028</text>
 </g></svg>`;
 document.getElementById('w').insertAdjacentHTML('beforeend',svg);}
-VERS.forEach(v=>{PINK=v.bg;CORAL=v.st;card()});
+VERS.forEach(v=>{PINK=v.bg;CORAL=v.st;SW=v.w;card()});
 </script></body></html>

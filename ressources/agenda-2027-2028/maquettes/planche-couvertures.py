@@ -29,7 +29,7 @@ one = lambda f: (AP + f, (40, 36, 580, 756))
 C += [(*two('couverture-cahier-ligne.png', 0), '6 · Cahier ligné', 'version blanche', (40, 40, 40)),
       (*two('couverture-fleurs.png', 0), '7 · Fleurs', 'fond crème', (95, 124, 44)),
       (*one('couverture-cereales.png'), '8 · Bol de céréales', 'fond rose uni', (240, 240, 240)),
-      (*two('couverture-rayures.png', 1), '9 · Rayures roses', 'fond vert forêt', (247, 196, 226)),
+      (*two('couverture-rayures.png', 1), '9 · Rayures rose et vert', 'fines lignes vert forêt', (247, 196, 226)),
       (*one('couverture-tuiles.png'), '10 · Tuiles de lettres', 'fond bleu pâle', (220, 220, 220)),
       (*one('couverture-disco.png'), '11 · Boule disco', 'fond crème étoilé', (169, 139, 201)),
       (*one('couverture-vagues.png'), '12 · Vagues', 'rose, rouge et orange', (232, 145, 47)),
