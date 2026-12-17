@@ -73,7 +73,7 @@ function card(v){
  // quelques céréales tombées à côté du bol, en petites grappes (comme renversées)
  let out='';
  [[92,448,14,'#f6c945'],[118,488,15,'#e8453c'],[150,520,15,'#3cae6b'],[186,512,13,'#8b5fd6'],[170,546,13,'#f6c945'],
-  [452,104,14,'#f27aa6'],[484,136,13,'#5b8def'],[446,146,12,'#f39a2b']].forEach(([x,y,r,col])=>{
+  [452,104,14,'#f27aa6'],[484,136,13,'#5b8def'],[446,146,12,'#f39a2b'],[301,93,14,'#e8453c'],[101,530,13,'#5b8def']].forEach(([x,y,r,col])=>{
   out+=`<ellipse cx="${x+3}" cy="${y+4}" rx="${r*.95}" ry="${r*.8}" fill="${c.bgDark}" opacity=".7"/>`+ring(x,y,r,col,.82+rnd()*.18,rnd()*180)});
  const gi=document.createElementNS(NS,'g');gi.innerHTML=inner;L.before(gi);
  const go=document.createElementNS(NS,'g');go.innerHTML=out;svg.querySelector(':scope>rect').after(go);
