@@ -29,7 +29,7 @@ C += [(*two('couverture-cahier-ligne.png', 0), '6 · Cahier ligné', 'version bl
       (*two('couverture-fleurs.png', 0), '7 · Fleurs', 'version 1', (95, 124, 44)),
       (*two('couverture-fleurs.png', 1), '8 · Fleurs', 'version 2', (95, 124, 44)),
       (*one('couverture-cereales.png'), '9 · Bol de céréales', 'fond rose uni', (240, 240, 240)),
-      (*two('couverture-rayures.png', 1), '10 · Rayures roses', 'fond vert forêt', (243, 166, 214)),
+      (*two('couverture-rayures.png', 1), '10 · Rayures roses', 'fond vert forêt', (247, 196, 226)),
       (*one('couverture-tuiles.png'), '11 · Tuiles de lettres', 'fond bleu pâle', (220, 220, 220)),
       (*one('couverture-disco.png'), '12 · Boule disco', 'fond crème étoilé', (169, 139, 201)),
       (*one('couverture-vagues.png'), '13 · Vagues', 'rose, rouge et orange', (232, 145, 47)),
