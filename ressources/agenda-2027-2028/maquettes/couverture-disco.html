@@ -32,9 +32,9 @@ let stars='';const sp=[];for(let t=0;t<3000&&sp.length<34;t++){const x=20+rnd()*
  if(Math.hypot(x-cx,y-cy)<R+24)continue;if(y>575&&y<690&&x>60&&x<480)continue;if(y<205&&y>70&&x>80&&x<460)continue;
  if(sp.some(p=>Math.hypot(p[0]-x,p[1]-y)<62))continue;sp.push([x,y]);stars+=star(x,y,4+rnd()*3,.6+rnd()*.4)}
 // titre en arc, lettres rouge et lilas en alternance
-const word='AGENDA';let title='';const ar=228,acx=270,acy=cy+18;
+const word='AGENDA';const TC=['#d8432f','#ec8c3e','#98a368','#e88aa8','#9d74c9','#d79bd9'];let title='';const ar=228,acx=270,acy=cy+18;
 [...word].forEach((ch,i)=>{const a=(-30+60*i/(word.length-1)-90)*rad,x=acx+ar*Math.cos(a),y=acy+ar*Math.sin(a);
- title+=`<text x="${f(x)}" y="${f(y)}" transform="rotate(${f(a/rad+90+(rnd()*2-1)*5)} ${f(x)} ${f(y)})" text-anchor="middle" font-family="Fred" font-size="66" fill="${i%2?LIL:RED}" filter="url(#crayon)">${ch}</text>`});
+ title+=`<text x="${f(x)}" y="${f(y)}" transform="rotate(${f(a/rad+90+(rnd()*2-1)*5)} ${f(x)} ${f(y)})" text-anchor="middle" font-family="Fred" font-size="66" fill="${TC[i]}" filter="url(#crayon)">${ch}</text>`});
 document.getElementById('w').innerHTML=`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
 <defs><filter id="wob"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="5"/><feDisplacementMap in="SourceGraphic" scale="5.5" xChannelSelector="R" yChannelSelector="G"/></filter>
 <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .1 0"/><feComposite in2="SourceGraphic" operator="in"/></filter>
