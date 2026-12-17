@@ -8,7 +8,7 @@ body{margin:0;background:#efe9e1;color:#3a342e;font-family:Pop,sans-serif}
 .cap{margin-top:14px;font-size:15px}
 svg{filter:drop-shadow(0 10px 18px rgba(60,40,20,.18));display:block}
 .d{fill:none;stroke:#1f1f1f;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
-.t{font-family:Shore,Sac,cursive;fill:#1f1f1f}
+.hw text{font-family:Sac,cursive;fill:#1f1f1f;stroke:#1f1f1f;stroke-width:1.3px;stroke-linejoin:round}
 </style></head><body>
 <div class="wrap" id="w"></div>
 <script>
@@ -52,10 +52,10 @@ function page(variant){
   <path d="M${marg},0 L${marg},${H}" stroke="#e7a3ad" stroke-width="1.6"/>
   <rect width="${W}" height="${H}" filter="url(#grain)"/>
   ${doodles.join('')}
-  <g text-anchor="middle">
-    <text class="t" x="329" y="348" font-size="80">agenda</text>
-    <text class="t" x="335" y="424" font-size="38">planificateur</text>
-    <text x="333" y="478" font-family="Pop" font-size="20" letter-spacing="5" fill="#1f1f1f">2027-2028</text>
+  <g class="hw" text-anchor="start">
+    <text x="188" y="340" font-size="62">agenda</text>
+    <text x="216" y="400" font-size="62">planificateur</text>
+    <text x="250" y="460" font-size="34">2027-2028</text>
   </g></svg>`;
 }
 document.getElementById('w').innerHTML=
