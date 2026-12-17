@@ -26,7 +26,7 @@ two = lambda f, i: (AP + f, (50 + 580 * i, 36, 590 + 580 * i, 756))
 one = lambda f: (AP + f, (40, 36, 580, 756))
 C += [(*two('couverture-fleurs.png', 0), '4 · Fleurs', 'fond crème', (95, 124, 44)),
       (*one('couverture-cereales.png'), '5 · Bol de céréales', 'fond rose uni', (240, 240, 240)),
-      (*two('couverture-rayures.png', 1), '6 · Rayures rose et vert', 'fines lignes vert forêt', (247, 196, 226)),
+      (*two('couverture-rayures.png', 1), '6 · Rayures vert et rose', 'fines lignes roses', (247, 196, 226)),
       (*one('couverture-disco.png'), '7 · Boule disco', 'fond crème étoilé', (169, 139, 201)),
       (*one('couverture-vagues.png'), '8 · Vagues', 'rose, rouge et orange', (232, 145, 47))]
 
