@@ -8,6 +8,7 @@ Ces fichiers servent à regénérer les aperçus du dossier `apercus/`. Ce ne so
 - `couverture-cereales.html` : la couverture « bol de céréales » (fond rose, style dessiné à la main), petites lettres-céréales qui écrivent AGENDA, PLANIFICATEUR 2027-2028 en dessous, en Fredoka (Google Fonts, licence libre).
 - `couverture-rayures.html` : la couverture à rayures tracées à la main, 2 versions matcha et rose, « agenda » manuscrit blanc en Meow Script (Google Fonts, licence libre) avec un sourire.
 - `couverture-tuiles.html` : la couverture « tuiles de lettres » crème sur fond bleu pâle (AGENDA 2027 2028 PLANIFICATEUR), lettres en Mynerve (Google Fonts, licence libre).
+- `couverture-disco.html` : la couverture « boule disco » dessinée à la main (tuiles lilas, rose, rouge, orange, vert sauge), AGENDA en arc, petites étoiles, en Fredoka.
 - `interieur.html` : les pages intérieures. Le paramètre `?s=` choisit la double page : 1 pour l'ouverture du mois, 2 pour la planification hebdomadaire, 3 pour la semaine.
 - Les polices viennent de Google Fonts (licence libre) : Sacramento, Cormorant Garamond, Josefin Sans et Poppins.
 - Le mot « agenda » utilise Shorelines Script Bold (`shorelines.otf`), une police commerciale : le fichier n'est pas versionné (.gitignore). Il faut le copier dans ce dossier pour que la maquette s'affiche correctement.
