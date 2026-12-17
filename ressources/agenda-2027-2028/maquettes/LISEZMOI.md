@@ -6,7 +6,7 @@ Ces fichiers servent à regénérer les aperçus du dossier `apercus/`. Ce ne so
 - `couverture-cahier.html` : la couverture « agenda planificateur » sur feuille lignée avec petits dessins au trait (2 versions).
 - `couverture-fleurs.html` : la couverture « AGENDA planificateur » à grandes fleurs roses et jaunes en aplats, titre en Gloock (Google Fonts, licence libre).
 - `couverture-cereales.html` : la couverture « bol de céréales » (fond rose, style dessiné à la main), petites lettres-céréales qui écrivent AGENDA, PLANIFICATEUR 2027-2028 en dessous, en Fredoka (Google Fonts, licence libre).
-- `couverture-rayures.html` : la couverture à rayures roses et corail tracées à la main, « agenda » manuscrit blanc (Sacramento) avec un sourire.
+- `couverture-rayures.html` : la couverture à rayures roses et corail tracées à la main, « agenda » manuscrit blanc en Meow Script (Google Fonts, licence libre) avec un sourire.
 - `interieur.html` : les pages intérieures. Le paramètre `?s=` choisit la double page : 1 pour l'ouverture du mois, 2 pour la planification hebdomadaire, 3 pour la semaine.
 - Les polices viennent de Google Fonts (licence libre) : Sacramento, Cormorant Garamond, Josefin Sans et Poppins.
 - Le mot « agenda » utilise Shorelines Script Bold (`shorelines.otf`), une police commerciale : le fichier n'est pas versionné (.gitignore). Il faut le copier dans ce dossier pour que la maquette s'affiche correctement.
