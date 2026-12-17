@@ -19,7 +19,7 @@ function stripe(x,w){
  return `<path d="${d} Z" fill="${CORAL}"/>`;
 }
 function card(){seed=5;
-let s='';for(let x=-4;x<W;x+=56+(rnd()*2-1)*3)s+=stripe(x+14,18+rnd()*4);
+let s='';for(let x=-4;x<W;x+=54)s+=stripe(x,27);
 const svg=`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
 <defs><filter id="wob${PINK.slice(1)}" filterUnits="userSpaceOnUse" x="-20" y="-60" width="580" height="840"><feTurbulence type="fractalNoise" baseFrequency=".012" numOctaves="1" seed="2"/><feDisplacementMap in="SourceGraphic" scale="3" xChannelSelector="R" yChannelSelector="G"/></filter>
 <filter id="wob2${PINK.slice(1)}"><feTurbulence type="fractalNoise" baseFrequency=".05" numOctaves="2" seed="9"/><feDisplacementMap in="SourceGraphic" scale="2.5" xChannelSelector="R" yChannelSelector="G"/></filter></defs>
