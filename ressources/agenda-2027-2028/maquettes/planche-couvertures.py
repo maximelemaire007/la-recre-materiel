@@ -26,14 +26,13 @@ C += [(covers2, (cx[0], 135, cx[0] + 540, 855), '1 · Damier rose', 'reliure tra
 two = lambda f, i: (AP + f, (50 + 580 * i, 36, 590 + 580 * i, 756))
 one = lambda f: (AP + f, (40, 36, 580, 756))
 C += [(*two('couverture-cahier-ligne.png', 0), '6 · Cahier ligné', 'version blanche', (40, 40, 40)),
-      (*two('couverture-fleurs.png', 0), '7 · Fleurs', 'version 1', (95, 124, 44)),
-      (*two('couverture-fleurs.png', 1), '8 · Fleurs', 'version 2', (95, 124, 44)),
-      (*one('couverture-cereales.png'), '9 · Bol de céréales', 'fond rose uni', (240, 240, 240)),
-      (*two('couverture-rayures.png', 1), '10 · Rayures roses', 'fond vert forêt', (247, 196, 226)),
-      (*one('couverture-tuiles.png'), '11 · Tuiles de lettres', 'fond bleu pâle', (220, 220, 220)),
-      (*one('couverture-disco.png'), '12 · Boule disco', 'fond crème étoilé', (169, 139, 201)),
-      (*one('couverture-vagues.png'), '13 · Vagues', 'rose, rouge et orange', (232, 145, 47)),
-      (*one('couverture-sourires.png'), '14 · Sourires', 'fond beige pâle', (60, 60, 60)),
+      (*two('couverture-fleurs.png', 0), '7 · Fleurs', 'fond crème', (95, 124, 44)),
+      (*one('couverture-cereales.png'), '8 · Bol de céréales', 'fond rose uni', (240, 240, 240)),
+      (*two('couverture-rayures.png', 1), '9 · Rayures roses', 'fond vert forêt', (247, 196, 226)),
+      (*one('couverture-tuiles.png'), '10 · Tuiles de lettres', 'fond bleu pâle', (220, 220, 220)),
+      (*one('couverture-disco.png'), '11 · Boule disco', 'fond crème étoilé', (169, 139, 201)),
+      (*one('couverture-vagues.png'), '12 · Vagues', 'rose, rouge et orange', (232, 145, 47)),
+      (*one('couverture-sourires.png'), '13 · Sourires', 'fond beige pâle', (60, 60, 60)),
       (covers2, (cx[2], 959, cx[2] + 540, 1679), 'Endos', 'fond beige uni, logo en petit en bas', None)]
 
 CW, CH = 420, 560          # taille d'une carte sur la planche
