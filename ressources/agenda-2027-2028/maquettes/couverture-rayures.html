@@ -26,11 +26,11 @@ const svg=`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
 <rect width="${W}" height="${H}" fill="${PINK}"/>
 <g filter="url(#wob${PINK.slice(1)})">${s}</g>
 <g filter="url(#wob2${PINK.slice(1)})" fill="#fff" stroke="#fff" stroke-linejoin="round">
- <g transform="translate(244,356) skewX(16)"><text text-anchor="middle" font-family="Meow" font-size="112" stroke-width="3.6">agenda</text></g>
- <g transform="translate(412,326)" fill="none" stroke-width="4.2" stroke-linecap="round">
+ <g transform="translate(250,358) skewX(16)"><text text-anchor="middle" font-family="Meow" font-size="78" stroke-width="2.6">agenda</text></g>
+ <g transform="translate(370,338) scale(.72)" fill="none" stroke-width="4.2" stroke-linecap="round">
   <circle r="25"/><circle cx="-8" cy="-6" r="1.6" fill="#fff"/><circle cx="8" cy="-6" r="1.6" fill="#fff"/>
   <path d="M-12,6 Q0,18 12,6"/></g>
- <text x="282" y="414" text-anchor="middle" font-family="Gloock" font-size="15" letter-spacing="1" stroke="none">planificateur 2027-2028</text>
+ <text x="282" y="408" text-anchor="middle" font-family="Gloock" font-size="12.5" letter-spacing="1" stroke="none">planificateur 2027-2028</text>
 </g></svg>`;
 document.getElementById('w').insertAdjacentHTML('beforeend',svg);}
 VERS.forEach(v=>{PINK=v.bg;CORAL=v.st;card()});
