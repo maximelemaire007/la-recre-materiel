@@ -9,41 +9,53 @@ svg{filter:drop-shadow(0 10px 18px rgba(60,40,20,.18));display:block}
 <script>
 const W=540,H=720;
 const C={bg:'#f8efe1',pink:'#f6a8d2',vein:'#e8506b',red:'#f2541b',dot:'#ffc23d',yel:'#f8b955',leaf:'#5f7c2c',lvein:'#e3a820'};
-// Fleur rose à 5 pétales
+let seed=11;const rnd=()=>{seed=(seed*16807)%2147483647;return (seed-1)/2147483646};
+const j=(k=.12)=>1+(rnd()*2-1)*k;
+const f=n=>n.toFixed(1);
+// Pétale souple : étroit à la base, large et ondulé au bout (pointe vers le haut)
+function petalPath(L,w){
+  const a=w*j(),b=w*j(),t=j(.06),m=j(.08);
+  return `M${f(-.05*L)},${f(-.14*L)} C${f(-.2*a*L)},${f(-.34*L)} ${f(-.62*a*L)},${f(-.56*L)} ${f(-.5*a*L)},${f(-.84*L*t)}
+  C${f(-.42*a*L)},${f(-1.02*L*t)} ${f(-.14*L)},${f(-1.02*L)} ${f(-.02*L)},${f(-.9*L*m)}
+  C${f(.12*L)},${f(-1.04*L)} ${f(.46*b*L)},${f(-1.0*L*t)} ${f(.5*b*L)},${f(-.8*L*t)}
+  C${f(.56*b*L)},${f(-.58*L)} ${f(.22*b*L)},${f(-.34*L)} ${f(.05*L)},${f(-.14*L)} Z`;
+}
+// Fleur rose à 5 pétales souples
 function flower(x,y,L,rot=0){
-  const petal=`<path d="M0,${-.1*L} C${-.4*L},${-.26*L} ${-.5*L},${-.97*L} 0,${-L} C${.5*L},${-.97*L} ${.4*L},${-.26*L} 0,${-.1*L}Z" fill="${C.pink}"/>`;
-  const lines=[[-.16,-.42,-.2,-.8],[0,-.45,0,-.86],[.16,-.42,.2,-.8]].map(([a,b,c,d])=>`<path d="M${a*L},${b*L} L${c*L},${d*L}" stroke="${C.vein}" stroke-width="${L*.018}" stroke-linecap="round"/>`).join('');
-  let g='';for(let i=0;i<5;i++)g+=`<g transform="rotate(${i*72})">${petal}${lines}</g>`;
-  const R=L*.27;let sc='';for(let i=0;i<14;i++){const a=i*Math.PI*2/14;sc+=`<circle cx="${(Math.cos(a)*R*.86).toFixed(1)}" cy="${(Math.sin(a)*R*.86).toFixed(1)}" r="${(R*.26).toFixed(1)}" fill="${C.red}"/>`}
-  let dots='';const pts=[[0,0],[.45,.1],[-.4,.2],[.1,-.45],[-.15,.5],[.3,.45],[-.45,-.25],[.45,-.3],[0,.25]];pts.forEach(([a,b])=>dots+=`<circle cx="${a*R}" cy="${b*R}" r="${R*.1}" fill="${C.dot}"/>`);
-  return `<g transform="translate(${x},${y}) rotate(${rot})">${g}<circle r="${R}" fill="${C.red}"/>${sc}${dots}</g>`;
+  let g='';for(let i=0;i<5;i++){const r=i*72+(rnd()*2-1)*7,l=L*j(.08);
+    const lines=[[-.14,-.4,-.22,-.74],[0,-.42,.01,-.8],[.14,-.4,.22,-.74]].map(([a,b,c,d])=>`<path d="M${f(a*l)},${f(b*l)} Q${f((a+c)/2*l+2)},${f((b+d)/2*l)} ${f(c*l)},${f(d*l)}" fill="none" stroke="${C.vein}" stroke-width="${f(l*.016)}" stroke-linecap="round"/>`).join('');
+    g+=`<g transform="rotate(${f(r)})"><path d="${petalPath(l,.95)}" fill="${C.pink}" stroke="${C.bg}" stroke-width="${f(L*.035)}" stroke-linejoin="round"/>${lines}</g>`}
+  const R=L*.26;let sc='';for(let i=0;i<13;i++){const a=i*Math.PI*2/13;sc+=`<circle cx="${f(Math.cos(a)*R*.86)}" cy="${f(Math.sin(a)*R*.86)}" r="${f(R*.27)}" fill="${C.red}"/>`}
+  let dots='';[[0,0],[.45,.1],[-.4,.2],[.1,-.45],[-.15,.5],[.3,.45],[-.45,-.25],[.45,-.3],[0,.25]].forEach(([a,b])=>dots+=`<circle cx="${f(a*R)}" cy="${f(b*R)}" r="${f(R*.1)}" fill="${C.dot}"/>`);
+  return `<g transform="translate(${x},${y}) rotate(${rot})">${g}<circle r="${f(R*1.06)}" fill="${C.bg}"/><circle r="${f(R)}" fill="${C.red}"/>${sc}${dots}</g>`;
 }
-// Demi-soleil de rayons jaunes
+// Éventail de rayons jaunes en forme de longs pétales effilés
 function burst(x,y,R,a0,a1,n){
-  let r='';for(let i=0;i<n;i++){const a=(a0+(a1-a0)*i/(n-1))*Math.PI/180,L=R*(.9+.1*(i%2));
-    r+=`<path d="M${(Math.cos(a)*R*.36).toFixed(1)},${(Math.sin(a)*R*.36).toFixed(1)} L${(Math.cos(a)*L).toFixed(1)},${(Math.sin(a)*L).toFixed(1)}" stroke="${C.yel}" stroke-width="${R*.062}" stroke-linecap="round"/>`}
-  const rc=R*.24;let d='';[[.3,.2],[-.3,.3],[.1,-.35],[-.2,-.2],[.4,-.2],[0,.45]].forEach(([a,b])=>d+=`<circle cx="${a*rc}" cy="${b*rc}" r="${rc*.1}" fill="${C.dot}"/>`);
-  return `<g transform="translate(${x},${y})">${r}<circle r="${rc}" fill="${C.red}"/>${d}</g>`;
+  let r='';for(let i=0;i<n;i++){const a=a0+(a1-a0)*i/(n-1)+(rnd()*2-1)*2,L=R*(.88+.12*rnd());
+    r+=`<g transform="rotate(${f(a+90)})"><path d="M${f(-.02*L)},${f(-.3*R)} C${f(-.05*L)},${f(-.6*L)} ${f(-.075*L)},${f(-.96*L)} 0,${f(-L)} C${f(.075*L)},${f(-.96*L)} ${f(.05*L)},${f(-.6*L)} ${f(.02*L)},${f(-.3*R)} Z" fill="${C.yel}" stroke="${C.bg}" stroke-width="${f(R*.018)}"/></g>`}
+  const rc=R*.25;let d='';[[.3,.2],[-.3,.3],[.1,-.35],[-.2,-.2],[.4,-.2],[0,.45]].forEach(([a,b])=>d+=`<circle cx="${f(a*rc)}" cy="${f(b*rc)}" r="${f(rc*.1)}" fill="${C.dot}"/>`);
+  return `<g transform="translate(${x},${y})">${r}<circle r="${f(rc*1.1)}" fill="${C.bg}"/><circle r="${f(rc)}" fill="${C.red}"/>${d}</g>`;
 }
-// Feuille pointue avec nervure jaune
+// Longue feuille courbe en S avec nervure jaune
 function leaf(x,y,L,rot,flip=1){
-  return `<g transform="translate(${x},${y}) rotate(${rot}) scale(${flip},1)"><path d="M0,0 C${-.42*L},${-.28*L} ${-.36*L},${-.78*L} 0,${-L} C${.1*L},${-.7*L} ${.36*L},${-.3*L} 0,0Z" fill="${C.leaf}"/>
-  <path d="M${-.02*L},${-.06*L} C${-.12*L},${-.38*L} ${-.1*L},${-.7*L} ${-.01*L},${-.9*L}" fill="none" stroke="${C.lvein}" stroke-width="${L*.012}" stroke-linecap="round"/></g>`;
+  return `<g transform="translate(${x},${y}) rotate(${rot}) scale(${flip},1)"><path d="M0,0 C${f(-.34*L)},${f(-.2*L)} ${f(-.36*L)},${f(-.66*L)} ${f(.08*L)},${f(-L)} C${f(.06*L)},${f(-.78*L)} ${f(.3*L)},${f(-.44*L)} ${f(.16*L)},${f(-.2*L)} C${f(.1*L)},${f(-.1*L)} ${f(.04*L)},${f(-.04*L)} 0,0Z" fill="${C.leaf}" stroke="${C.bg}" stroke-width="${f(L*.022)}"/>
+  <path d="M${f(.01*L)},${f(-.06*L)} C${f(-.1*L)},${f(-.34*L)} ${f(-.12*L)},${f(-.66*L)} ${f(.05*L)},${f(-.92*L)}" fill="none" stroke="${C.lvein}" stroke-width="${f(L*.011)}" stroke-linecap="round"/></g>`;
 }
-const stem=(d)=>`<path d="${d}" fill="none" stroke="${C.leaf}" stroke-width="12" stroke-linecap="round"/>`;
+const stem=(d)=>`<path d="${d}" fill="none" stroke="${C.bg}" stroke-width="19" stroke-linecap="round"/><path d="${d}" fill="none" stroke="${C.leaf}" stroke-width="13" stroke-linecap="round"/>`;
 
 function cover(v){
+  seed=v==1?11:29;
   const fx=40,fy=40,fw=460,fh=520;
   const art = v==1 ? [
-    stem('M500,300 C430,250 400,170 390,60'),
-    leaf(405,190,190,-38), leaf(400,140,170,42,-1), leaf(150,560,240,12),
-    burst(40,380,150,-72,72,12), burst(500,560,230,182,268,11),
-    flower(185,175,128,8), flower(305,425,118,-10), flower(500,330,78,25),
+    stem('M410,560 C400,460 430,330 470,250 C490,200 495,140 480,60'),
+    leaf(470,250,230,-30), leaf(455,150,190,20,-1), leaf(60,560,300,26), leaf(250,560,250,46,-1),
+    burst(40,370,170,-80,80,13), burst(500,560,250,180,270,11),
+    flower(190,180,140,6), flower(320,410,125,-14), flower(500,340,90,22),
   ] : [
-    stem('M40,300 C110,250 140,170 150,60'),
-    leaf(135,190,190,38,-1), leaf(140,140,170,-42), leaf(390,560,240,-12),
-    burst(500,380,150,108,252,12), burst(40,560,230,-88,-2,11),
-    flower(355,175,128,-8), flower(235,425,118,10), flower(40,330,78,-25),
+    stem('M120,560 C130,460 100,330 70,250 C50,200 45,140 60,60'),
+    leaf(70,250,230,30,-1), leaf(85,150,190,-20), leaf(480,560,300,-26,-1), leaf(290,560,250,-46),
+    burst(500,300,170,100,260,13), burst(40,560,250,-90,0,11),
+    flower(350,170,140,-6), flower(230,410,125,12), flower(40,380,90,-22),
   ];
   return `<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
   <defs><clipPath id="c${v}"><rect x="${fx}" y="${fy}" width="${fw}" height="${fh}"/></clipPath>
@@ -54,5 +66,5 @@ function cover(v){
   <text x="${W/2}" y="682" text-anchor="middle" font-family="Gloock" font-size="22" fill="${C.leaf}" letter-spacing="7">PLANIFICATEUR · 2027-2028</text>
   <rect width="${W}" height="${H}" filter="url(#grain)"/></svg>`;
 }
-document.getElementById('w').innerHTML=`<div class="item">${cover(1)}<div class="cap">Version 1</div></div><div class="item">${cover(2)}<div class="cap">Version 2 (miroir)</div></div>`;
+document.getElementById('w').innerHTML=`<div class="item">${cover(1)}<div class="cap">Version 1</div></div><div class="item">${cover(2)}<div class="cap">Version 2</div></div>`;
 </script></body></html>
