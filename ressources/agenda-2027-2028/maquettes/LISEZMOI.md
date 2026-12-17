@@ -6,7 +6,7 @@ Ces fichiers servent à regénérer les aperçus du dossier `apercus/`. Ce ne so
 - `couverture-cahier.html` : la couverture « agenda planificateur » sur feuille lignée avec petits dessins au trait (2 versions).
 - `couverture-fleurs.html` : la couverture « AGENDA planificateur » à grandes fleurs roses et jaunes en aplats, titre en Gloock (Google Fonts, licence libre).
 - `couverture-cereales.html` : la couverture « bol de céréales » (fond rose, style dessiné à la main), petites lettres-céréales qui écrivent AGENDA, PLANIFICATEUR 2027-2028 en dessous, en Fredoka (Google Fonts, licence libre).
-- `couverture-rayures.html` : la couverture à rayures tracées à la main, 2 versions matcha et rose, « agenda » manuscrit blanc en Meow Script (Google Fonts, licence libre) avec un sourire.
+- `couverture-rayures.html` : la couverture à rayures tracées à la main, 2 versions rose vif et vert forêt, « agenda » manuscrit blanc en Meow Script (Google Fonts, licence libre) avec un sourire.
 - `couverture-tuiles.html` : la couverture « tuiles de lettres » crème sur fond bleu pâle (AGENDA 2027 2028 PLANIFICATEUR), lettres en Mynerve (Google Fonts, licence libre).
 - `couverture-disco.html` : la couverture « boule disco » dessinée à la main (tuiles lilas, rose, rouge, orange, vert sauge), AGENDA en arc, petites étoiles, en Fredoka.
 - `couverture-vagues.html` : la couverture « vagues » roses et rouges sur fond crème, vagues orange dans les coins, titre écrit le long de la vague en Mynerve.
