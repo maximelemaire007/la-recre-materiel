@@ -1,0 +1,29 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Myn;src:url(Mynerve.ttf)}
+body{margin:0;background:#efe9e1}
+.wrap{display:flex;justify-content:center;padding:36px 40px 44px}
+svg{filter:drop-shadow(0 10px 18px rgba(60,40,20,.18));display:block}
+</style></head><body><div class="wrap" id="w"></div>
+<script>
+// Couverture « tuiles de lettres » : petites tuiles crème qui épellent AGENDA 2027-2028 sur fond bleu pâle
+// Écriture : Mynerve (Google Fonts, licence libre)
+const W=540,H=720;let seed=3;const rnd=()=>{seed=(seed*16807)%2147483647;return (seed-1)/2147483646};
+const f=n=>n.toFixed(1);
+const BG='#cfe1f1';
+function tile(x,y,s,ch,fs){
+ const rot=(rnd()*2-1)*2.5,r=s*.14;
+ return `<g transform="translate(${f(x+s/2)},${f(y+s/2)}) rotate(${f(rot)})">
+  <rect x="${f(-s/2+2)}" y="${f(-s/2+5)}" width="${s}" height="${s}" rx="${f(r)}" fill="rgba(40,70,110,.16)"/>
+  <rect x="${f(-s/2)}" y="${f(-s/2+3)}" width="${s}" height="${s}" rx="${f(r)}" fill="#e6dccd"/>
+  <rect x="${f(-s/2)}" y="${f(-s/2)}" width="${s}" height="${s}" rx="${f(r)}" fill="#fcf7ef"/>
+  <text y="${f(fs*.36)}" text-anchor="middle" font-family="Myn" font-size="${fs*1.08}" fill="#1d1d1d">${ch}</text>
+  <path d="M${f(s*.22)},${f(s*.2)} q1.5,2.5 -.6,5" fill="none" stroke="#1d1d1d" stroke-width="${f(s*.035)}" stroke-linecap="round"/></g>`;
+}
+function row(t,x,y,s,g,fs){let o='';[...t].forEach((ch,i)=>{if(ch!=' ')o+=tile(x+i*(s+g),y+(rnd()*2-1)*1.5,s,ch,fs)});return o}
+let s='';
+s+=row('AGENDA',58,262,64,10,46);
+s+=row('2027',104,342,64,10,46);
+s+=row('2028',78,422,64,10,46);
+s+=row('PLANIFICATEUR',46,528,30,4,22);
+document.getElementById('w').innerHTML=`<svg width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><rect width="${W}" height="${H}" fill="${BG}"/>${s}</svg>`;
+</script></body></html>
