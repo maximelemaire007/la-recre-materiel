@@ -18,11 +18,12 @@ function field(x,y){ // coordonnées normalisées, déformées deux fois pour l'
  return 1.25*Math.sin(p*4.4+q*1.3)+0.9*Math.cos(q*5.2-p*1.8+.6)+.35*Math.sin((p+q)*7.5);
 }
 const N=PAL.length,band=f=>((Math.floor(f*2.7)%N)+N)%N,EDGE=new Set([4,5,8,9]);
-// zone de gauche : les formes jaunes et roses sont bordées d'une ligne mince orange
+// zone de gauche : les formes jaunes et roses sont bordées d'une bande orange de taille normale
 for(let j=0;j<H*S;j++)for(let i=0;i<W*S;i++){
  const x=i/S,y=j/S,f=field(x,y);let k=band(f);
- if(x<240&&y<540&&!EDGE.has(k)){const g=Math.hypot(field(x+.5,y)-f,field(x,y+.5)-f)*2,d=4.5*g;
-  if(EDGE.has(band(f+d))||EDGE.has(band(f-d)))k=7}
+ if(x<270&&y<600&&!EDGE.has(k)){const g=Math.hypot(field(x+.5,y)-f,field(x,y+.5)-f)*2,d=Math.min(16*g,.12); // largeur d'une bande ordinaire
+  const ok=b=>(b===8||b===9)||((b===4||b===5)&&y<330); // forme rose de gauche, langue jaune du haut
+  if(ok(band(f+d))||ok(band(f-d)))k=7}
  const c=PAL[k],o=(j*W*S+i)*4;
  D[o]=c[0];D[o+1]=c[1];D[o+2]=c[2];D[o+3]=255}
 ctx.putImageData(img,0,0);
