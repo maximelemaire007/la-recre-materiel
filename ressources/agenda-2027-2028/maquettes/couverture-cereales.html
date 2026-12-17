@@ -16,7 +16,7 @@ const V={
 const f=n=>n.toFixed(1);
 function card(v){
  const c=V[v];let seed=c.seed;const rnd=()=>{seed=(seed*16807)%2147483647;return (seed-1)/2147483646};
- const cx=270,cy=318,RO=214,RI=172;
+ const cx=270,cy=318,RO=182,RI=144;
  const svg=document.createElementNS(NS,'svg');svg.setAttribute('width',W);svg.setAttribute('height',H);svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
  let defs=`<defs>
   <filter id="toast${v}" x="-10%" y="-10%" width="120%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="${v}"/>
@@ -33,18 +33,17 @@ function card(v){
  s+=`<circle cx="${cx+16}" cy="${cy+18}" r="${RO+4}" fill="${c.bgDark}"/>`;
  // bol : bord + filet décoratif + lait
  s+=`<circle cx="${cx}" cy="${cy}" r="${RO}" fill="${c.rim}"/>`;
- s+=`<circle cx="${cx}" cy="${cy}" r="${RO-14}" fill="none" stroke="${c.stripe}" stroke-width="7" stroke-dasharray="2 14" stroke-linecap="round"/>`;
  s+=`<circle cx="${cx}" cy="${cy}" r="${RI+5}" fill="${c.stripe}"/>`;
  s+=`<circle cx="${cx}" cy="${cy}" r="${RI}" fill="url(#milk${v})"/>`;
  svg.innerHTML=defs+s+`<g id="L${v}"></g>`;
  document.getElementById('w').appendChild(Object.assign(document.createElement('div'),{className:'item'})).appendChild(svg);
  // lettres-céréales
  const L=svg.querySelector('#L'+v);
- const rows=[{t:'AGENDA',y:cy-4,fs:38,sp:29,arc:-8},{t:'2027-2028',y:cy+40,fs:30,sp:22,arc:5}];
+ const rows=[{t:'AGENDA',y:cy-2,fs:36,sp:33,arc:-6},{t:'2027-2028',y:cy+42,fs:28,sp:25,arc:4}];
  const boxes=[];
  rows.forEach(r=>{const n=r.t.length;r.t.split('').forEach((ch,i)=>{
-  const u=(i-(n-1)/2),x=cx+u*r.sp+(rnd()*2-1)*2,y=r.y+r.arc*(1-(u/((n-1)/2))**2)+(rnd()*2-1)*3;
-  const rot=(rnd()*2-1)*14;
+  const u=(i-(n-1)/2),x=cx+u*r.sp+(rnd()*2-1)*4,y=r.y+r.arc*(1-(u/((n-1)/2))**2)+(rnd()*2-1)*7;
+  const rot=(rnd()*2-1)*24;
   const g=document.createElementNS(NS,'g');g.setAttribute('transform',`translate(${f(x)},${f(y)}) rotate(${f(rot)})`);
   const T=(fill,extra)=>`<text text-anchor="middle" font-family="Fred" font-size="${r.fs}" fill="${fill}" ${extra}>${ch}</text>`;
   g.innerHTML=T('#e8a43a',`stroke="#c27a22" stroke-width="5" stroke-linejoin="round" paint-order="stroke"`)
@@ -69,24 +68,24 @@ function card(v){
  let inner='';
  for(let t=0;t<40000&&pts.length<600;t++){
   const a=rnd()*6.283,d=Math.sqrt(rnd())*(RI+6),x=cx+Math.cos(a)*d,y=cy+Math.sin(a)*d,r=9.5+rnd()*3.5;
-  if(inBox(x,y,r*.75))continue;if(pts.some(p=>Math.hypot(p.x-x,p.y-y)<(p.r+r)*.76))continue;
+  if(inBox(x,y,r*.75))continue;if(pts.some(p=>Math.hypot(p.x-x,p.y-y)<(p.r+r)*.95))continue;
   const part=rnd()<.12?.45+rnd()*.25:0;
   pts.push({x,y,r});inner+=ring(x,y,r,RINGS[Math.floor(rnd()*RINGS.length)],.7+rnd()*.3,rnd()*180,part);
  }
  // anneaux éparpillés sur la table (hors du bol, hors du titre)
  let out='';const op=[];
- for(let t=0;t<4000&&op.length<16;t++){
+ for(let t=0;t<4000&&op.length<10;t++){
   const x=24+rnd()*(W-48),y=24+rnd()*(585-24),r=13+rnd()*3;
   if(Math.hypot(x-cx,y-cy)<RO+20||Math.hypot(x-cx-16,y-cy-18)<RO+22)continue;
   if(x>370&&y>470)continue; // place de la cuillère
-  if(op.some(p=>Math.hypot(p.x-x,p.y-y)<62))continue;
+  if(op.some(p=>Math.hypot(p.x-x,p.y-y)<85))continue;
   op.push({x,y});out+=ring(x,y,r,RINGS[Math.floor(rnd()*RINGS.length)],.75+rnd()*.25,rnd()*180);
  }
  const gi=document.createElementNS(NS,'g');gi.setAttribute('clip-path',`url(#mc${v})`);gi.innerHTML=inner;L.before(gi);
  const go=document.createElementNS(NS,'g');go.innerHTML=out;svg.querySelector(':scope>rect').after(go);
  // cuillère qui entre par le bas à droite
  const sp=document.createElementNS(NS,'g');
- sp.innerHTML=`<g transform="translate(392,440) rotate(-42)">
+ sp.innerHTML=`<g transform="translate(368,416) rotate(-42)">
   <path d="M-8,40 C-9,120 -6,190 -2,260 L14,260 C16,190 14,120 10,40 Z" fill="rgba(120,60,40,.18)" transform="translate(8,10)"/>
   <ellipse cx="9" cy="10" rx="30" ry="42" fill="rgba(120,60,40,.18)"/>
   <path d="M-8,40 C-9,120 -6,190 -2,260 L14,260 C16,190 14,120 10,40 Z" fill="${c.spoon}" stroke="${c.spoonDark}" stroke-width="2"/>
@@ -106,7 +105,7 @@ function card(v){
  // tout passe par un léger tremblé « dessiné à la main » (sauf le fond)
  const hw=document.createElementNS(NS,'g');hw.setAttribute('filter',`url(#wob${v})`);
  [...svg.children].filter(e=>e.tagName!='defs'&&e!==svg.querySelector(':scope>rect')).forEach(e=>hw.appendChild(e));svg.appendChild(hw);
- svg.parentNode.appendChild(Object.assign(document.createElement('div'),{className:'cap',textContent:'Version '+v}));
+
 }
-document.fonts.load('66px Fred').then(()=>{card(1);card(2)});
+document.fonts.load('66px Fred').then(()=>{card(1)});
 </script></body></html>
