@@ -17,10 +17,14 @@ function field(x,y){ // coordonnées normalisées, déformées deux fois pour l'
  let p=a+.10*Math.sin(b*7.2+.4),q=b+.10*Math.cos(a*6.1+1.7);
  return 1.25*Math.sin(p*4.4+q*1.3)+0.9*Math.cos(q*5.2-p*1.8+.6)+.35*Math.sin((p+q)*7.5);
 }
-const ORA={4:6,5:7,8:6,9:7};
+const ORA={4:6,5:7},N=PAL.length,band=f=>((Math.floor(f*2.7)%N)+N)%N;
+// zone en haut à gauche : la langue jaune devient orange, bordée d'une ligne mince rose
 for(let j=0;j<H*S;j++)for(let i=0;i<W*S;i++){
- const f=field(i/S,j/S);let k=((Math.floor(f*2.7)%PAL.length)+PAL.length)%PAL.length;
- if(i/S<240&&j/S<540&&ORA[k]!==undefined)k=ORA[k]; // zone de gauche : jaune et rose deviennent orange
+ const x=i/S,y=j/S,f=field(x,y);let k=band(f);
+ if(x<240&&y<540){
+  if(ORA[k]!==undefined)k=ORA[k];
+  else{const g=Math.hypot(field(x+.5,y)-f,field(x,y+.5)-f)*2,d=4.5*g;
+   if(ORA[band(f+d)]!==undefined||ORA[band(f-d)]!==undefined)k=9}}
  const c=PAL[k],o=(j*W*S+i)*4;
  D[o]=c[0];D[o+1]=c[1];D[o+2]=c[2];D[o+3]=255}
 ctx.putImageData(img,0,0);
