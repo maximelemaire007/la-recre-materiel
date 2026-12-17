@@ -27,8 +27,6 @@ function card(v){
   <radialGradient id="milk${v}" cx=".45" cy=".42" r=".6"><stop offset="0" stop-color="#fffdf8"/><stop offset=".8" stop-color="#fbf3e4"/><stop offset="1" stop-color="#f1e2c6"/></radialGradient>
   <clipPath id="mc${v}"><circle cx="${cx}" cy="${cy}" r="${RI}"/></clipPath></defs>`;
  let s=`<rect width="${W}" height="${H}" fill="${c.bg}"/>`;
- // petits pois discrets sur le fond
- for(let y=24;y<H;y+=48)for(let x=(y/48)%2?48:24;x<W;x+=48)s+=`<circle cx="${x}" cy="${y}" r="2.2" fill="${c.bgDark}" opacity=".35"/>`;
  // ombre portée du bol (décalée en bas à droite)
  s+=`<circle cx="${cx+16}" cy="${cy+18}" r="${RO+4}" fill="${c.bgDark}"/>`;
  // bol : bord + filet décoratif + lait
@@ -93,7 +91,7 @@ function card(v){
  const tx=document.createElementNS(NS,'g');
  tx.innerHTML=`<text x="270" y="628" text-anchor="middle" font-family="Fred" font-size="32" letter-spacing="6" fill="${c.sub}">PLANIFICATEUR</text>
   <text x="270" y="672" text-anchor="middle" font-family="Fred" font-size="26" letter-spacing="5" fill="${c.sub}">2027-2028</text>
-  <rect width="${W}" height="${H}" filter="url(#grain${v})"/>`;
+  <circle cx="${cx}" cy="${cy}" r="${RO}" filter="url(#grain${v})"/>`;
  svg.appendChild(tx);
  // tout passe par un léger tremblé « dessiné à la main » (sauf le fond)
  const hw=document.createElementNS(NS,'g');hw.setAttribute('filter',`url(#wob${v})`);
