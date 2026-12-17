@@ -83,9 +83,9 @@ function card(v){
  }
  const gi=document.createElementNS(NS,'g');gi.innerHTML=inner;L.before(gi);
  const go=document.createElementNS(NS,'g');go.innerHTML=out;svg.querySelector(':scope>rect').after(go);
- // cuillère qui entre par le bas à droite
+ // cuillère posée dans le bol, le manche appuyé sur le rebord
  const sp=document.createElementNS(NS,'g');
- sp.innerHTML=`<g transform="translate(368,416) rotate(-42)">
+ sp.innerHTML=`<g transform="translate(322,398) rotate(-42) scale(.85)">
   <path d="M-8,40 C-9,120 -6,190 -2,260 L14,260 C16,190 14,120 10,40 Z" fill="rgba(120,60,40,.18)" transform="translate(8,10)"/>
   <ellipse cx="9" cy="10" rx="30" ry="42" fill="rgba(120,60,40,.18)"/>
   <path d="M-8,40 C-9,120 -6,190 -2,260 L14,260 C16,190 14,120 10,40 Z" fill="${c.spoon}" stroke="${c.spoonDark}" stroke-width="2"/>
