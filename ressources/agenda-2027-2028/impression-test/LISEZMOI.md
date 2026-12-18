@@ -8,6 +8,8 @@ Un vrai exemplaire test de l'agenda complet, avec la couverture « Bol de céré
   - Page 1 : la couverture « Bol de céréales ».
   - Page 2 : l'endos, beige uni avec le logo La Récré centré en bas.
   - Format : 9,25 × 12,25 po, c'est-à-dire le format fini de 9 × 12 po plus 0,125 po de fond perdu de chaque côté. Résolution : 300 ppp.
+- `agenda-complet-couverture-fleurs.pdf` : 2 pages, même format. Page 1 : la couverture Fleurs redessinée à la main dans Procreate (haute résolution). Page 2 : le même endos beige avec le logo.
+  - Choisis l'un des deux PDF de couverture pour l'impression.
 - `agenda-complet-interieur-174-pages.pdf` : les 174 pages du semainier Canva (« Agenda 2027-2028 - complet »), au format 9 × 12 po.
   - À imprimer recto verso, soit 87 feuilles.
   - Les pages paires sont à gauche et les impaires à droite, donc chaque semaine s'ouvre sur deux pages qui se font face.
