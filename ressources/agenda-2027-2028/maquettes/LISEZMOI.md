@@ -5,7 +5,7 @@ Ces fichiers servent à regénérer les aperçus du dossier `apercus/`. Ce ne so
 - `covers.html` : la planche des 5 couvertures et de l'endos.
 - `couverture-cahier.html` : la couverture « agenda planificateur » sur feuille lignée avec petits dessins au trait (2 versions).
 - `couverture-fleurs.html` : la couverture « AGENDA planificateur » à grandes fleurs roses et jaunes en aplats, titre en Gloock (Google Fonts, licence libre).
-- `couverture-cereales.html` : la couverture « bol de céréales » (fond jaune pâle, titre rose, style dessiné à la main), petites lettres-céréales qui écrivent AGENDA, PLANIFICATEUR 2027-2028 en dessous, en Fredoka (Google Fonts, licence libre).
+- `couverture-cereales.html` : la couverture « bol de céréales » (fond bleu pâle, titre et cuillère roses, style dessiné à la main), petites lettres-céréales qui écrivent AGENDA, PLANIFICATEUR 2027-2028 en dessous, en Fredoka (Google Fonts, licence libre).
 - `couverture-cereales-endos.html` : l'endos de l'agenda, beige uni (#E8DCCB) avec le logo La Récré (`logo-la-recre.png`, exporté de Canva) centré en bas.
 - `calques-procreate.py` (avec `calques-procreate.js`) : fabrique les PSD à calques pour Procreate dans `../procreate/`.
 - `couverture-rayures.html` : la couverture à rayures tracées à la main, 2 versions rose vif et vert forêt, « agenda » manuscrit blanc en Meow Script (Google Fonts, licence libre) avec un sourire.
