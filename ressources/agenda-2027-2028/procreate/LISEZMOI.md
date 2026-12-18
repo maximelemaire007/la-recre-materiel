@@ -16,6 +16,8 @@ Un fichier PSD par couverture, avec des calques séparés, à ouvrir dans Procre
 | `08-endos-beige-logo.psd` | Illustration (fond beige), Logo |
 | `03-fleurs-version-1.png` | Image seule, sans calques : la version 1 de Fleurs, pour dessiner par-dessus (2775 × 3675 px, 300 ppp, 5 Mo) |
 | `03-fleurs-version-1-encadre.png` | La même image avec un cadre noir autour du dessin des fleurs, pour ne pas dépasser |
+| `03-fleurs-dessinee-sans-cadre.png` | La version redessinée à la main dans Procreate, cadre noir retiré (1510 × 2000 px, taille reçue) |
+| `03-fleurs-dessinee-sans-cadre-300ppp.png` | La même, agrandie à 2775 × 3675 px pour l'impression (un peu moins nette que l'original de Procreate) |
 | `03-fleurs-cadre-seul.png` | Le cadre noir seul, sur fond transparent, à importer comme calque qu'on peut cacher ensuite |
 
 - Format : 2775 × 3675 px à 300 ppp, soit 9,25 × 12,25 po.
