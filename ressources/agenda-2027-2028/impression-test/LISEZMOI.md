@@ -6,7 +6,7 @@ Un vrai exemplaire test de l'agenda complet, avec la couverture « Bol de céré
 
 - `agenda-complet-couverture-bol-de-cereales.pdf` : 2 pages.
   - Page 1 : la couverture « Bol de céréales ».
-  - Page 2 : l'endos assorti, rose uni avec quelques céréales et « Bonne année scolaire ! ».
+  - Page 2 : l'endos, beige uni avec le logo La Récré centré en bas.
   - Format : 9,25 × 12,25 po, c'est-à-dire le format fini de 9 × 12 po plus 0,125 po de fond perdu de chaque côté. Résolution : 300 ppp.
 - `agenda-complet-interieur-174-pages.pdf` : les 174 pages du semainier Canva (« Agenda 2027-2028 - complet »), au format 9 × 12 po.
   - À imprimer recto verso, soit 87 feuilles.
@@ -40,4 +40,4 @@ Un vrai exemplaire test de l'agenda complet, avec la couverture « Bol de céré
 - L'écriture au stylo : l'encre ne doit pas traverser la feuille.
 - La solidité de la couverture.
 
-La couverture et l'endos utilisent Fredoka, une police libre (Google Fonts) qu'on peut utiliser sur un produit vendu.
+La couverture utilise Fredoka, une police libre (Google Fonts) qu'on peut utiliser sur un produit vendu.
