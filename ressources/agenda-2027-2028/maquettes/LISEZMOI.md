@@ -25,3 +25,5 @@ Regénérer (Playwright requis) :
 node shot.js "$PWD/covers.html" ../apercus/propositions-couvertures.png 1820 900 2
 node shotq.js "$PWD/interieur.html?s=3" ../apercus/interieur-3-semaine.png 2
 ```
+
+Couverture #1 « Damier rose » modifiable dans Canva (damier en fond 2700×3600, pastille crème et textes agenda / 2027-2028 éditables) : https://www.canva.com/d/dsER2QWlWnkA-c-
