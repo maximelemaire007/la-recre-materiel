@@ -14,6 +14,7 @@ Un fichier PSD par couverture, avec des calques séparés, à ouvrir dans Procre
 | `06-boule-disco.psd` | Illustration, Texte |
 | `07-vagues.psd` | Illustration, Texte |
 | `08-endos-beige-logo.psd` | Illustration (fond beige), Logo |
+| `03-fleurs-version-1.png` | Image seule, sans calques : la version 1 de Fleurs, pour dessiner par-dessus (2775 × 3675 px, 300 ppp, 5 Mo) |
 
 - Format : 2775 × 3675 px à 300 ppp, soit 9,25 × 12,25 po.
 - Ce format comprend le fond perdu : 0,125 po de chaque côté sera coupé. Garde le texte et les éléments importants à au moins 0,5 po du bord.
