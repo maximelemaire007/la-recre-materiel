@@ -1,0 +1,43 @@
+# Couvertures pour Procreate
+
+Un fichier PSD par couverture, avec des calques séparés, à ouvrir dans Procreate sur la tablette.
+
+## Les fichiers
+
+| Fichier | Calques |
+|---|---|
+| `01-damier-rose.psd` | Illustration, Texte |
+| `02-bonshommes-sourires.psd` | Illustration, Texte |
+| `03-fleurs.psd` | Illustration, Texte |
+| `04-bol-de-cereales.psd` | Illustration, Texte |
+| `05-rayures-vert-et-rose.psd` | Illustration, Texte |
+| `06-boule-disco.psd` | Illustration, Texte |
+| `07-vagues.psd` | Illustration, Texte |
+| `08-endos-beige-logo.psd` | Illustration (fond beige), Logo |
+
+- Format : 2775 × 3675 px à 300 ppp, soit 9,25 × 12,25 po.
+- Ce format comprend le fond perdu : 0,125 po de chaque côté sera coupé. Garde le texte et les éléments importants à au moins 0,5 po du bord.
+- Le calque **Texte** contient le titre seul, sur fond transparent. Tu peux le déplacer, le recolorer ou le cacher sans toucher au dessin.
+- Le texte est en pixels : il n'est plus modifiable comme du texte. Pour changer un mot, efface-le et récris-le avec l'outil « Ajouter du texte » de Procreate, ou dessine-le à la main.
+
+## Ouvrir un fichier dans Procreate
+
+1. Enregistre le fichier `.psd` dans l'app **Fichiers** de la tablette.
+2. Dans Procreate, ouvre la **Galerie** et touche **Importer**, en haut à droite.
+3. Choisis le fichier `.psd`. Les calques apparaissent séparément dans le panneau des calques.
+
+## Après les modifications
+
+1. Touche la clé (**Actions**), puis **Partager**.
+2. Choisis le format :
+   - **PSD** pour garder les calques et pouvoir me renvoyer le fichier ;
+   - **PDF** ou **PNG** pour l'imprimeur.
+3. Garde la taille du canevas telle quelle, pour conserver le fond perdu et les 300 ppp.
+
+## Refaire les fichiers
+
+Les PSD sont lourds (2 à 76 Mo) et ne sont pas enregistrés dans le dépôt. Pour les refaire à partir des maquettes :
+
+```
+cd ../maquettes && python3 calques-procreate.py
+```
