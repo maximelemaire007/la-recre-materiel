@@ -24,7 +24,7 @@ C += [(covers2, (cx[0], 135, cx[0] + 540, 855), '1 · Damier rose', 'reliure tra
 two = lambda f, i: (AP + f, (50 + 580 * i, 36, 590 + 580 * i, 756))
 one = lambda f: (AP + f, (40, 36, 580, 756))
 C += [(*two('couverture-fleurs.png', 0), '3 · Fleurs', 'fond crème', (95, 124, 44)),
-      (*one('couverture-cereales.png'), '4 · Bol de céréales', 'fond rose pâle', (240, 240, 240)),
+      (*one('couverture-cereales.png'), '4 · Bol de céréales', 'fond rose uni', (240, 240, 240)),
       (*two('couverture-rayures.png', 1), '5 · Rayures vert et rose', 'fines lignes roses', (247, 196, 226)),
       (*one('couverture-disco.png'), '6 · Boule disco', 'fond crème étoilé', (169, 139, 201)),
       (*one('couverture-vagues.png'), '7 · Vagues', 'remous bleu, jaune, orange et rose', (122, 150, 214))]
