@@ -27,3 +27,5 @@ node shotq.js "$PWD/interieur.html?s=3" ../apercus/interieur-3-semaine.png 2
 ```
 
 Couverture #1 « Damier rose » modifiable dans Canva (damier en fond 2700×3600, pastille crème et textes agenda / 2027-2028 éditables) : https://www.canva.com/d/dsER2QWlWnkA-c-
+
+Couverture « vagues au pinceau » (bleu pâle, corail, orange) sans texte, fond crème #F9F6EF, agrandie ×4 par Canva (3456×4608) : https://www.canva.com/d/ylwGWsG1SzpCyVe
