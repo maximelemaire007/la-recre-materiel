@@ -251,3 +251,14 @@ Elles ont été vérifiées avec le calendrier scolaire 2027-2028 du centre de s
    - en teinte neutre, ou à la couleur du mois ?
 2. **Semaine du 26 juin 2028** (journées de travail de fin d'année) : on ajoute une double page hebdomadaire sans numéro, ou l'agenda s'arrête à la semaine 41 ?
 3. **Semaine des enseignantes et des enseignants :** il reste à confirmer les dates exactes de 2028.
+
+## Fichiers Canva des pages intérieures (version 2)
+
+Ces fichiers reprennent les corrections faites à la main dans l'agenda complet. Toutes les bandes de couleur ont maintenant des bouts arrondis.
+
+- Agenda complet (174 pages), à utiliser pour l'impression : https://www.canva.com/d/uZtod8R8jh05Tah (DAHeI-65NQc)
+- Pages complémentaires v2 (12 pages) : https://www.canva.com/d/Va3P5_TPZlb1pLf (DAHeIn7vNnM)
+- Partie A v2 (70 pages) : https://www.canva.com/d/cSbnkGARfdWgUg3 (DAHeIj9PqO4)
+- Partie B v2 (92 pages, avec les 2 pages « Notes » de la fin) : https://www.canva.com/d/jzrrXglmFuGhxR5 (DAHeInUoK4A)
+
+Les anciennes versions restent dans Canva comme copies de sauvegarde : l'agenda complet DAHd8ltFn_k, la partie A DAHdKHQhfk8, la partie B DAHdKKJuANM et les pages complémentaires DAHdKXh9d04.
