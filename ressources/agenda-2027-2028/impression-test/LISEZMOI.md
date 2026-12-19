@@ -10,10 +10,13 @@ Un vrai exemplaire test de l'agenda complet, avec la couverture « Bol de céré
   - Format : 9,25 × 12,25 po, c'est-à-dire le format fini de 9 × 12 po plus 0,125 po de fond perdu de chaque côté. Résolution : 300 ppp.
 - `agenda-complet-couverture-fleurs.pdf` : 2 pages, même format. Page 1 : la couverture Fleurs redessinée à la main dans Procreate (haute résolution). Page 2 : le même endos beige avec le logo.
   - Choisis l'un des deux PDF de couverture pour l'impression.
-- `agenda-complet-interieur-174-pages.pdf` : les 174 pages du semainier Canva (« Agenda 2027-2028 - complet »), au format 9 × 12 po.
+- L'intérieur, en 2 fichiers de moins de 15 Mo (l'agenda « Agenda 2027-2028 - complet (v2) », avec les bandes arrondies) :
+  - `Agenda-2027-2028-interieur-partie-1-de-2-pages-1-a-87.pdf` (5,8 Mo)
+  - `Agenda-2027-2028-interieur-partie-2-de-2-pages-88-a-174.pdf` (12,8 Mo)
+  - Format 9 × 12 po. Le texte et les traits restent vectoriels : ils sont nets à n'importe quelle taille, donc aucune perte de qualité.
+  - Pour le fournisseur : imprimer la partie 1, puis la partie 2, dans l'ordre (pages 1 à 174).
   - À imprimer recto verso, soit 87 feuilles.
   - Les pages paires sont à gauche et les impaires à droite, donc chaque semaine s'ouvre sur deux pages qui se font face.
-  - La page 1 et la page 140 sont blanches dans Canva.
 
 ## Comment les imprimer
 
