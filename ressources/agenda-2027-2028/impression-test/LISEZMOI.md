@@ -1,22 +1,31 @@
 # Impression test – Agenda 2027-2028
 
-Un vrai exemplaire test de l'agenda complet, avec la couverture « Bol de céréales ».
+Un vrai exemplaire test de l'agenda complet, avec la couverture « Sourires ».
 
 ## Fichiers
 
-- `agenda-complet-couverture-bol-de-cereales.pdf` : 2 pages.
-  - Page 1 : la couverture « Bol de céréales ».
-  - Page 2 : l'endos, beige uni avec le logo La Récré centré en bas.
-  - Format : 9,25 × 12,25 po, c'est-à-dire le format fini de 9 × 12 po plus 0,125 po de fond perdu de chaque côté. Résolution : 300 ppp.
-- `agenda-complet-couverture-fleurs.pdf` : 2 pages, même format. Page 1 : la couverture Fleurs redessinée à la main dans Procreate (haute résolution). Page 2 : le même endos beige avec le logo.
-  - Choisis l'un des deux PDF de couverture pour l'impression.
-- L'intérieur, en 2 fichiers de moins de 15 Mo (l'agenda « Agenda 2027-2028 - complet (v2) », avec les bandes arrondies) :
-  - `Agenda-2027-2028-interieur-partie-1-de-2-pages-1-a-87.pdf` (5,8 Mo)
-  - `Agenda-2027-2028-interieur-partie-2-de-2-pages-88-a-174.pdf` (12,8 Mo)
-  - Format 9 × 12 po. Le texte et les traits restent vectoriels : ils sont nets à n'importe quelle taille, donc aucune perte de qualité.
-  - Pour le fournisseur : imprimer la partie 1, puis la partie 2, dans l'ordre (pages 1 à 174).
-  - À imprimer recto verso, soit 87 feuilles.
-  - Les pages paires sont à gauche et les impaires à droite, donc chaque semaine s'ouvre sur deux pages qui se font face.
+### Fichier final à envoyer à l'imprimeur
+
+`Agenda-2027-2028-complet-impression.pdf` : l'agenda complet en **un seul fichier**, en qualité d'impression (environ 91 Mo).
+
+- 176 pages, dans l'ordre :
+  - page 1 : la couverture « Sourires » ;
+  - pages 2 à 175 : les 174 pages intérieures ;
+  - page 176 : l'endos beige avec le logo La Récré.
+- Format : 9 × 12 po, sans fond perdu.
+- Qualité : fichiers « PDF pour impression » de Canva, en CMJN à 300 ppp, avec le profil de couleur d'impression conservé.
+- Impression :
+  - la page 1 et la page 176 sur carton, recto seulement ;
+  - les pages 2 à 175 recto verso, soit 87 feuilles.
+
+Le fichier dépasse 15 Mo : si le site de l'imprimeur refuse l'envoi, utilise un lien de partage (WeTransfer, Google Drive, Dropbox) ou une clé USB.
+
+### Anciens fichiers de test
+
+Ces fichiers ne sont plus à jour :
+
+- `agenda-complet-couverture-bol-de-cereales.pdf` : la couverture « Bol coloré » et l'endos, avec fond perdu (9,25 × 12,25 po).
+- `agenda-complet-couverture-fleurs.pdf` : une ancienne version de la couverture Fleurs et l'endos, avec fond perdu.
 
 ## Comment les imprimer
 
@@ -30,7 +39,7 @@ Un vrai exemplaire test de l'agenda complet, avec la couverture « Bol de céré
 3. **Pochettes** : 2 pochettes en plastique transparent à la fin, après la dernière page et avant l'endos.
    - Elles doivent être perforées avec le reste pour passer dans la spirale.
    - Les pochettes sont souvent au format lettre ; demande si l'imprimeur peut les couper ou en fournir en 9 × 12 po.
-4. **Reliure** : spirale métallique du côté gauche. Ordre : couverture, 174 pages, 2 pochettes, endos.
+4. **Reliure** : spirale du côté gauche. Ordre : couverture (page 1 du PDF), 174 pages, 2 pochettes, endos (page 176 du PDF).
 
 ## Soumission chez Buropro Citation (Drummondville)
 
