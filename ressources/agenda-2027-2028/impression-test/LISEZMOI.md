@@ -8,14 +8,15 @@ Un vrai exemplaire test de l'agenda complet, avec la couverture « Sourires ».
 
 Deux versions de l'agenda complet, chacune en **un seul fichier** en qualité d'impression (environ 91 Mo, CMJN 300 ppp, profil de couleur conservé) :
 
-- `Agenda-2027-2028-complet-impression-format-lettre.pdf` : **format Lettre, 8,5 × 11 po**. C'est celui à utiliser chez Bureau en Gros.
+- `Agenda-2027-2028-complet-impression-format-lettre.pdf` : **format Lettre, 8,5 × 11 po**, couverture « Sourires ». C'est le format à utiliser chez Bureau en Gros.
   - Les pages intérieures sont réduites à 92 % et centrées : rien n'est coupé, avec une petite marge blanche de 1/8 po à gauche et à droite.
   - La couverture et l'endos remplissent toute la page ; seulement 0,16 po de fond beige est retiré en haut et en bas.
+- `Agenda-2027-2028-complet-impression-format-lettre-jardin.pdf` : la même version Lettre, avec la **couverture Jardin** (fleurs) et son endos. Ce fichier fait environ 111 Mo, parce que la couverture est en très haute résolution. Il dépasse la limite de GitHub : il n'est pas dans le dépôt et a été envoyé directement.
 - `Agenda-2027-2028-complet-impression.pdf` : **format 9 × 12 po**, sans fond perdu, pour un imprimeur qui offre ce format.
 
 Les deux fichiers ont 178 pages, dans l'ordre :
 
-- page 1 : la couverture « Sourires » ;
+- page 1 : la couverture (« Sourires », ou « Jardin » dans le fichier qui porte ce nom) ;
 - pages 2 à 177 : les 176 pages intérieures. Elles commencent par une page blanche et finissent par une page de notes ajoutée (« Notes » à gauche) suivie d'une page blanche ;
 - page 178 : l'endos beige avec le logo La Récré.
 
