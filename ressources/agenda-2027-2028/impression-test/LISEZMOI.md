@@ -31,6 +31,14 @@ Impression :
 
 Le fichier dépasse 15 Mo : si le site de l'imprimeur refuse l'envoi, utilise un lien de partage (WeTransfer, Google Drive, Dropbox) ou une clé USB.
 
+### Fichiers séparés (format Lettre, couverture Jardin)
+
+Pour un imprimeur qui demande la couverture et l'intérieur dans des fichiers séparés (par exemple Mixam) :
+
+- `Agenda-2027-2028-jardin-couverture-et-endos-format-lettre.pdf` : 2 pages, la couverture Jardin puis l'endos.
+- `Agenda-2027-2028-interieur-178-pages-format-lettre.pdf` : les 178 pages intérieures, recto verso (89 feuilles).
+- `Agenda-2027-2028-2-pages-de-notes-format-lettre.pdf` : seulement les 2 pages de notes ajoutées à la fin (« Notes » à droite, puis à gauche).
+
 ### Anciens fichiers de test
 
 Ces fichiers ne sont plus à jour :
