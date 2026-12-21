@@ -4,19 +4,25 @@ Un vrai exemplaire test de l'agenda complet, avec la couverture « Sourires ».
 
 ## Fichiers
 
-### Fichier final à envoyer à l'imprimeur
+### Fichiers finaux à envoyer à l'imprimeur
 
-`Agenda-2027-2028-complet-impression.pdf` : l'agenda complet en **un seul fichier**, en qualité d'impression (environ 91 Mo).
+Deux versions de l'agenda complet, chacune en **un seul fichier** en qualité d'impression (environ 91 Mo, CMJN 300 ppp, profil de couleur conservé) :
 
-- 176 pages, dans l'ordre :
-  - page 1 : la couverture « Sourires » ;
-  - pages 2 à 175 : les 174 pages intérieures ;
-  - page 176 : l'endos beige avec le logo La Récré.
-- Format : 9 × 12 po, sans fond perdu.
-- Qualité : fichiers « PDF pour impression » de Canva, en CMJN à 300 ppp, avec le profil de couleur d'impression conservé.
-- Impression :
-  - la page 1 et la page 176 sur carton, recto seulement ;
-  - les pages 2 à 175 recto verso, soit 87 feuilles.
+- `Agenda-2027-2028-complet-impression-format-lettre.pdf` : **format Lettre, 8,5 × 11 po**. C'est celui à utiliser chez Bureau en Gros.
+  - Les pages intérieures sont réduites à 92 % et centrées : rien n'est coupé, avec une petite marge blanche de 1/8 po à gauche et à droite.
+  - La couverture et l'endos remplissent toute la page ; seulement 0,16 po de fond beige est retiré en haut et en bas.
+- `Agenda-2027-2028-complet-impression.pdf` : **format 9 × 12 po**, sans fond perdu, pour un imprimeur qui offre ce format.
+
+Les deux fichiers ont 177 pages, dans l'ordre :
+
+- page 1 : la couverture « Sourires » ;
+- pages 2 à 176 : les 175 pages intérieures. La dernière est une page de notes ajoutée, identique à l'avant-dernière, avec « Notes » à gauche ;
+- page 177 : l'endos beige avec le logo La Récré.
+
+Impression :
+
+- la page 1 et la page 177 sur carton, recto seulement ;
+- les pages 2 à 176 recto verso, soit 88 feuilles. La dernière feuille (la page de notes ajoutée) a un verso blanc.
 
 Le fichier dépasse 15 Mo : si le site de l'imprimeur refuse l'envoi, utilise un lien de partage (WeTransfer, Google Drive, Dropbox) ou une clé USB.
 
@@ -39,7 +45,7 @@ Ces fichiers ne sont plus à jour :
 3. **Pochettes** : 2 pochettes en plastique transparent à la fin, après la dernière page et avant l'endos.
    - Elles doivent être perforées avec le reste pour passer dans la spirale.
    - Les pochettes sont souvent au format lettre ; demande si l'imprimeur peut les couper ou en fournir en 9 × 12 po.
-4. **Reliure** : spirale du côté gauche. Ordre : couverture (page 1 du PDF), 174 pages, 2 pochettes, endos (page 176 du PDF).
+4. **Reliure** : spirale du côté gauche. Ordre : couverture (page 1 du PDF), 175 pages, 2 pochettes, endos (page 177 du PDF).
 
 ## Soumission chez Buropro Citation (Drummondville)
 
