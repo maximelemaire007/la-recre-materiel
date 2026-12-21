@@ -18,16 +18,16 @@ Deux versions de l'agenda complet, chacune en **un seul fichier** en qualité d'
   - Ce fichier fait environ 108 Mo. Il dépasse la limite de GitHub : il n'est pas dans le dépôt et a été envoyé directement.
 - `Agenda-2027-2028-complet-impression.pdf` : **format 9 × 12 po**, sans fond perdu, pour un imprimeur qui offre ce format.
 
-Les deux fichiers ont 178 pages, dans l'ordre :
+Les fichiers ont 180 pages, dans l'ordre :
 
 - page 1 : la couverture (« Sourires », ou « Jardin » dans le fichier qui porte ce nom) ;
-- pages 2 à 177 : les 176 pages intérieures. Elles commencent par une page blanche et finissent par une page de notes ajoutée (« Notes » à gauche) suivie d'une page blanche ;
-- page 178 : l'endos beige avec le logo La Récré.
+- pages 2 à 179 : les 178 pages intérieures. Elles commencent par une page blanche et finissent par 6 pages de notes (« Notes » alternativement à droite et à gauche), suivies d'une page blanche ;
+- page 180 : l'endos avec le logo La Récré.
 
 Impression :
 
-- la page 1 et la page 178 sur carton, recto seulement ;
-- les pages 2 à 177 recto verso, soit 88 feuilles.
+- la page 1 et la page 180 sur carton, recto seulement ;
+- les pages 2 à 179 recto verso, soit 89 feuilles.
 
 Le fichier dépasse 15 Mo : si le site de l'imprimeur refuse l'envoi, utilise un lien de partage (WeTransfer, Google Drive, Dropbox) ou une clé USB.
 
@@ -50,7 +50,7 @@ Ces fichiers ne sont plus à jour :
 3. **Pochettes** : 2 pochettes en plastique transparent à la fin, après la dernière page et avant l'endos.
    - Elles doivent être perforées avec le reste pour passer dans la spirale.
    - Les pochettes sont souvent au format lettre ; demande si l'imprimeur peut les couper ou en fournir en 9 × 12 po.
-4. **Reliure** : spirale du côté gauche. Ordre : couverture (page 1 du PDF), 176 pages, 2 pochettes, endos (page 178 du PDF).
+4. **Reliure** : spirale du côté gauche. Ordre : couverture (page 1 du PDF), 178 pages, 2 pochettes, endos (page 180 du PDF).
 
 ## Soumission chez Buropro Citation (Drummondville)
 
