@@ -13,8 +13,8 @@ Deux versions de l'agenda complet, chacune en **un seul fichier** en qualité d'
   - La couverture et l'endos remplissent toute la page ; seulement 0,16 po de fond beige est retiré en haut et en bas.
 - `Agenda-2027-2028-complet-impression-format-lettre-jardin.pdf` : la même version Lettre, avec la **couverture Jardin** (fleurs) et son endos.
   - La couverture est refaite à partir du dessin original fait dans Procreate, agrandi à 600 ppp **sans intelligence artificielle**. L'agrandissement IA de Canva avait ajouté des défauts : une tache blanche dans un pétale jaune et des bords abîmés.
-  - Les bords du bloc de fleurs sont nets et droits. Les couleurs sont celles du dessin, avec son fond beige ; le titre « agenda 2027-2028 » vient de la couverture Canva, dans le vert des feuilles.
-  - L'endos a le même fond beige que la couverture, avec le logo La Récré.
+  - Les bords du bloc de fleurs sont nets et droits. Les couleurs sont celles du dessin, sur un fond crème #FCF9F3 ; le titre « agenda 2027-2028 » vient de la couverture Canva, dans le vert des feuilles.
+  - L'endos a le même fond crème #FCF9F3 que la couverture, avec le logo La Récré.
   - Ce fichier fait environ 108 Mo. Il dépasse la limite de GitHub : il n'est pas dans le dépôt et a été envoyé directement.
 - `Agenda-2027-2028-complet-impression.pdf` : **format 9 × 12 po**, sans fond perdu, pour un imprimeur qui offre ce format.
 
