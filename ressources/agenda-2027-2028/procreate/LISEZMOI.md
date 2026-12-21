@@ -46,3 +46,13 @@ Les PSD sont lourds (2 à 76 Mo) et ne sont pas enregistrés dans le dépôt. Po
 ```
 cd ../maquettes && python3 calques-procreate.py
 ```
+
+## Couverture Jardin propre, prête pour l'impression
+
+| Fichier | Contenu |
+|---|---|
+| `03-fleurs-couverture-propre-lettre-600ppp.png` | La couverture Jardin en format Lettre (5100 × 6600 px, 600 ppp). Faite à partir de `03-fleurs-dessinee-sans-cadre.png`, agrandie sans intelligence artificielle, bords du bloc de fleurs nettoyés, titre manuscrit vert « agenda 2027-2028 » |
+| `03-fleurs-endos-lettre-600ppp.png` | L'endos assorti : fond beige du dessin, logo La Récré en bas (5100 × 6600 px, 600 ppp) |
+
+Ne pas utiliser `03-fleurs-dessinee-haute-resolution.png` ni l'image de la couverture dans Canva : l'agrandissement IA de Canva y a ajouté des défauts.
+
