@@ -39,6 +39,8 @@ Le fichier dépasse 15 Mo : si le site de l'imprimeur refuse l'envoi, utilise un
   - aucun élément important dans la zone de sécurité (0,25 po, et 0,60 po du côté de la spirale).
 - `mixam-interieur-176-pages-format-lettre.pdf` : les pages intérieures en format Lettre, comme avant, **sans les deux dernières pages de notes** (4 pages de notes à la fin), soit 176 pages recto verso (88 feuilles).
 
+- `mixam-agenda-complet-bol-colore.pdf` : les deux fichiers précédents **réunis en un seul** (178 pages) : couverture, 176 pages intérieures, endos. Toutes les pages ont le même format de 8,75 × 11,25 po. Les pages intérieures ont seulement un fond perdu blanc de 0,125 po ajouté autour, sans être réduites ni déplacées.
+
 ### Version « Bol coloré »
 
 Le même agenda complet (180 pages), avec la couverture « Bol coloré » (bol de céréales sur fond rose) et son endos crème avec le logo :
