@@ -31,6 +31,14 @@ Impression :
 
 Le fichier dépasse 15 Mo : si le site de l'imprimeur refuse l'envoi, utilise un lien de partage (WeTransfer, Google Drive, Dropbox) ou une clé USB.
 
+### Fichiers pour Mixam (couverture Bol coloré)
+
+- `mixam-couverture-bol-colore.pdf` : 2 pages, la couverture puis l'endos, au gabarit de Mixam (« Letter 8.5 x 11 Booklets ») :
+  - pages de 8,75 × 11,25 po, soit le format fini de 8,5 × 11 po plus 0,125 po de fond perdu tout autour ;
+  - le fond rose et le fond crème vont jusqu'au bord du fond perdu ;
+  - aucun élément important dans la zone de sécurité (0,25 po, et 0,60 po du côté de la spirale).
+- `mixam-interieur-176-pages-format-lettre.pdf` : les pages intérieures en format Lettre, comme avant, **sans les deux dernières pages de notes** (4 pages de notes à la fin), soit 176 pages recto verso (88 feuilles).
+
 ### Version « Bol coloré »
 
 Le même agenda complet (180 pages), avec la couverture « Bol coloré » (bol de céréales sur fond rose) et son endos crème avec le logo :
