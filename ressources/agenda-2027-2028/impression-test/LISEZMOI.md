@@ -37,9 +37,10 @@ Le fichier dépasse 15 Mo : si le site de l'imprimeur refuse l'envoi, utilise un
   - pages de 8,75 × 11,25 po, soit le format fini de 8,5 × 11 po plus 0,125 po de fond perdu tout autour ;
   - le fond rose et le fond crème vont jusqu'au bord du fond perdu ;
   - aucun élément important dans la zone de sécurité (0,25 po, et 0,60 po du côté de la spirale).
-- `mixam-interieur-176-pages-format-lettre.pdf` : les pages intérieures en format Lettre, comme avant, **sans les deux dernières pages de notes** (4 pages de notes à la fin), soit 176 pages recto verso (88 feuilles).
+- `mixam-interieur-174-pages-format-lettre.pdf` : les pages intérieures en format Lettre, **174 pages** recto verso (87 feuilles). À la fin : la préparation de l'année prochaine, 2 pages de notes, puis une page blanche.
+- `mixam-agenda-complet-bol-colore.pdf` : la couverture, les 174 pages intérieures et l'endos **réunis en un seul fichier** (176 pages). Toutes les pages ont le même format de 8,75 × 11,25 po. Les pages intérieures ont seulement un fond perdu blanc de 0,125 po ajouté autour, sans être réduites ni déplacées.
 
-- `mixam-agenda-complet-bol-colore.pdf` : les deux fichiers précédents **réunis en un seul** (178 pages) : couverture, 176 pages intérieures, endos. Toutes les pages ont le même format de 8,75 × 11,25 po. Les pages intérieures ont seulement un fond perdu blanc de 0,125 po ajouté autour, sans être réduites ni déplacées.
+Ces fichiers correspondent à la soumission d'Éditions Repro (no 2612-6172) : couverture, 174 pages intérieures, endos.
 
 ### Version « Bol coloré »
 
