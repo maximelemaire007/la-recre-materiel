@@ -7,6 +7,7 @@ Dossier Canva : https://www.canva.com/folder/FAHd6jSlCkQ
 | Présentation pour l'enseignant (16:9) | 5 | https://www.canva.com/design/DAHd6kWV4hI/edit |
 | Cahier de l'élève (situation, choix, recherche, plan, banque de mots, brouillon, révision) | 10 | https://www.canva.com/design/DAHd6naLK_k/edit |
 | Rédaction finale (couverture, 2 pages lignées, grille 2e cycle, grille 3e cycle) | 5 | https://www.canva.com/design/DAHd6gaVNoY/edit |
+| Aperçu boutique (1080 × 1350) | 1 | https://www.canva.com/design/DAHeeathvUM/edit |
 
 Les designs sont des copies de ceux de « La tempête de janvier » (`../situation-ecriture-janvier-2e-3e-cycle/`) : présentation DAHcbhKbURI, cahier DAHcbj2S5eA et rédaction finale DAHccCPBKVU. Les originaux n'ont pas été modifiés.
 
@@ -36,6 +37,9 @@ Les designs sont des copies de ceux de « La tempête de janvier » (`../situati
 4. Grille d'évaluation du 2e cycle (à l'horizontale).
 5. Grille d'évaluation du 3e cycle (à l'horizontale).
 
+## Aperçu boutique
+Copie de l'aperçu de « La tempête de janvier » (DAHccBt3k10, non modifié), mise aux couleurs roses du 8 mars. Les images des pages viennent des designs tels que la créatrice les a modifiés (exportés le 22 décembre 2026). L'image « Droits des femmes » est celle de l'aperçu de la compréhension de lecture du 8 mars (MAFaCvW3aW8).
+
 ## Images (mediaId Canva)
 - Illustration principale (couverture du cahier et de la rédaction finale, diapositive 1) : MAHd6gg4MXk.
 - Pictogrammes de la diapositive 3 : Malala Yousafzai MAHd6xqNGoI, Rosa Parks MAHd686Zcbw, Marie Curie MAHd6yerZWc, Jeanne Mance MAHd6xdOzMo, Chantal Petitclerc MAHd65U1l-M, Amelia Earhart MAHd61WA0-U, Frida Kahlo MAHd6-Et6Vk, Jane Goodall MAHd62c97-Q.
@@ -45,3 +49,4 @@ Les designs sont des copies de ceux de « La tempête de janvier » (`../situati
 - `presentation-femme-remarquable.pdf` : la présentation pour l'enseignant (5 diapositives, 16:9).
 - `cahier-eleve-femme-remarquable.pdf` : le cahier de l'élève (10 pages, Lettre).
 - `redaction-finale-femme-remarquable.pdf` : la rédaction finale (5 pages, Lettre; grilles à l'horizontale).
+- `apercus/apercu-boutique.png` : l'aperçu boutique (1080 × 1350).
