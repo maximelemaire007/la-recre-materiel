@@ -31,6 +31,14 @@ Impression :
 
 Le fichier dépasse 15 Mo : si le site de l'imprimeur refuse l'envoi, utilise un lien de partage (WeTransfer, Google Drive, Dropbox) ou une clé USB.
 
+### Version « Bol coloré »
+
+Le même agenda complet (180 pages), avec la couverture « Bol coloré » (bol de céréales sur fond rose) et son endos crème avec le logo :
+
+- `Agenda-2027-2028-complet-impression-format-lettre-bol-colore.pdf` : format Lettre. La couverture remplit la largeur ; 0,16 po est retiré en haut et en bas.
+- `Agenda-2027-2028-complet-impression-9x12-bol-colore.pdf` : format 9 × 12 po.
+- `Agenda-2027-2028-bol-colore-couverture-et-endos-format-lettre.pdf` : la couverture et l'endos seuls, en format Lettre, à utiliser avec `Agenda-2027-2028-interieur-178-pages-format-lettre.pdf`.
+
 ### Fichiers séparés (format Lettre, couverture Jardin)
 
 Pour un imprimeur qui demande la couverture et l'intérieur dans des fichiers séparés (par exemple Mixam) :
