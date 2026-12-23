@@ -74,13 +74,13 @@ Les deux pages blanches sont traitées comme l'intérieur de la couverture et de
 - `Sourires-interieur-174-pages.pdf` : page 1 (recto, à droite) « Cet agenda appartient à » ; pages 171 à 173 : notes ; page 174 : blanche (verso de la dernière page de notes).
 - `Sourires-agenda-complet-178-pages.pdf` : le tout dans l'ordre C1, C2, 174 pages intérieures, C3, C4.
 
-### Version Bol coloré séparée pour l'imprimeur (couverture 4 pages + intérieur 172 pages)
+### Version Bol coloré séparée pour l'imprimeur (couverture 4 pages + intérieur 174 pages)
 
 Même principe que la version Sourires : les pages blanches deviennent l'intérieur de la couverture (C2) et de l'endos (C3), et la page « Cet agenda appartient à » est à droite quand on ouvre l'agenda. Format 8,75 × 11,25 po avec 0,125 po de fond perdu (8,5 × 11 po une fois coupé).
 
 - `Bol-colore-couverture-4-pages-C1-C2-C3-C4.pdf` : C1 couverture, C2 blanche, C3 blanche, C4 endos.
-- `Bol-colore-interieur-172-pages.pdf` : page 1 (recto) « Cet agenda appartient à » ; page 170 : préparation de l'année prochaine ; pages 171 et 172 : notes (« Notes » à droite, puis à gauche).
-- `Bol-colore-agenda-complet-176-pages.pdf` : le tout dans l'ordre C1, C2, 172 pages intérieures, C3, C4.
+- `Bol-colore-interieur-174-pages.pdf` : comme la version Sourires. Page 1 (recto) « Cet agenda appartient à » ; page 170 : préparation de l'année prochaine ; pages 171 à 173 : notes ; page 174 : blanche.
+- `Bol-colore-agenda-complet-178-pages.pdf` : le tout dans l'ordre C1, C2, 174 pages intérieures, C3, C4.
 
 ### Anciens fichiers de test
 
