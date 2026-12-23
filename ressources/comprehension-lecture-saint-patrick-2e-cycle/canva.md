@@ -17,3 +17,10 @@ Notes :
 - Corrigé : X rouges dans les bonnes cases du vrai ou faux, traits rouges pour le « relie » ; le Nom/Date, la grille et la signature sont retirés.
 - Mêmes images générées que le 3e cycle : berger (MAHeeUxeRNM), trèfle (MAHeeW553rE), défilé (MAHeedJFEOA).
 - Le barème détaillé et le corrigé complet sont dans `plan.md`.
+
+## Aperçu boutique
+
+- Design : https://www.canva.com/design/DAHek3auE-w/edit (2 pages, 1080 × 1350, dossier Saint-Patrick)
+- Copie de l'aperçu du 8 mars (DAHd6t89xoA), qui n'a pas été modifié.
+- Les images des pages viennent des versions modifiées par la créatrice (exportées le 23 décembre 2026).
+- PNG : `apercus/apercu-boutique-1.png` et `apercus/apercu-boutique-2.png`.

@@ -17,3 +17,10 @@ Notes :
 - Images générées (aucune photo de personne réelle) : jeune berger et ses moutons (MAHeeUxeRNM), trèfle (MAHeeW553rE), enfants en défilé (MAHeedJFEOA).
 - Le dossier Canva contient aussi DAHeeUo4AYw, une ancienne copie de corrigé inutilisée, qui peut être supprimée.
 - Le barème détaillé, les sources et les notes pour l'enseignant sont dans `plan.md`.
+
+## Aperçu boutique
+
+- Design : https://www.canva.com/design/DAHek01Vx7w/edit (2 pages, 1080 × 1350, dossier Saint-Patrick)
+- Copie de l'aperçu du 8 mars (DAHd6t89xoA), qui n'a pas été modifié.
+- Les images des pages viennent des versions modifiées par la créatrice (exportées le 23 décembre 2026).
+- PNG : `apercus/apercu-boutique-1.png` et `apercus/apercu-boutique-2.png`.
