@@ -82,6 +82,14 @@ Même principe que la version Sourires : les pages blanches deviennent l'intéri
 - `Bol-colore-interieur-174-pages.pdf` : comme la version Sourires. Page 1 (recto) « Cet agenda appartient à » ; page 170 : préparation de l'année prochaine ; pages 171 à 173 : notes ; page 174 : blanche.
 - `Bol-colore-agenda-complet-178-pages.pdf` : le tout dans l'ordre C1, C2, 174 pages intérieures, C3, C4.
 
+### Version Jardin séparée pour l'imprimeur (couverture 4 pages + intérieur 174 pages)
+
+Même principe que les versions Sourires et Bol coloré. La couverture et l'endos viennent des images propres de `../procreate/` (600 ppp, fond #FCF9F3), agrandies par un fond perdu de 0,125 po de la même couleur, sans aucun rééchantillonnage.
+
+- `Jardin-couverture-4-pages-C1-C2-C3-C4.pdf` : C1 couverture, C2 blanche, C3 blanche, C4 endos. 8,75 × 11,25 po, 600 ppp.
+- `Jardin-interieur-174-pages.pdf` : identique à `Sourires-interieur-174-pages.pdf`.
+- `Jardin-agenda-complet-178-pages.pdf` : le tout en un seul fichier (environ 106 Mo). Trop gros pour GitHub : il est dans `.gitignore` et a été remis directement à la créatrice.
+
 ### Anciens fichiers de test
 
 Ces fichiers ne sont plus à jour :
