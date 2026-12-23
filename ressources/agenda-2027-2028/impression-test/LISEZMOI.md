@@ -58,6 +58,10 @@ Pour un imprimeur qui demande la couverture et l'intérieur dans des fichiers s�
 - `Agenda-2027-2028-interieur-178-pages-format-lettre.pdf` : les 178 pages intérieures, recto verso (89 feuilles).
 - `Agenda-2027-2028-2-pages-de-notes-format-lettre.pdf` : seulement les 2 pages de notes ajoutées à la fin (« Notes » à droite, puis à gauche).
 
+### Version Sourires 9 × 12 po (177 pages)
+
+`Agenda-2027-2028-sourires-9x12-177-pages.pdf` : à partir du fichier de 176 pages envoyé par la créatrice (couverture Sourires, 174 pages intérieures, endos), avec une page blanche ajoutée juste avant l'endos. Format 9 × 12 po, sans fond perdu. L'intérieur compte 175 pages.
+
 ### Anciens fichiers de test
 
 Ces fichiers ne sont plus à jour :
