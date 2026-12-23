@@ -90,6 +90,14 @@ Même principe que les versions Sourires et Bol coloré. La couverture et l'endo
 - `Jardin-interieur-174-pages.pdf` : identique à `Sourires-interieur-174-pages.pdf`.
 - `Jardin-agenda-complet-178-pages.pdf` : le tout en un seul fichier (environ 106 Mo). Trop gros pour GitHub : il est dans `.gitignore` et a été remis directement à la créatrice.
 
+### Version Vagues séparée pour l'imprimeur (couverture 4 pages + intérieur 174 pages)
+
+Même principe que les autres versions. La couverture et l'endos viennent du design Canva « Vagues » (DAHeIqFw2io, 9 × 12 po), exporté en PDF qualité pro, rendu à 600 ppp pour remplir 8,75 po de largeur (environ 0,21 po coupé en haut et en bas), puis converti en **CMJN** avec le profil GRACoL 2013 (CRPC6).
+
+- `Vagues-couverture-4-pages-C1-C2-C3-C4.pdf` : C1 couverture, C2 blanche, C3 blanche, C4 endos. 8,75 × 11,25 po, 600 ppp.
+- `Vagues-interieur-174-pages.pdf` : identique à `Sourires-interieur-174-pages.pdf`.
+- `Vagues-agenda-complet-178-pages.pdf` : le tout en un seul fichier (environ 113 Mo). Trop gros pour GitHub : il est dans `.gitignore` et a été remis directement à la créatrice.
+
 ### Anciens fichiers de test
 
 Ces fichiers ne sont plus à jour :
