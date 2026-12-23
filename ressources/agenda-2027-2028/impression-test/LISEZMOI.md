@@ -123,3 +123,20 @@ Texte prêt à envoyer par courriel :
 - Les pochettes : elles doivent tourner facilement dans la spirale sans se déchirer.
 
 La couverture utilise Fredoka, une police libre (Google Fonts) qu'on peut utiliser sur un produit vendu.
+
+## Fournisseur retenu : Éditions Repro (soumission no 2612-6172)
+
+Éditions Repro, division de Cannon Solutions Graphiques, 7940 Jean-Brillon, LaSalle (Québec). Soumission du 22 décembre 2026, préparée par Françoise Kalmbach.
+
+- Couverture et endos : 8,5 × 11 po, impression couleur sur carton 14 pt, laminage soft touch.
+- Intérieur : 174 pages 8,5 × 11 po, impression couleur sur papier blanc 120 g/m² (coins détachables à confirmer).
+- 2 pochettes de vinyle 8,5 × 11 po.
+- Reliure spirale en plastique transparent.
+- Épreuve PDF.
+- Prix avant taxes : 26,37 $ par agenda pour 10 (minimum), 25,50 $ pour 25, 24,53 $ pour 50. Ramassage ou livraison en sus.
+- Total pour 10 agendas : 263,70 $ avant taxes, 303,19 $ avec les taxes.
+
+Autres soumissions comparées :
+
+- Éditions Repro no 2612-6173 : la même chose sur papier 100 g/m², 24,63 $ pour 10. Écartée pour garder le papier épais.
+- Buro Pro Citation no P025474 : 72,39 $ par agenda pour 10 (papier 160 g/m², carton 12 pt). Trop cher.
