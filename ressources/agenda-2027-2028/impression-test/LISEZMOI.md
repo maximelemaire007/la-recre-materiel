@@ -86,7 +86,7 @@ Même principe que la version Sourires : les pages blanches deviennent l'intéri
 
 Même principe que les versions Sourires et Bol coloré. La couverture et l'endos viennent des images propres de `../procreate/` (600 ppp, fond #FCF9F3), agrandies par un fond perdu de 0,125 po de la même couleur, sans aucun rééchantillonnage.
 
-- `Jardin-couverture-4-pages-C1-C2-C3-C4.pdf` : C1 couverture, C2 blanche, C3 blanche, C4 endos. 8,75 × 11,25 po, 600 ppp.
+- `Jardin-couverture-4-pages-C1-C2-C3-C4.pdf` : C1 couverture, C2 blanche, C3 blanche, C4 endos. 8,75 × 11,25 po, 600 ppp. Images converties en **CMJN** avec le profil GRACoL 2013 (CRPC6), le même que les pages exportées de Canva (rendu colorimétrique relatif, compensation du point noir). Fond crème : C 3 %, M 4 %, J 12 %, N 0 %.
 - `Jardin-interieur-174-pages.pdf` : identique à `Sourires-interieur-174-pages.pdf`.
 - `Jardin-agenda-complet-178-pages.pdf` : le tout en un seul fichier (environ 106 Mo). Trop gros pour GitHub : il est dans `.gitignore` et a été remis directement à la créatrice.
 
