@@ -66,6 +66,14 @@ Pour un imprimeur qui demande la couverture et l'intérieur dans des fichiers s�
 
 `Agenda-2027-2028-sourires-lettre-fond-perdu.pdf` : la version Sourires de 177 pages, mise au format final de **8,5 × 11 po** une fois coupée. Pages de 8,75 × 11,25 po, avec 0,125 po de fond perdu tout autour (TrimBox 9–621 × 9–801 pt). La couverture et l'endos remplissent toute la page, fond perdu compris. Les pages intérieures sont réduites à 91,7 % pour tenir dans 8,5 × 11 po, centrées, avec une bande blanche autour.
 
+### Version Sourires séparée pour l'imprimeur (couverture 4 pages + intérieur 174 pages)
+
+Les deux pages blanches sont traitées comme l'intérieur de la couverture et de l'endos, pour que la page « Cet agenda appartient à » soit à droite quand on ouvre l'agenda. Format 8,75 × 11,25 po avec 0,125 po de fond perdu (8,5 × 11 po une fois coupé).
+
+- `Sourires-couverture-4-pages-C1-C2-C3-C4.pdf` : C1 couverture (extérieur), C2 intérieur de la couverture (blanc), C3 intérieur de l'endos (blanc), C4 endos (extérieur).
+- `Sourires-interieur-174-pages.pdf` : page 1 (recto, à droite) « Cet agenda appartient à » ; pages 171 à 173 : notes ; page 174 : blanche (verso de la dernière page de notes).
+- `Sourires-agenda-complet-178-pages.pdf` : le tout dans l'ordre C1, C2, 174 pages intérieures, C3, C4.
+
 ### Anciens fichiers de test
 
 Ces fichiers ne sont plus à jour :
