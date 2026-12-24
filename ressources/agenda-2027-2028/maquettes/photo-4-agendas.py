@@ -20,13 +20,13 @@ def noise(w, h, scale, seed=None):
 # ---------- limewash background: beige with criss-cross brush strokes ----------
 def limewash(w, h, seed):
     r = np.random.default_rng(seed)
-    base = np.array([234, 223, 203], np.float32)
+    base = np.array([241, 234, 221], np.float32)
     def stroke_layer(n, smin, smax, blur, amin, amax):
         lay = Image.new('RGBA', (w, h), (0, 0, 0, 0))
         for _ in range(n):
             sw = r.uniform(smin, smax); sh = sw * r.uniform(0.18, 0.45)
             light = r.random() < 0.62
-            col = (np.array([248, 243, 232]) if light else np.array([216, 201, 175])) * r.uniform(0.98, 1.02)
+            col = (np.array([251, 248, 241]) if light else np.array([232, 223, 207])) * r.uniform(0.98, 1.02)
             a = int(r.uniform(amin, amax))
             st = Image.new('RGBA', (int(sw) + 4, int(sh) + 4), (0, 0, 0, 0))
             ImageDraw.Draw(st).ellipse([2, 2, sw, sh], fill=(int(col[0]), int(col[1]), int(col[2]), a))
@@ -48,7 +48,7 @@ def limewash(w, h, seed):
 
 wall = limewash(W, H, 11)
 yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
-wall *= (1.05 - 0.09 * (xx / W) ** 1.3 - 0.05 * (yy / H))[..., None]   # window light from the left
+wall *= (1.01 - 0.015 * (xx / W) - 0.01 * (yy / H))[..., None]   # window light from the left
 img = Image.fromarray(np.clip(wall, 0, 255).astype(np.uint8)).convert('RGBA')
 
 # ---------- one agenda: velvet-matte cover, page block, clear coil ----------
@@ -155,7 +155,7 @@ for i, (path, (cx, cy, ang)) in enumerate(zip(covers, spots)):
 # ---------- photo finish ----------
 out = np.asarray(img.convert('RGB')).astype(np.float32)
 Y, X = np.mgrid[0:H, 0:W].astype(np.float32)
-out *= (1 - 0.09 * (((X - W * 0.45) / W) ** 2 + ((Y - H * 0.45) / H) ** 2) * 2.2)[..., None]
+out *= (1 - 0.015 * (((X - W * 0.45) / W) ** 2 + ((Y - H * 0.45) / H) ** 2) * 2.2)[..., None]
 out += rng.standard_normal((H, W, 1)) * 2.0
 out[..., 0] *= 1.01; out[..., 2] *= 0.985
 res = Image.fromarray(np.clip(out, 0, 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(0.4))
