@@ -158,6 +158,11 @@ Y, X = np.mgrid[0:H, 0:W].astype(np.float32)
 out *= (1 - 0.015 * (((X - W * 0.45) / W) ** 2 + ((Y - H * 0.45) / H) ** 2) * 2.2)[..., None]
 out += rng.standard_normal((H, W, 1)) * 2.0
 out[..., 0] *= 1.01; out[..., 2] *= 0.985
+# brighter, airy exposure: lift midtones, soft roll-off in the highlights
+out = np.clip(out, 0, 255) / 255.0
+out = out ** 0.85
+out = 1 - (1 - out) * 0.90
+out = out * 255
 res = Image.fromarray(np.clip(out, 0, 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(0.4))
 res.save(sys.argv[1], quality=93)
 res.resize((W // 3, H // 3), Image.LANCZOS).save(sys.argv[2])
