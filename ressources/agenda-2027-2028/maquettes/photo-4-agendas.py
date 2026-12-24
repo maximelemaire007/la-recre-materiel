@@ -46,9 +46,41 @@ def limewash(w, h, seed):
     a *= (1 + 0.022 * sk + 0.006 * r.standard_normal((h, w)))[..., None]
     return a
 
-wall = limewash(W, H, 11)
+# ---------- linen tablecloth: pale beige woven texture ----------
+def linen(w, h, seed):
+    r = np.random.default_rng(seed)
+    base = np.array([238, 230, 216], np.float32)
+    def streaks(length, thick, horizontal, sd):
+        rr = np.random.default_rng(sd)
+        if horizontal:
+            small = rr.random((int(h / thick), int(w / length))).astype(np.float32)
+        else:
+            small = rr.random((int(h / length), int(w / thick))).astype(np.float32)
+        im = Image.fromarray((small * 255).astype(np.uint8)).resize((w, h), Image.BICUBIC)
+        a = np.asarray(im).astype(np.float32) / 255
+        return (a - a.mean()) / (a.std() + 1e-6)
+    # weft (horizontal) and warp (vertical) threads: fine, irregular, varying along their length
+    hz = 0.55 * streaks(45, 2.6, True, seed + 1) + 0.45 * streaks(160, 2.6, True, seed + 2)
+    vt = 0.55 * streaks(45, 2.6, False, seed + 3) + 0.45 * streaks(160, 2.6, False, seed + 4)
+    tex = 0.018 * hz + 0.014 * vt
+    # slubs: occasional short thicker threads, typical of linen
+    sl = streaks(70, 3.5, True, seed + 5)
+    tex += 0.022 * np.clip(sl - 2.0, 0, 2)
+    sl2 = streaks(70, 3.5, False, seed + 6)
+    tex += 0.016 * np.clip(sl2 - 2.1, 0, 2)
+    # very faint weave
+    y = np.arange(h, dtype=np.float32)[:, None]; x = np.arange(w, dtype=np.float32)[None, :]
+    tex += 0.006 * np.cos(2 * np.pi * x / 4.2) * np.cos(2 * np.pi * y / 4.2)
+    tex += 0.004 * r.standard_normal((h, w))
+    img = base * (1 + tex)[..., None]
+    im = Image.fromarray(np.clip(img, 0, 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(0.5))
+    return np.asarray(im).astype(np.float32)
+
+# ---------- smooth studio backdrop: very pale pink, almost white ----------
 yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
-wall *= (1.01 - 0.015 * (xx / W) - 0.01 * (yy / H))[..., None]   # window light from the left
+base = np.array([246, 234, 234], np.float32)
+soft = 1.0 + 0.012 * (1 - xx / W) + 0.008 * (1 - yy / H) + 0.004 * noise(W, H, 400, 12)
+wall = base * soft[..., None] + rng.standard_normal((H, W, 1)) * 0.8
 img = Image.fromarray(np.clip(wall, 0, 255).astype(np.uint8)).convert('RGBA')
 
 # ---------- one agenda: velvet-matte cover, page block, clear coil ----------
