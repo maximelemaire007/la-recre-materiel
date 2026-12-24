@@ -97,13 +97,13 @@ def agenda_layer(cover_path, CW, seed):
     cy, cx = np.mgrid[0:CH, 0:CW].astype(np.float32)
     lit = 1.03 - 0.06 * (cx / CW) - 0.03 * (cy / CH)
     lit -= 0.03 * (np.clip(1 - cx / 35, 0, 1) ** 2)
-    grain = 0.009 * r.standard_normal((CH, CW)) + 0.005 * noise(CW, CH, 8, seed + 1)
+    grain = 0.007 * r.standard_normal((CH, CW)) + 0.005 * noise(CW, CH, 8, seed + 1)
     c = c * (lit + grain)[..., None]
     # matte print: softer saturation and contrast than the screen file
     gray = c.mean(axis=2, keepdims=True)
-    c = gray + (c - gray) * 0.80
-    c = 128 + (c - 128) * 0.93
-    c = c * 0.985 + 255 * 0.010                      # soft-touch matte lift, no gloss
+    c = gray + (c - gray) * 0.85
+    c = 128 + (c - 128) * 0.96
+    c = c * 0.992 + 255 * 0.006                      # soft-touch matte lift, no gloss
     cov = Image.fromarray(np.clip(c, 0, 255).astype(np.uint8)).convert('RGBA')
 
     s = CW / 1300.0
