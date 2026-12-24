@@ -20,13 +20,13 @@ def noise(w, h, scale, seed=None):
 # ---------- limewash background: beige with criss-cross brush strokes ----------
 def limewash(w, h, seed):
     r = np.random.default_rng(seed)
-    base = np.array([221, 204, 175], np.float32)
+    base = np.array([234, 223, 203], np.float32)
     def stroke_layer(n, smin, smax, blur, amin, amax):
         lay = Image.new('RGBA', (w, h), (0, 0, 0, 0))
         for _ in range(n):
             sw = r.uniform(smin, smax); sh = sw * r.uniform(0.18, 0.45)
             light = r.random() < 0.62
-            col = (np.array([241, 232, 212]) if light else np.array([200, 180, 148])) * r.uniform(0.98, 1.02)
+            col = (np.array([248, 243, 232]) if light else np.array([216, 201, 175])) * r.uniform(0.98, 1.02)
             a = int(r.uniform(amin, amax))
             st = Image.new('RGBA', (int(sw) + 4, int(sh) + 4), (0, 0, 0, 0))
             ImageDraw.Draw(st).ellipse([2, 2, sw, sh], fill=(int(col[0]), int(col[1]), int(col[2]), a))
@@ -67,7 +67,11 @@ def agenda_layer(cover_path, CW, seed):
     lit -= 0.03 * (np.clip(1 - cx / 35, 0, 1) ** 2)
     grain = 0.009 * r.standard_normal((CH, CW)) + 0.005 * noise(CW, CH, 8, seed + 1)
     c = c * (lit + grain)[..., None]
-    c = c * 0.985 + 255 * 0.012                      # soft-touch matte lift, no gloss
+    # matte print: softer saturation and contrast than the screen file
+    gray = c.mean(axis=2, keepdims=True)
+    c = gray + (c - gray) * 0.80
+    c = 128 + (c - 128) * 0.93
+    c = c * 0.985 + 255 * 0.010                      # soft-touch matte lift, no gloss
     cov = Image.fromarray(np.clip(c, 0, 255).astype(np.uint8)).convert('RGBA')
 
     s = CW / 1300.0
@@ -86,12 +90,6 @@ def agenda_layer(cover_path, CW, seed):
 
     layer = Image.new('RGBA', (LW, LH), (0, 0, 0, 0))
     ld = ImageDraw.Draw(layer)
-    ld.rounded_rectangle([ox + 4 * s, oy + 6 * s, ox + CW + 14 * s, oy + CH + 9 * s], radius=int(10 * s), fill=(236, 230, 222, 255))
-    for i in range(int(14 * s) + 1):
-        tone = 250 - (i % 3) * 7
-        ld.line([(ox + CW + 1 + i * 0.9, oy + 14 * s), (ox + CW + 1 + i * 0.9, oy + CH - 6 * s)], fill=(tone, tone, tone - 3, 255), width=1)
-    ld.rectangle([ox + 8 * s, oy + CH - 2, ox + CW + 4 * s, oy + CH + 4 * s], fill=(244, 242, 238, 255))
-
     R = 38 * s
     axis_x = ox + HOLE_X - R
     def helix(hy, t0, t1, steps=40):
@@ -150,7 +148,7 @@ def place(img, layer, cx, cy, angle):
 
 covers = sys.argv[3:7]
 CW = 880
-spots = [(670, 820, 2.2), (1720, 830, -1.6), (680, 2190, -1.2), (1730, 2170, 2.0)]
+spots = [(670, 820, 0), (1720, 820, 0), (670, 2190, 0), (1720, 2190, 0)]
 for i, (path, (cx, cy, ang)) in enumerate(zip(covers, spots)):
     img = place(img, agenda_layer(path, CW, 20 + i), cx, cy, ang)
 
