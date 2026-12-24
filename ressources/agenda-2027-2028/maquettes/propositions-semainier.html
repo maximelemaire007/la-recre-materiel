@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Propositions de semainier</title>
+<style>
+@font-face { font-family: 'Shorelines'; src: url('shorelines.otf'); }
+@font-face { font-family: 'Poppins'; src: url('Poppins400.ttf'); }
+@font-face { font-family: 'Gloock'; src: url('Gloock.ttf'); }
+@font-face { font-family: 'Josefin'; src: url('JosefinSans400.ttf'); }
+@font-face { font-family: 'Josefin'; font-weight: 700; src: url('JosefinSans700.ttf'); }
+@font-face { font-family: 'Sniglet'; src: url('Sniglet.ttf'); }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #f4efea; font-family: 'Poppins', sans-serif; color: #3d3734; padding: 50px 50px 30px; width: 1928px; }
+h1 { font-family: 'Shorelines'; font-weight: normal; font-size: 64px; text-align: center; margin-bottom: 6px; }
+.sub { text-align: center; font-size: 17px; color: #8a7f78; margin-bottom: 36px; }
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 46px 40px; }
+.prop h2 { font-family: 'Josefin'; font-weight: 700; font-size: 25px; letter-spacing: .5px; margin: 0 0 4px 4px; }
+.prop h2 span { display: inline-block; width: 34px; height: 34px; line-height: 36px; border-radius: 50%; background: #3d3734; color: #fff; text-align: center; font-size: 19px; margin-right: 10px; }
+.prop p { font-size: 14.5px; color: #7b716a; margin: 0 0 12px 48px; }
+.spread { display: flex; width: 888px; height: 592px; background: #fff; box-shadow: 0 10px 28px rgba(80, 55, 40, .16); border-radius: 6px; overflow: hidden; position: relative; }
+.spread::after { content: ''; position: absolute; left: 50%; top: 0; bottom: 0; width: 24px; margin-left: -12px; background: linear-gradient(90deg, rgba(0,0,0,0), rgba(0,0,0,.07) 45%, rgba(0,0,0,.07) 55%, rgba(0,0,0,0)); }
+.pw { width: 444px; height: 592px; overflow: hidden; }
+.page { width: 864px; height: 1152px; transform: scale(.5139); transform-origin: 0 0; position: relative; background: #fff; }
+.abs { position: absolute; }
+.script { font-family: 'Shorelines'; font-weight: normal; }
+.circle { width: 26px; height: 26px; border: 1.6px solid #3d3734; border-radius: 50%; }
+</style>
+</head>
+<body>
+<h1>Propositions de semainier</h1>
+<div class="sub">Même structure que ton agenda (5 périodes, transitions, fin de semaine), avec 4 styles différents. Chaque proposition peut aussi se faire en version 7 cases.</div>
+<div class="grid" id="grid"></div>
+
+<script>
+// Rows of a day column: header, 5 periods, transitions (récré, dîner) and end-of-day row.
+const ROWS = [
+  { h: 40, t: 'top' },
+  { h: 150, t: 'p', n: 1 }, { h: 38, t: 'tr', label: 'récré' },
+  { h: 150, t: 'p', n: 2 }, { h: 38, t: 'tr', label: '' },
+  { h: 150, t: 'p', n: 3 }, { h: 64, t: 'big', label: 'dîner' },
+  { h: 150, t: 'p', n: 4 }, { h: 38, t: 'tr', label: 'récré' },
+  { h: 150, t: 'p', n: 5 }, { h: 64, t: 'big', label: 'après l\'école' },
+];
+const T = 88, L = 46, R = 40;
+const COLW = (864 - L - R) / 3;
+const PAST = { lundi: '#f8d7e3', mardi: '#fde2cc', mercredi: '#fbefb8', jeudi: '#d4eedf', vendredi: '#e2dcf4' };
+const PAST_D = { lundi: '#e9a3bd', mardi: '#f1b78a', mercredi: '#e6cf62', jeudi: '#8fcdaa', vendredi: '#b3a6e0' };
+const LEFT = [['lundi', 20], ['mardi', 21], ['mercredi', 22]];
+const RIGHT = [['jeudi', 23], ['vendredi', 24]];
+
+function el(html) { return html; }
+function column(x, day, style) {
+  let y = T, out = '';
+  const s = style;
+  for (const r of ROWS) {
+    out += s.row(x, y, COLW, r, day);
+    y += r.h;
+  }
+  return out;
+}
+
+/* ---------------- 1. Pastel doux ---------------- */
+const pastel = {
+  title: 'Pastel doux',
+  desc: 'Chaque jour a sa couleur pastel, coins arrondis, récré et dîner identifiés. Fin de semaine et liste « À faire » en couleurs douces.',
+  page(side) {
+    let o = '';
+    const days = side === 'L' ? LEFT : RIGHT;
+    days.forEach(([d, n], i) => {
+      const x = L + i * COLW;
+      o += `<div class="abs" style="left:${x + 6}px;top:${T - 66}px;width:${COLW - 12}px;height:54px;border-radius:27px;background:${PAST[d]};display:flex;align-items:center;justify-content:center;gap:10px">
+        <span class="script" style="font-size:30px">${d}</span><span style="font-family:Sniglet;font-size:22px">${n}</span></div>`;
+      let y = T;
+      o += `<div class="abs" style="left:${x + 6}px;top:${T}px;width:${COLW - 12}px;height:1032px;border:2px solid ${PAST_D[d]};border-radius:22px;overflow:hidden">`;
+      let yy = 0;
+      for (const r of ROWS) {
+        if (r.t === 'top') o += `<div class="abs" style="left:0;top:${yy}px;width:100%;height:${r.h}px;border-bottom:1.5px solid ${PAST_D[d]}"><div class="circle abs" style="right:10px;top:7px;border-color:${PAST_D[d]}"></div></div>`;
+        else if (r.t === 'p') o += `<div class="abs" style="left:0;top:${yy}px;width:100%;height:${r.h}px;border-bottom:1.5px solid ${PAST_D[d]}">
+            <div class="abs" style="left:8px;top:8px;width:26px;height:26px;border-radius:50%;background:${PAST[d]};font-family:Sniglet;font-size:15px;text-align:center;line-height:27px">${r.n}</div></div>`;
+        else o += `<div class="abs" style="left:0;top:${yy}px;width:100%;height:${r.h}px;background:${PAST[d]}66;border-bottom:1.5px solid ${PAST_D[d]};font-size:14px;color:#9a8f88;padding:${r.h > 50 ? 20 : 9}px 0 0 12px;font-style:italic">${r.label}</div>`;
+        yy += r.h;
+      }
+      o += `</div>`;
+    });
+    if (side === 'R') {
+      const x = L + 2 * COLW + 6, w = COLW - 12;
+      o += `<div class="abs" style="left:${x}px;top:${T - 66}px;width:${w}px;height:54px;border-radius:27px;background:#e6e1f5;display:flex;align-items:center;justify-content:center"><span class="script" style="font-size:27px">fin de semaine</span></div>
+      <div class="abs" style="left:${x}px;top:${T}px;width:${w}px;height:330px;border:2px solid #c9bfe8;border-radius:22px">
+        <div style="padding:14px 18px;font-family:Sniglet;font-size:21px">samedi 25</div>
+        <div style="position:absolute;top:165px;left:0;right:0;border-top:1.5px dashed #c9bfe8"></div>
+        <div style="position:absolute;top:178px;left:18px;font-family:Sniglet;font-size:21px">dimanche 26</div></div>
+      <div class="abs" style="left:${x}px;top:${T + 350}px;width:${w}px;height:682px;border:2px solid #f3c4d3;border-radius:22px;background:#fff">
+        <div style="margin:16px auto 10px;width:190px;text-align:center;border-radius:20px;background:#fbe3eb;padding:3px 0"><span class="script" style="font-size:30px">ma liste</span></div>
+        ${Array.from({ length: 11 }, (_, k) => `<div style="display:flex;align-items:center;gap:12px;margin:0 20px;height:52px;border-bottom:1.3px solid #f1d6df"><div style="width:20px;height:20px;border:1.6px solid #e9a3bd;border-radius:50%"></div></div>`).join('')}
+      </div>
+      <div class="abs" style="left:${x + 30}px;top:${T + 1040}px;width:${w - 60}px;text-align:center;font-family:Sniglet;font-size:18px;color:#a79bd0">semaine 28</div>`;
+    }
+    return o;
+  },
+};
+
+/* ---------------- 2. Minimal chic ---------------- */
+const chic = {
+  title: 'Minimal chic',
+  desc: 'Beaucoup de blanc, lignes fines, grandes dates élégantes. Une colonne « objectif, priorités, notes » pour planifier la semaine.',
+  page(side) {
+    let o = '';
+    const days = side === 'L' ? LEFT : RIGHT;
+    const C = '#b9a89b';
+    days.forEach(([d, n], i) => {
+      const x = L + i * COLW + 8, w = COLW - 16;
+      o += `<div class="abs" style="left:${x}px;top:${T - 74}px;width:${w}px;display:flex;align-items:baseline;gap:12px">
+          <span style="font-family:Gloock;font-size:48px;line-height:1">${n}</span><span class="script" style="font-size:26px;color:#8c7a6d">${d}</span></div>`;
+      let y = T;
+      for (const r of ROWS) {
+        if (r.t === 'top') o += `<div class="abs" style="left:${x}px;top:${y}px;width:${w}px;height:${r.h}px;border-top:2px solid #3d3734"></div>`;
+        else if (r.t === 'p') o += `<div class="abs" style="left:${x}px;top:${y}px;width:${w}px;height:${r.h}px;border-top:1px solid ${C}">
+             <span style="position:absolute;left:0;top:8px;font-family:Josefin;font-size:15px;letter-spacing:2px;color:${C}">P${r.n}</span></div>`;
+        else o += `<div class="abs" style="left:${x}px;top:${y}px;width:${w}px;height:${r.h}px;border-top:1px dotted ${C};font-family:Josefin;font-size:13px;letter-spacing:3px;text-transform:uppercase;color:#c9bbb0;padding:${r.h > 50 ? 22 : 11}px 0 0 0">${r.label}</div>`;
+        y += r.h;
+      }
+      o += `<div class="abs" style="left:${x}px;top:${y}px;width:${w}px;border-top:1px solid ${C}"></div>`;
+    });
+    if (side === 'R') {
+      const x = L + 2 * COLW + 14, w = COLW - 22;
+      const block = (t, top, lines) => `<div class="abs" style="left:${x}px;top:${top}px;width:${w}px">
+          <div style="font-family:Josefin;font-weight:700;font-size:15px;letter-spacing:3px;text-transform:uppercase;padding-bottom:8px;border-bottom:2px solid #3d3734">${t}</div>
+          ${Array.from({ length: lines }, () => `<div style="height:44px;border-bottom:1px solid #e2d8cf"></div>`).join('')}</div>`;
+      o += `<div class="abs" style="left:${x}px;top:${T - 74}px"><span style="font-family:Gloock;font-size:48px;line-height:1">25</span><span class="script" style="font-size:26px;color:#8c7a6d"> & </span><span style="font-family:Gloock;font-size:48px;line-height:1">26</span></div>`;
+      o += block('Samedi · Dimanche', T + 4, 4);
+      o += block('Objectif de la semaine', T + 250, 2);
+      o += block('Priorités', T + 400, 4);
+      o += block('Notes', T + 640, 8);
+      o += `<div class="abs" style="left:${x}px;top:${T + 1050}px;font-family:Josefin;font-size:14px;letter-spacing:4px;color:${C}">SEMAINE 28</div>`;
+    }
+    return o;
+  },
+};
+
+/* ---------------- 3. Pratique de prof ---------------- */
+const prof = {
+  title: 'Pratique de prof',
+  desc: 'Ta grille actuelle, plus des encadrés pensés pour la classe : focus de la semaine, à photocopier, parents à contacter, absences.',
+  page(side) {
+    let o = '';
+    const days = side === 'L' ? LEFT : RIGHT;
+    const C = '#3d3734';
+    const top = side === 'L' ? T + 70 : T;
+    if (side === 'L') {
+      o += `<div class="abs" style="left:${L}px;top:${T - 70}px;width:${3 * COLW}px;height:120px;border-radius:16px;background:#eef6f1;display:flex;align-items:center;padding:0 22px;gap:18px">
+        <span class="script" style="font-size:36px;white-space:nowrap">focus de la semaine</span><div style="flex:1;border-bottom:1.4px solid #9fcfb3;height:40px"></div></div>`;
+    }
+    days.forEach(([d, n], i) => {
+      const x = L + i * COLW;
+      const scale = side === 'L' ? (1032 - 70) / 1032 : 1;
+      o += `<div class="abs" style="left:${x + 8}px;top:${(side === 'L' ? top : T) - 44}px"><span class="script" style="font-size:29px">${d}</span> <span style="font-family:Sniglet;font-size:20px">${n} mars</span></div>`;
+      let y = side === 'L' ? top + 26 : T;
+      for (const r of ROWS) {
+        const h = r.h * (side === 'L' ? (1032 - 96) / 1032 : 1);
+        const bg = r.t === 'tr' || r.t === 'big' ? '#f7f3ef' : '#fff';
+        o += `<div class="abs" style="left:${x}px;top:${y}px;width:${COLW}px;height:${h}px;border:1px solid #8d8681;margin:-.5px;background:${bg}">
+          ${r.t === 'top' ? `<div class="circle abs" style="right:8px;top:${(h - 26) / 2}px"></div>` : ''}
+          ${r.label ? `<span style="position:absolute;left:10px;top:${h / 2 - 10}px;font-size:13px;color:#a39890">${r.label}</span>` : ''}</div>`;
+        y += h;
+      }
+    });
+    if (side === 'R') {
+      const x = L + 2 * COLW + 14, w = COLW - 14;
+      o += `<div class="abs" style="left:${x}px;top:${T}px;width:${w}px;height:40px;background:#3d3734;color:#fff;border-radius:8px;text-align:center;line-height:42px"><span class="script" style="font-size:28px">samedi 25</span></div>
+            <div class="abs" style="left:${x}px;top:${T + 48}px;width:${w}px;height:100px;border:1px solid #8d8681;border-radius:8px"></div>
+            <div class="abs" style="left:${x}px;top:${T + 156}px;width:${w}px;height:40px;background:#3d3734;color:#fff;border-radius:8px;text-align:center;line-height:42px"><span class="script" style="font-size:28px">dimanche 26</span></div>
+            <div class="abs" style="left:${x}px;top:${T + 204}px;width:${w}px;height:100px;border:1px solid #8d8681;border-radius:8px"></div>`;
+      const box = (t, col, tp, h) => `<div class="abs" style="left:${x}px;top:${tp}px;width:${w}px;height:${h}px;border-radius:14px;background:${col};padding:12px 16px">
+          <div style="font-family:Sniglet;font-size:19px;margin-bottom:6px">${t}</div>
+          ${Array.from({ length: Math.floor((h - 50) / 34) }, () => `<div style="display:flex;gap:10px;align-items:center;height:34px;border-bottom:1px solid rgba(61,55,52,.18)"><div style="width:15px;height:15px;border:1.4px solid #3d3734;border-radius:4px;background:#fff"></div></div>`).join('')}</div>`;
+      o += box('à photocopier', '#fde8d7', T + 322, 220);
+      o += box('parents à contacter', '#fbe3eb', T + 556, 190);
+      o += box('absences', '#e9e4f6', T + 760, 150);
+      o += box('rappels', '#fdf4cf', T + 924, 108);
+    }
+    return o;
+  },
+};
+
+/* ---------------- 4. Illustré saisonnier ---------------- */
+const leaf = (x, y, s, c, r) => `<svg class="abs" style="left:${x}px;top:${y}px;transform:rotate(${r}deg)" width="${s}" height="${s}" viewBox="0 0 40 40"><path d="M20 38 C20 26 20 14 20 4" stroke="${c}" stroke-width="2" fill="none"/>${[10, 18, 26].map(t => `<path d="M20 ${t + 6} C12 ${t + 4} 9 ${t - 2} 10 ${t - 6} C16 ${t - 4} 19 ${t} 20 ${t + 6}Z" fill="${c}"/><path d="M20 ${t + 6} C28 ${t + 4} 31 ${t - 2} 30 ${t - 6} C24 ${t - 4} 21 ${t} 20 ${t + 6}Z" fill="${c}"/>`).join('')}</svg>`;
+const flower = (x, y, s, c, h) => `<svg class="abs" style="left:${x}px;top:${y}px" width="${s}" height="${s}" viewBox="0 0 40 40">${[0, 72, 144, 216, 288].map(a => `<ellipse cx="20" cy="10" rx="7" ry="9.5" fill="${c}" transform="rotate(${a} 20 20)"/>`).join('')}<circle cx="20" cy="20" r="5.5" fill="${h}"/></svg>`;
+const illus = {
+  title: 'Illustré saisonnier',
+  desc: 'Une bannière du mois avec de petites illustrations (fleurs, feuilles) qui changent selon la saison, et un mini-calendrier du mois.',
+  page(side) {
+    let o = '';
+    const days = side === 'L' ? LEFT : RIGHT;
+    const top = T + 60;
+    const C = '#9b8fb8';
+    if (side === 'L') {
+      o += `<div class="abs" style="left:${L}px;top:12px;width:${3 * COLW}px;height:110px;border-radius:55px;background:#f1edf9"></div>
+        <div class="abs" style="left:${L + 36}px;top:22px"><span class="script" style="font-size:66px;color:#5b4f7a">mars</span></div>
+        <div class="abs" style="left:${L + 220}px;top:52px;font-family:Sniglet;font-size:22px;color:#8f83ad">semaine 28 · étape 2</div>`;
+      o += flower(L + 590, 30, 52, '#f6c1d3', '#f3a65f') + flower(L + 650, 64, 36, '#cfc3ee', '#f6d36b') + leaf(L + 700, 18, 56, '#a9d8b8', 20);
+    } else {
+      o += `<div class="abs" style="left:${L}px;top:12px;width:${3 * COLW}px;height:110px;border-radius:55px;background:#f1edf9"></div>`;
+      o += leaf(L + 20, 28, 54, '#a9d8b8', -25) + flower(L + 80, 50, 40, '#f6c1d3', '#f3a65f');
+      o += `<div class="abs" style="left:${L + 150}px;top:40px"><span class="script" style="font-size:44px;color:#5b4f7a">le printemps arrive</span></div>`;
+      // mini calendar
+      const days7 = ['D', 'L', 'M', 'M', 'J', 'V', 'S'];
+      let cal = days7.map(d => `<div style="color:#8f83ad;font-family:Sniglet">${d}</div>`).join('');
+      for (let k = 0; k < 3; k++) cal += '<div></div>';
+      for (let d = 1; d <= 31; d++) cal += `<div style="${d >= 20 && d <= 26 ? 'background:#e3dcf6;border-radius:50%;' : ''}">${d}</div>`;
+      o += `<div class="abs" style="left:${L + 2 * COLW + 14}px;top:${top - 10}px;width:${COLW - 14}px;border-radius:20px;border:2px solid #e3dcf6;padding:14px 12px">
+          <div style="text-align:center"><span class="script" style="font-size:30px;color:#5b4f7a">mars 2028</span></div>
+          <div style="display:grid;grid-template-columns:repeat(7,1fr);gap:4px 0;text-align:center;font-size:14px;margin-top:6px">${cal}</div></div>`;
+      const x = L + 2 * COLW + 14, w = COLW - 14;
+      o += `<div class="abs" style="left:${x}px;top:${top + 300}px;width:${w}px;height:330px;border-radius:20px;background:#fdf1f5;padding:14px 18px">
+          <div class="script" style="font-size:30px">samedi 25</div>
+          <div style="position:absolute;top:165px;left:18px;right:18px;border-top:1.5px dashed #f1bfd1"></div>
+          <div class="script" style="position:absolute;top:176px;font-size:30px">dimanche 26</div></div>
+        <div class="abs" style="left:${x}px;top:${top + 648}px;width:${w}px;height:324px;border-radius:20px;background:#eef7f1;padding:14px 18px">
+          <div class="script" style="font-size:30px">petits bonheurs</div>
+          ${Array.from({ length: 6 }, () => `<div style="height:40px;border-bottom:1.2px solid #c7e5d2"></div>`).join('')}</div>`;
+      o += flower(x + w - 70, top + 905, 50, '#f6c1d3', '#f3a65f');
+    }
+    days.forEach(([d, n], i) => {
+      const x = L + i * COLW;
+      o += `<div class="abs" style="left:${x + 10}px;top:${top - 4}px;width:${COLW - 20}px;height:46px;border-radius:23px 23px 6px 6px;background:${PAST[d]}"></div>
+            <div class="abs" style="left:${x + 24}px;top:${top - 2}px"><span class="script" style="font-size:32px">${d}</span> <span style="font-family:Sniglet;font-size:21px">${n}</span></div>`;
+      let y = top + 46;
+      const k = (1032 - 60 - 46 + 40) / 1032;
+      for (const r of ROWS.slice(1)) {
+        const h = r.h * k * 1.04;
+        o += `<div class="abs" style="left:${x + 10}px;top:${y}px;width:${COLW - 20}px;height:${h}px;border-left:1.5px solid ${PAST_D[d]};border-right:1.5px solid ${PAST_D[d]};border-bottom:1.5px solid ${PAST_D[d]};${r.t !== 'p' ? `background:repeating-linear-gradient(135deg, ${PAST[d]}88 0 6px, #fff 6px 12px);` : ''}">
+          ${r.label ? `<span style="position:absolute;left:10px;top:${h / 2 - 11}px;background:#fff;padding:0 8px;border-radius:9px;font-size:13px;color:#8f857e">${r.label}</span>` : ''}</div>`;
+        y += h;
+      }
+    });
+    return o;
+  },
+};
+
+const props = [pastel, chic, prof, illus];
+const grid = document.getElementById('grid');
+props.forEach((p, i) => {
+  grid.insertAdjacentHTML('beforeend', `<div class="prop"><h2><span>${i + 1}</span>${p.title}</h2><p>${p.desc}</p>
+    <div class="spread"><div class="pw"><div class="page">${p.page('L')}</div></div><div class="pw"><div class="page">${p.page('R')}</div></div></div></div>`);
+});
+</script>
+</body>
+</html>
