@@ -6,7 +6,9 @@ import numpy as np
 from PIL import Image, ImageFilter, ImageDraw
 
 rng = np.random.default_rng(7)
-W, H = 2400, 3000
+import os
+K = float(os.environ.get('SCALE', '1'))      # 2 = haute résolution 4800 x 6000
+W, H = int(2400 * K), int(3000 * K)
 
 def noise(w, h, scale, seed=None):
     r = np.random.default_rng(seed)
@@ -79,7 +81,7 @@ def linen(w, h, seed):
 # ---------- smooth studio backdrop: very pale pink, almost white ----------
 yy, xx = np.mgrid[0:H, 0:W].astype(np.float32)
 base = np.array([246, 234, 234], np.float32)
-soft = 1.0 + 0.012 * (1 - xx / W) + 0.008 * (1 - yy / H) + 0.004 * noise(W, H, 400, 12)
+soft = 1.0 + 0.012 * (1 - xx / W) + 0.008 * (1 - yy / H) + 0.004 * noise(W, H, 400 * K, 12)
 wall = base * soft[..., None] + rng.standard_normal((H, W, 1)) * 0.8
 img = Image.fromarray(np.clip(wall, 0, 255).astype(np.uint8)).convert('RGBA')
 
@@ -89,7 +91,7 @@ def agenda_layer(cover_path, CW, seed):
     cover = Image.open(cover_path).convert('RGB')
     CH = round(cover.height * CW / cover.width)
     cover = cover.resize((CW, CH), Image.LANCZOS)
-    PAD = 110
+    PAD = int(110 * K)
     LW, LH = CW + 2 * PAD, CH + 2 * PAD
     ox, oy = PAD, PAD
 
@@ -168,7 +170,7 @@ def place(img, layer, cx, cy, angle):
     x = int(cx - lay.width / 2); y = int(cy - lay.height / 2)
     alpha = lay.getchannel('A')
     # soft drop shadow (light from the top-left), then a tight contact shadow
-    for dx, dy, blur, op in [(34, 42, 38, 0.38), (8, 10, 8, 0.30)]:
+    for dx, dy, blur, op in [(int(34 * K), int(42 * K), 38 * K, 0.38), (int(8 * K), int(10 * K), 8 * K, 0.30)]:
         sa = Image.new('L', img.size, 0)
         sa.paste(alpha, (x + dx, y + dy))
         sa = sa.filter(ImageFilter.GaussianBlur(blur))
@@ -179,8 +181,8 @@ def place(img, layer, cx, cy, angle):
     return img
 
 covers = sys.argv[3:7]
-CW = 880
-spots = [(670, 820, 0), (1720, 820, 0), (670, 2190, 0), (1720, 2190, 0)]
+CW = int(880 * K)
+spots = [(670 * K, 820 * K, 0), (1720 * K, 820 * K, 0), (670 * K, 2190 * K, 0), (1720 * K, 2190 * K, 0)]
 for i, (path, (cx, cy, ang)) in enumerate(zip(covers, spots)):
     img = place(img, agenda_layer(path, CW, 20 + i), cx, cy, ang)
 
@@ -195,6 +197,7 @@ out = np.clip(out, 0, 255) / 255.0
 out = out ** 0.85
 out = 1 - (1 - out) * 0.90
 out = out * 255
-res = Image.fromarray(np.clip(out, 0, 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(0.4))
-res.save(sys.argv[1], quality=93)
-res.resize((W // 3, H // 3), Image.LANCZOS).save(sys.argv[2])
+res = Image.fromarray(np.clip(out, 0, 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(0.4 * K))
+res.save(sys.argv[1], quality=97, subsampling=0, dpi=(300, 300))
+res.save(os.path.splitext(sys.argv[1])[0] + '.png', dpi=(300, 300))
+res.resize((800, 1000), Image.LANCZOS).save(sys.argv[2])
