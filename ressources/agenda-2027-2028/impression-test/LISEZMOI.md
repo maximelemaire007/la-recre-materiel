@@ -180,3 +180,4 @@ Autres soumissions comparées :
 
 - Éditions Repro no 2612-6173 : la même chose sur papier 100 g/m², 24,63 $ pour 10. Écartée pour garder le papier épais.
 - Buro Pro Citation no P025474 : 72,39 $ par agenda pour 10 (papier 160 g/m², carton 12 pt). Trop cher.
+- Rapido Livres no 179526 (28 décembre 2026) : 8,5 × 11 po, 174 pages en couleur sur Offset blanc Lynx 160M (environ 118 g/m²), couverture 10 pts recto seulement, laminage mat Scuff Free, spirale, sans pochettes. 42,44 $ par agenda pour 25, 38,72 $ pour 50 à 99, 35,86 $ pour 100 à 199, plus 76,43 $ pour la copie d'approbation. Total pour 25 : 1 137,43 $ avant taxes, 1 307,75 $ avec les taxes. Écartée : beaucoup plus chère que Repro, avec une couverture plus mince et sans soft touch ni pochettes.
