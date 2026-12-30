@@ -4,14 +4,14 @@ Dossier Canva : **Mission dégel – 2e cycle** (`FAHekmAib0o`).
 
 | Document | Design Canva | Pages | PDF exporté |
 |---|---|---|---|
-| Carnet de l'élève | `DAHekuY6hIY` (copie du carnet Mission tempête `DAHdWJjCAu4`, original non modifié) | 11 | `carnet-mission-degel.pdf` |
+| Carnet de l'élève | `DAHekuY6hIY` (copie du carnet Mission tempête `DAHdWJjCAu4`, original non modifié) | 10 | `carnet-mission-degel.pdf` |
 | Guide de l'enseignant | `DAHeknZWCn8` (copie du guide Mission tempête `DAHdWHqjnv4`, original non modifié) | 6 | `guide-enseignant-mission-degel.pdf` |
 
 Image de couverture du carnet : `MAHeklH60KQ`.
 
 ## Contenu
 
-**Carnet (11 pages)**
+**Carnet (10 pages, version actuelle dans Canva)**
 1. Couverture.
 2. La mission.
 3. Dossier et lexique.
@@ -22,7 +22,8 @@ Image de couverture du carnet : `MAHeklH60KQ`.
 8. Étape 5 : Mes résultats (tableau à 1 et 5 minutes, classement, calcul de l'eau pas encore passée).
 9. Étape 6 : J'analyse (5 questions).
 10. Étape 7 : Ma conclusion et l'autoévaluation.
-11. Petit défi : une cour sans flaques.
+
+La page « Petit défi » a été retirée par la créatrice dans Canva. Le PDF `carnet-mission-degel.pdf` du dépôt date d'avant ce retrait (11 pages) : il faudra le réexporter.
 
 **Guide (6 pages)**
 1. En bref, matériel par équipe, test juste, préparation et sécurité.
@@ -48,3 +49,10 @@ Image de couverture du carnet : `MAHeklH60KQ`.
 
 ## Polices de secours
 Certains symboles (☐, →, ★, ✔) s'affichent avec une police de secours dans le PDF (FreeMono, Noto). Ils étaient déjà présents dans les gabarits d'origine.
+
+## Aperçu boutique
+- Design : `DAHfLKwKSvM`, copie de l'aperçu Mission camouflage `DAHcHdJbXWY` (original non modifié), rangé dans le dossier `FAHekmAib0o`.
+- Fichier : `apercus/apercu-boutique.png` (1080 × 1350).
+- Les images viennent des pages actuelles du carnet (couverture, La mission, Le dossier, Étapes 1, 2, 4, 5 et 6) et de la page 1 du guide, exportées de Canva le jour même.
+- Illustration : bonhomme de neige qui fond, généré dans Canva puis détouré (`MAHfLLDA_HM`).
+- Accroches : « Travaille la démarche scientifique », « Une vraie expérience », « Inclus un guide détaillé avec le déroulement et liens PFEQ ».
