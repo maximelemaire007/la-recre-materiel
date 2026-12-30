@@ -4,6 +4,17 @@ Un vrai exemplaire test de l'agenda complet, avec la couverture « Sourires ».
 
 ## Fichiers
 
+### Nouvelle version de l'intérieur (décembre 2026) – à utiliser
+
+`Agenda-2027-2028-nouvelle-version-interieur-174-pages-format-lettre.pdf` : intérieur de **174 pages** fait à partir de l'agenda complet Canva DAHfLMrxEkw (pages complémentaires, Partie A, Partie B).
+
+- Format fini **8,5 × 11 po**, avec **0,125 po de fond perdu** de chaque côté (page de 8,75 × 11,25 po). La zone de coupe (TrimBox) est indiquée dans le PDF.
+- Les pages Canva (9 × 12 po) sont réduites à 91,7 % et centrées, sans rien couper : il reste 1/4 po de blanc à gauche et à droite.
+- Le texte et les lignes restent **vectoriels** : ils sont nets à n'importe quelle taille. Les polices sont incluses. Les petites images (pomme, père Noël…) sont à plus de 470 ppp.
+- Environ 5 Mo : le fichier s'envoie par courriel.
+- À combiner avec un fichier de couverture C1-C4 (Jardin, Sourires, Bol coloré ou Vagues).
+- La page 1 est blanche, comme dans Canva (le verso de la couverture).
+
 ### Fichiers finaux à envoyer à l'imprimeur
 
 Deux versions de l'agenda complet, chacune en **un seul fichier** en qualité d'impression (environ 91 Mo, CMJN 300 ppp, profil de couleur conservé) :
