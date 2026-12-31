@@ -33,3 +33,10 @@ Suit le tableau de `plan.md` : couverture, mission, dossier scientifique, étape
 ## Fichiers
 - `carnet-mission-couleurs.pdf` (12 pages, Lettre).
 - `guide-enseignant-mission-couleurs.pdf` (6 pages, Lettre).
+
+## Aperçu boutique
+- Design : `DAHfQp7rBFY` (https://www.canva.com/d/gwD4pIVZFuWCzjb), copie de l'aperçu Mission dégel `DAHfLKwKSvM` (non modifié), rangé dans le dossier `FAHfQKA5ssE`.
+- Fichier : `apercus/apercu-boutique.png` (1080 × 1350).
+- Les images viennent des pages actuelles du carnet (couverture, La mission, Le dossier, La démarche, Étapes 3, 4 et 5, Extra) et de la page 1 du guide, exportées de Canva le jour même.
+- Illustration : les verres colorés (`MAHfQAKMJww`), détourés dans Canva (`MAHfQmegf7A`).
+- Accroches : « Travaille la démarche scientifique », « Une expérience avec du chou rouge », « Inclus un guide détaillé des savoirs et du déroulement ».
