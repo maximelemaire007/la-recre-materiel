@@ -5,6 +5,7 @@ Dossier Canva « Cahier passe-temps d'avril – 2e cycle » : FAHfLHc3BgE
 | Design | Pages | Lien d'édition |
 |---|---|---|
 | Cahier passe-temps d'avril – 2e cycle | 11 | https://www.canva.com/d/NCJJ2CfH4EFTKci (design DAHfLJzdddI) |
+| Aperçu boutique – Cahier passe-temps d'avril (1080 × 1350) | 1 | https://www.canva.com/d/MbmcJAurIdp-0Cu (design DAHfQLkiMI8) |
 
 Fait à partir d'une copie du cahier de mars (DAHdz7ejFP8), qui n'a pas été modifié. Mêmes pages, même style. Pas de corrigé : les solutions sont dans `plan.md`.
 
@@ -38,12 +39,17 @@ arbre MAHfLBwqCww ; bottes MAHfLERyGL8 ; cabane à sucre MAHfLDPEilw ; chaudièr
 
 Pour refaire un dessin : modifier `dessins/illustrations.py`, lancer `python3 -I illustrations.py` puis `node rendu.js` dans `dessins/`, et remplacer l'image dans Canva.
 
+## Aperçu boutique
+Copie de l'aperçu de mars (DAHd0GN9_6Q, non modifié) : poisson détouré (MAHfQOtG2vU) à la place des trèfles, « mois d'avril », « Thématique du mois d'avril », « 11 pages d'activités sur le mois d'avril ». Pages montrées (exportées du cahier actuel, puis téléversées) : couverture MAHfQHimbrs, lexique MAHfQN65nwk, mots cachés MAHfQPjGPQE, multiplications MAHfQLnqp8Y, message secret MAHfQE3_BTY, sudokus MAHfQOeC0MA, mandala des poissons MAHfQGQeVqg.
+À vérifier : les vagues restent vertes (image recolorée, non modifiable par l'outil) ; le lapin et l'œuf de Pâques de mars sont toujours là, à retirer si vous les trouvez hors thème.
+
 ## Vérifications
 - PDF : 11 pages, format Lettre, polices de la trousse (BlockW1G, Milky Matcha, Simple Handmade).
 - Logo présent sur chaque page, noir et blanc, marges respectées.
 - Aucune image de mars ne reste dans le cahier (lexique, décors, sudoku, mandalas remplacés).
 
 ## Fichiers
+- `apercus/apercu-boutique.png` : l'aperçu boutique (1080 × 1350).
 - `plan.md` : plan et solutions.
 - `cahier-passe-temps-avril-2e-cycle.pdf` : 11 pages, Lettre.
 - `dessins/donnees.py` : génère et vérifie la grille, les multiplications, le message et les sudokus.
