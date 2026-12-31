@@ -13,7 +13,8 @@ Un vrai exemplaire test de l'agenda complet, avec la couverture « Sourires ».
 - Le texte et les lignes restent **vectoriels** : ils sont nets à n'importe quelle taille. Les polices sont incluses. Les petites images (pomme, père Noël…) sont à plus de 470 ppp.
 - Environ 5 Mo : le fichier s'envoie par courriel.
 - À combiner avec un fichier de couverture C1-C4 (Jardin, Sourires, Bol coloré ou Vagues).
-- La page 1 est blanche, comme dans Canva (le verso de la couverture).
+- **Ordre des pages pour l'impression recto verso** : la page 1 (« Cet agenda appartient à ») est la première page de droite, au recto de la première feuille. Les pages paires sont à gauche, les impaires à droite : chaque semaine s'ouvre sur deux pages (lundi-mercredi à gauche, jeudi-dimanche à droite) et chaque calendrier fait face à sa page « À faire ». La page blanche de la page 1 de Canva a été déplacée à la fin (page 174, verso de la dernière feuille).
+- La page 117 est blanche **volontairement** : mars a 5 pages de planification, et cette page garde les semaines bien face à face. Ne pas la supprimer seule.
 
 ### Fichiers finaux à envoyer à l'imprimeur
 
