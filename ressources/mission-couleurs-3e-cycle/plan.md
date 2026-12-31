@@ -154,7 +154,7 @@ Le certificat de fin de mission (présent dans Mission cristaux) pourrait s'ajou
 
 ## Classement boutique proposé
 - **Matière :** Science et technologie.
-- **Type de produit :** Cahier d'activités (comme les autres missions).
+- **Type de produit :** Cahier d'activités (à confirmer selon le classement des autres missions dans la boutique).
 - **Étiquettes :** `3e-cycle`.
 
 ## Étapes suivantes
