@@ -16,7 +16,7 @@ Le cahier est commun aux deux années : l'échelle du plan est laissée en blanc
 
 Le corrigé de 4e année est une copie du corrigé de 3e année, adaptée aux conditions de 4e année. En 4e année, l'étape 3 (le plan et la frise) est à la page 2, faute de place à la page 1.
 
-La page 3 de chaque corrigé montre un exemple de plan du jardin (3e : 5 × 3 carreaux, 1 carreau = 1 m ; 4e : 10 × 6 carreaux, 1 carreau = 50 cm), avec les achats de la solution placés dans le jardin, et un exemple de frise par réflexion (axes en rouge). Tout y est fait de formes, de lignes et de zones de texte Canva, donc modifiable à la main.
+La page 3 de chaque corrigé montre un exemple de plan du jardin (3e : 5 × 3 carreaux, 1 carreau = 1 m ; 4e : 10 × 6 carreaux, 1 carreau = 50 cm), avec les achats de la solution placés dans le jardin, et un exemple de frise par réflexion (axes en rouge). En 4e année, la frise montre 3 motifs différents (vert, jaune, rose), chacun reproduit de l’autre côté de son axe, comme l’exige la condition « au moins 3 motifs différents ». Tout y est fait de formes, de lignes et de zones de texte Canva, donc modifiable à la main.
 
 ## À valider
 - Le budget de 30 $ en 3e année pourrait être abaissé à 20 $ (voir `plan.md`).
