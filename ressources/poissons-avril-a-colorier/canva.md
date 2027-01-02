@@ -22,5 +22,6 @@ Si vous modifiez le document, exportez de nouveau les pages, puis remplacez les 
 
 ## Fichiers
 - `poissons-avril-a-colorier.pdf` : exporté de Canva le 2 janvier 2027.
+- `poissons-avril-a-colorier-haute-qualite.pdf` : les 2 pages en images de 300 dpi (2550 × 3300), sans perte de qualité, format Lettre. Les images ont été exportées de Canva le 2 janvier 2027.
 - `apercus/page-1.png`, `apercus/page-2.png`
 - `apercus/apercu-boutique.png` : 1080 × 1350.
